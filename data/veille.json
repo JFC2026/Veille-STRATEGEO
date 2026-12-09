@@ -1,0 +1,486 @@
+{
+ "version": 1,
+ "edition": {
+  "date": "2026-12-09",
+  "creneau": "12h00",
+  "genere_le": "2026-12-09T12:20:00Z",
+  "prochaine": "18h00",
+  "numero": "STG-VEILLE-2026-12-09-12"
+ },
+ "synthese": "La journée est dominée par l'escalade dans le Golfe. Les Houthis ont touché la Kingdom Tower à Riyad, troisième frappe sur le centre de la capitale saoudienne en moins d'une semaine, pendant que Washington durcit les sanctions sur le pétrole iranien. Le WTI tourne autour de 81 dollars, ce qui pèse directement sur la facture énergétique ivoirienne et sur l'arbitrage budgétaire entre soutien des prix à la pompe et investissement. Côté continent, le Conseil de sécurité a acté hier un basculement que beaucoup sous-estiment encore : l'Afrique n'est plus seulement un couloir de transit des drogues, elle en devient un lieu de production, et cet argent nourrit les groupes armés. Pour la Côte d'Ivoire, le sujet du jour reste le cacao. Les arrivées aux ports ont chuté de 46 % sur un an au 29 novembre et la sécheresse menace la grande traite, alors que les cours remontent au-dessus de 5 500 dollars la tonne. Prix élevés, volumes en baisse : l'équation pour les recettes publiques et les revenus paysans est moins favorable qu'elle n'en a l'air.",
+ "analyse_strategique": [
+  "Golfe et énergie. La séquence ouverte par les Houthis vise la profondeur saoudienne, plus seulement la mer Rouge. Une offre de cessez-le-feu passée par Oman, suivie d'une frappe sur un symbole de Riyad, relève de la diplomatie coercitive classique : montrer le prix du refus. Tant que le dossier iranien reste ouvert, le baril gardera une prime de risque. Pour Abidjan, la question n'est pas le cours du jour mais la durée : un baril durablement au-dessus de 80 dollars oblige à arbitrer avant le collectif budgétaire.",
+  "Sahel et façade côtière. La menace évolue plus vite que les dispositifs. Les groupes armés disposent désormais de drones à bas coût, y compris guidés par fibre optique et donc insensibles au brouillage, et l'on signale des offres iraniennes de drones aux juntes de l'AES contre de l'or ou de l'uranium. La supériorité aérienne des armées régulières, dernier avantage comparatif, s'érode. La livraison américaine d'un stand de tir de 1 000 mètres à l'Académie de Jacqueville va dans le bon sens, mais la question de la lutte anti-drones au nord du pays doit monter dans l'ordre des priorités.",
+  "Économie ivoirienne. Le cacao illustre un paradoxe : la hausse des cours ne compense pas la baisse des volumes si la grande traite déçoit. Le risque de contrebande vers le Ghana, un temps redouté après la revalorisation du prix ghanéen, semble pour l'instant plus faible que prévu. La cible affichée par le Conseil du Café-Cacao, porter la capacité de transformation à 1,3 million de tonnes, devient d'autant plus stratégique qu'elle sécurise la valeur ajoutée sur place quand la matière première se raréfie."
+ ],
+ "evenements": [
+  {
+   "id": "e1",
+   "titre": "Les Houthis frappent la Kingdom Tower à Riyad, 13 blessés",
+   "zone": "International",
+   "domaine": "Sécurité",
+   "criticite": 5,
+   "tendance": "hausse",
+   "date": "2026-12-09",
+   "resume": "Un projectile houthi a endommagé la Kingdom Tower, troisième frappe sur un bâtiment du centre de Riyad en moins d'une semaine. Le Qatar accuse l'Iran d'avoir visé l'un de ses méthaniers. Washington renforce les sanctions sur les revenus pétroliers iraniens.",
+   "analyse": "Le conflit gagne la profondeur stratégique saoudienne. Prime de risque durable sur le pétrole et le GNL, avec effet direct sur les pays importateurs nets d'Afrique de l'Ouest.",
+   "source": {
+    "nom": "CNBC / Arab News",
+    "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+   }
+  },
+  {
+   "id": "e2",
+   "titre": "Le WTI se maintient autour de 81,5 dollars le baril",
+   "zone": "International",
+   "domaine": "Économie",
+   "criticite": 4,
+   "tendance": "hausse",
+   "date": "2026-12-09",
+   "resume": "Les cours progressent légèrement malgré la hausse des stocks américains. Les menaces sur le détroit d'Ormuz et la mer Rouge entretiennent la fragilité de l'offre. Les importations chinoises de brut sont revenues à leur niveau d'avant-guerre.",
+   "analyse": "Pression sur la facture d'importation et sur le mécanisme de soutien des prix à la pompe en Côte d'Ivoire. À suivre avant tout arbitrage budgétaire de début d'année.",
+   "source": {
+    "nom": "Arab News",
+    "url": "https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746"
+   }
+  },
+  {
+   "id": "e3",
+   "titre": "Ukraine : le Kremlin n'envisage pas de nouveau cycle de négociations avant le Nouvel An",
+   "zone": "International",
+   "domaine": "Relations internationales",
+   "criticite": 3,
+   "tendance": "stable",
+   "date": "2026-12-07",
+   "resume": "Moscou indique qu'aucune date n'est fixée pour une nouvelle session tripartite avec Kiev et Washington, tout en refusant de parler de blocage. Européens, OTAN et Ukraine ont réaffirmé le 4 décembre leur disponibilité.",
+   "analyse": "Le front diplomatique se fige. Les sanctions et les tensions sur les céréales et les engrais restent un paramètre pour les économies africaines importatrices.",
+   "source": {
+    "nom": "Latin Times / TASS",
+    "url": "https://www.latintimes.com/kremlin-no-new-ukraine-talks-before-new-year-602341"
+   }
+  },
+  {
+   "id": "e4",
+   "titre": "Sommet du G20 à Miami sous présidence américaine",
+   "zone": "International",
+   "domaine": "Relations internationales",
+   "criticite": 3,
+   "tendance": "stable",
+   "date": "2026-12-09",
+   "resume": "Le sommet s'ouvre sur fond de différends commerciaux, de protectionnisme et de conflits ouverts. Les observateurs doutent de la capacité du forum à produire des engagements concrets.",
+   "analyse": "Un G20 affaibli réduit l'espace des sujets africains : dette, financement climat, réforme des banques multilatérales. L'Union africaine doit faire entendre sa voix sans illusions.",
+   "source": {
+    "nom": "DW",
+    "url": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194"
+   }
+  },
+  {
+   "id": "e5",
+   "titre": "Les Gardiens de la révolution iraniens se tournent vers les juntes du Sahel",
+   "zone": "International",
+   "domaine": "Défense",
+   "criticite": 4,
+   "tendance": "hausse",
+   "date": "2026-12-09",
+   "resume": "Selon une analyse publiée ce jour, des offres de drones et de coopération sécuritaire seraient faites au Burkina Faso, au Mali et au Niger, en échange d'un accès à l'or et à l'uranium, en contournant les sanctions.",
+   "analyse": "Information d'analyse, non confirmée officiellement. Si elle se vérifie, elle ajoute un acteur extérieur dans le voisinage nord de la Côte d'Ivoire et accélère la course aux drones.",
+   "source": {
+    "nom": "Eurasia Review",
+    "url": "https://www.eurasiareview.com/09122026-irgc-turns-to-africa/"
+   }
+  },
+  {
+   "id": "e6",
+   "titre": "ONU : l'Afrique devient une plaque tournante et un lieu de production de drogues",
+   "zone": "Afrique",
+   "domaine": "Sécurité",
+   "criticite": 4,
+   "tendance": "hausse",
+   "date": "2026-12-08",
+   "resume": "Devant le Conseil de sécurité, réuni à l'initiative du Libéria, les responsables onusiens ont décrit un trafic multiplié par vingt en une décennie, désormais producteur de drogues de synthèse et source de financement des groupes armés.",
+   "analyse": "Le port d'Abidjan et les corridors côtiers sont directement concernés. Le lien narcotrafic, terrorisme et blanchiment appelle une coordination douanes, renseignement financier et forces de sécurité.",
+   "source": {
+    "nom": "BBC / ONU Info",
+    "url": "https://www.bbc.com/news/articles/cmkgdpk822yko"
+   }
+  },
+  {
+   "id": "e7",
+   "titre": "Nigeria : au moins 80 morts dans des attaques à Barkin Ladi, État du Plateau",
+   "zone": "Afrique",
+   "domaine": "Sécurité",
+   "criticite": 4,
+   "tendance": "hausse",
+   "date": "2026-12-06",
+   "resume": "Les attaques des 3 et 4 décembre contre plusieurs villages ont fait au moins 80 morts et brûlé plus d'un millier d'habitations. Des habitants accusent les forces de sécurité de ne pas être intervenues.",
+   "analyse": "La violence intercommunautaire dans la Middle Belt reste hors de contrôle. Le climat préélectoral nigérian accroît le risque de récupération politique.",
+   "source": {
+    "nom": "AFP via BSS / Legit.ng",
+    "url": "https://www.legit.ng/nigeria/1745145-plateau-attack-death-toll-rises-80-bodies-communities/"
+   }
+  },
+  {
+   "id": "e8",
+   "titre": "Sahel : les drones à bas coût privent les armées de leur supériorité aérienne",
+   "zone": "Afrique",
+   "domaine": "Défense",
+   "criticite": 4,
+   "tendance": "hausse",
+   "date": "2026-12-06",
+   "resume": "D'après les données ACLED, le JNIM a mené 96 attaques par drones sur les dix premiers mois de 2026. Le FLA a conduit en mars la première attaque en essaim du Sahel contre l'aéroport de Gao et emploie des drones guidés par fibre optique.",
+   "analyse": "Signal majeur pour les pays côtiers : 235 attaques par drones recensées dans quatre pays, dont le Togo. La lutte anti-drones devient une capacité prioritaire pour la défense du nord ivoirien.",
+   "source": {
+    "nom": "Atalayar / ACLED",
+    "url": "https://www.atalayar.com/en/politics/low-cost-drones-are-upsetting-the-military-balance-in-the-sahel-and-stripping-armies-of-their-air-superiority/20261206133000230999.html"
+   }
+  },
+  {
+   "id": "e9",
+   "titre": "Somalie : les combats se poursuivent à Baidoa pour le quatrième jour",
+   "zone": "Afrique",
+   "domaine": "Sécurité",
+   "criticite": 3,
+   "tendance": "stable",
+   "date": "2026-12-09",
+   "resume": "Les affrontements impliquant les forces gouvernementales se prolongent à Baidoa.",
+   "analyse": "Fragilité persistante de la Corne de l'Afrique, sur fond de concurrence des puissances du Golfe dans la région.",
+   "source": {
+    "nom": "DNE Africa",
+    "url": "https://africa.dailynewsegypt.com/africa-news-today-drugs-rajoelina/"
+   }
+  },
+  {
+   "id": "e10",
+   "titre": "Madagascar demande des mandats d'arrêt internationaux contre Andry Rajoelina",
+   "zone": "Afrique",
+   "domaine": "Politique",
+   "criticite": 2,
+   "tendance": "stable",
+   "date": "2026-12-09",
+   "resume": "Les autorités malgaches visent l'ancien président dans un dossier présumé de détournement portant sur 11 millions de dollars de fonds publics.",
+   "analyse": "Illustration de la judiciarisation des transitions politiques sur le continent.",
+   "source": {
+    "nom": "DNE Africa",
+    "url": "https://africa.dailynewsegypt.com/africa-news-today-drugs-rajoelina/"
+   }
+  },
+  {
+   "id": "e11",
+   "titre": "Ports, or et influence : l'expansion des Émirats en Afrique",
+   "zone": "Afrique",
+   "domaine": "Relations internationales",
+   "criticite": 2,
+   "tendance": "hausse",
+   "date": "2026-12-09",
+   "resume": "Les Émirats arabes unis consolident leur présence sur le continent à travers les concessions portuaires, le négoce de l'or et l'appui politique à certains acteurs.",
+   "analyse": "Les Émirats sont un investisseur courtisé mais aussi un acteur des conflits soudanais et sahéliens. Toute négociation portuaire ou minière doit intégrer cette double lecture.",
+   "source": {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa"
+   }
+  },
+  {
+   "id": "e12",
+   "titre": "Cacao : arrivées aux ports en recul de 46 %, cours au-dessus de 5 500 dollars",
+   "zone": "Côte d'Ivoire",
+   "domaine": "Économie",
+   "criticite": 4,
+   "tendance": "hausse",
+   "date": "2026-12-07",
+   "resume": "Au 29 novembre, 387 403 tonnes sont arrivées aux ports contre 718 451 un an plus tôt. Les planteurs signalent une sécheresse excessive. StoneX anticipe un déficit mondial de 64 000 tonnes en 2026/27, avec une production en baisse de 9,6 %.",
+   "analyse": "Les recettes fiscales et les revenus paysans dépendent autant des volumes que des prix. Une grande traite décevante réduirait le bénéfice de la hausse des cours. La contrebande vers le Ghana paraît plus faible que prévu.",
+   "source": {
+    "nom": "Nasdaq / Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/cocoa/news/607499"
+   }
+  },
+  {
+   "id": "e13",
+   "titre": "Défense : les États-Unis livrent un stand de tir de 1 000 mètres à l'Académie de Jacqueville",
+   "zone": "Côte d'Ivoire",
+   "domaine": "Défense",
+   "criticite": 2,
+   "tendance": "stable",
+   "date": "2026-12-08",
+   "resume": "L'Académie internationale de lutte contre le terrorisme renforce ses capacités de formation au tir de précision, dans le cadre du partenariat avec l'AFRICOM. Un premier stand de 300 mètres avait déjà été livré.",
+   "analyse": "Consolide le rôle régional de l'AILCT. La coopération reste centrée sur la formation, alors que les besoins du terrain évoluent vers la lutte anti-drones et le renseignement.",
+   "source": {
+    "nom": "Africa Defense Forum",
+    "url": "https://adf-magazine.com/2026/12/cote-divoire-receives-firing-range/"
+   }
+  },
+  {
+   "id": "e14",
+   "titre": "Le Premier ministre porte la préparation du Sommet des affaires États-Unis–Afrique 2027 à Abidjan",
+   "zone": "Côte d'Ivoire",
+   "domaine": "Relations internationales",
+   "criticite": 2,
+   "tendance": "hausse",
+   "date": "2026-12-07",
+   "resume": "Robert Beugré Mambé défend le thème « Catalyser les partenariats commerciaux États-Unis–Afrique à travers les chaînes de valeur ». Abidjan sera la première ville d'Afrique de l'Ouest francophone à accueillir ce rendez-vous du Corporate Council on Africa.",
+   "analyse": "Fenêtre de positionnement pour les chaînes de valeur cacao, anacarde et mines. L'enjeu est de signer des projets, pas de multiplier les annonces.",
+   "source": {
+    "nom": "APA",
+    "url": "https://fr.apanews.net/cote-divoire/sommet-economique-usa-afrique-abidjan-hote-de-la-19e-edition/"
+   }
+  },
+  {
+   "id": "e15",
+   "titre": "PJGouv 2026-2030 : 2 869 milliards de FCFA pour 5,2 millions de jeunes",
+   "zone": "Côte d'Ivoire",
+   "domaine": "Politique",
+   "criticite": 2,
+   "tendance": "stable",
+   "date": "2026-12-03",
+   "resume": "Le gouvernement s'engage à un suivi rigoureux du nouveau Programme jeunesse, après un premier programme qui avait plus que doublé ses objectifs.",
+   "analyse": "L'emploi des jeunes reste le premier amortisseur de risque social et sécuritaire. La crédibilité tiendra à la qualité du suivi et à l'insertion réelle, pas aux volumes annoncés.",
+   "source": {
+    "nom": "Capmad / Bilan gouv.ci",
+    "url": "https://www.capmad.com/article/abidjan-engage-2-869-milliards-fcfa-pour-le-pjgouv-20262030-en-faveur-de-52-millions-de-jeunes"
+   }
+  },
+  {
+   "id": "e16",
+   "titre": "Marché financier : l'introduction en bourse de Coris Bank Côte d'Ivoire contestée",
+   "zone": "Côte d'Ivoire",
+   "domaine": "Économie",
+   "criticite": 2,
+   "tendance": "hausse",
+   "date": "2026-12-03",
+   "resume": "La clôture anticipée des souscriptions suscite des réserves de plusieurs sociétés de bourse, qui ont saisi le régulateur régional. Une opération similaire avait déjà fait débat au Bénin.",
+   "analyse": "Signal sur la gouvernance des opérations de marché dans l'UMOA. Un enjeu de confiance pour les investisseurs régionaux.",
+   "source": {
+    "nom": "Africa Intelligence",
+    "url": "https://www.africaintelligence.com/west-africa/2026/12/03/public-offering-of-coris-bank-cote-d-ivoire-is-making-waves,110943308-art"
+   }
+  },
+  {
+   "id": "e17",
+   "titre": "Énergie : Abidjan, Cotonou et Lomé renforcent leur coopération",
+   "zone": "Côte d'Ivoire",
+   "domaine": "Économie",
+   "criticite": 2,
+   "tendance": "hausse",
+   "date": "2026-12-07",
+   "resume": "Les trois capitales resserrent leur coopération énergétique à l'échelle de la façade côtière.",
+   "analyse": "La Côte d'Ivoire confirme son rôle d'exportateur d'électricité. Levier d'influence régionale, à condition de sécuriser la demande intérieure.",
+   "source": {
+    "nom": "L'Observateur",
+    "url": "https://lobservateur.info/article/120686/afrique/energie-abidjan-cotonou-et-lome-renforcent-leur-cooperation"
+   }
+  },
+  {
+   "id": "e18",
+   "titre": "Bouaké mise sur une plateforme logistique de 550 hectares",
+   "zone": "Côte d'Ivoire",
+   "domaine": "Économie",
+   "criticite": 1,
+   "tendance": "hausse",
+   "date": "2026-12-09",
+   "resume": "La deuxième ville du pays veut s'imposer comme pôle logistique intérieur face à Abidjan, sur l'axe du corridor vers le Burkina Faso.",
+   "analyse": "Pertinent pour la décongestion du port et la desserte du nord, à condition que la sécurité du corridor tienne.",
+   "source": {
+    "nom": "La Tribune Afrique",
+    "url": "https://www.latribune.fr/article/afrique/12704299892552/logistique-bouake-mise-sur-une-plateforme-de-550-hectares-pour-s-imposer-face-a-abidjan"
+   }
+  },
+  {
+   "id": "e19",
+   "titre": "Rapport sur le développement humain 2026 : la Côte d'Ivoire à son plus haut niveau",
+   "zone": "Côte d'Ivoire",
+   "domaine": "Politique",
+   "criticite": 1,
+   "tendance": "hausse",
+   "date": "2026-12-04",
+   "resume": "Le rapport du PNUD place le pays à son meilleur niveau de développement humain et confirme la progression.",
+   "analyse": "Argument utile dans la diplomatie économique. Les écarts territoriaux restent le point faible à surveiller.",
+   "source": {
+    "nom": "Abidjan.net",
+    "url": "https://news.abidjan.net/articles/750291/rapport-sur-le-developpement-humain-2026-la-cote-divoire-atteint-son-plus-haut-niveau-de-developpement-humain-et-poursuit-sa-progression"
+   }
+  }
+ ],
+ "signaux_faibles": [
+  {
+   "titre": "Drones iraniens proposés aux juntes de l'AES",
+   "description": "Une offre de drones contre de l'or et de l'uranium, si elle se confirme, ferait entrer un nouvel acteur extérieur à la frontière nord et accélérerait la dissémination de ces technologies vers les groupes armés.",
+   "intensite": 4,
+   "horizon": "3 à 6 mois",
+   "zone": "Sahel"
+  },
+  {
+   "titre": "Drones guidés par fibre optique chez les groupes armés",
+   "description": "Insensibles au brouillage, ils rendent obsolètes une partie des contre-mesures électroniques. Leur apparition sur le front côtier (Togo, Bénin) serait un marqueur de bascule.",
+   "intensite": 4,
+   "horizon": "6 à 12 mois",
+   "zone": "Façade côtière"
+  },
+  {
+   "titre": "Offre de cessez-le-feu houthie via Oman",
+   "description": "Proposée puis suivie d'une frappe sur Riyad. Signe d'une négociation sous pression qui pourrait déboucher sur une désescalade rapide du baril, ou sur un nouveau palier.",
+   "intensite": 3,
+   "horizon": "2 à 4 semaines",
+   "zone": "Golfe"
+  },
+  {
+   "titre": "Production locale de drogues de synthèse en Afrique",
+   "description": "Le passage du transit à la production change la nature de la menace : laboratoires, précurseurs chimiques importés, blanchiment dans l'immobilier et le négoce.",
+   "intensite": 3,
+   "horizon": "6 à 18 mois",
+   "zone": "Golfe de Guinée"
+  },
+  {
+   "titre": "Contestation d'une introduction en bourse sur la BRVM",
+   "description": "Deux opérations du même groupe contestées en peu de temps. Un sujet de confiance pour le marché régional si le régulateur ne tranche pas clairement.",
+   "intensite": 2,
+   "horizon": "1 à 3 mois",
+   "zone": "UMOA"
+  },
+  {
+   "titre": "Recul de l'activité non pétrolière saoudienne",
+   "description": "L'indice PMI non pétrolier tombe à son plus bas depuis sept mois. Un Golfe sous pression peut ralentir ses investissements en Afrique.",
+   "intensite": 2,
+   "horizon": "3 à 6 mois",
+   "zone": "Golfe"
+  }
+ ],
+ "risques": [
+  {
+   "intitule": "Prime de risque pétrolière durable",
+   "probabilite": 4,
+   "impact": 4,
+   "zone": "International"
+  },
+  {
+   "intitule": "Grande traite cacao en dessous des attentes",
+   "probabilite": 4,
+   "impact": 4,
+   "zone": "Côte d'Ivoire"
+  },
+  {
+   "intitule": "Diffusion des drones armés vers le nord ivoirien",
+   "probabilite": 3,
+   "impact": 5,
+   "zone": "Côte d'Ivoire"
+  },
+  {
+   "intitule": "Narcotrafic et blanchiment via les ports côtiers",
+   "probabilite": 3,
+   "impact": 4,
+   "zone": "Afrique"
+  },
+  {
+   "intitule": "Influences extérieures concurrentes au Sahel",
+   "probabilite": 4,
+   "impact": 3,
+   "zone": "Afrique"
+  },
+  {
+   "intitule": "Paralysie du G20 sur la dette africaine",
+   "probabilite": 3,
+   "impact": 3,
+   "zone": "International"
+  },
+  {
+   "intitule": "Défiance sur le marché financier régional",
+   "probabilite": 2,
+   "impact": 3,
+   "zone": "Côte d'Ivoire"
+  }
+ ],
+ "opportunites": [
+  {
+   "intitule": "Sommet des affaires États-Unis–Afrique 2027 à Abidjan",
+   "description": "Arriver avec un portefeuille de projets bancables dans le cacao, l'anacarde, l'énergie et la logistique.",
+   "horizon": "2027"
+  },
+  {
+   "intitule": "Transformation locale du cacao",
+   "description": "La cible de 1,3 million de tonnes de capacité protège la valeur ajoutée quand les volumes baissent.",
+   "horizon": "Campagne 2026/27"
+  },
+  {
+   "intitule": "Hub de formation sécuritaire régional",
+   "description": "L'Académie de Jacqueville peut élargir son offre à la lutte anti-drones et au renseignement financier.",
+   "horizon": "12 mois"
+  },
+  {
+   "intitule": "Diplomatie énergétique côtière",
+   "description": "La coopération avec Cotonou et Lomé renforce l'influence ivoirienne sur la façade du golfe de Guinée.",
+   "horizon": "12 à 24 mois"
+  },
+  {
+   "intitule": "Pôle logistique de Bouaké",
+   "description": "Désengorger Abidjan et mieux desservir l'hinterland, sous réserve de sécurité du corridor.",
+   "horizon": "24 à 36 mois"
+  }
+ ],
+ "recommandations": [
+  "Mettre à jour dès maintenant un scénario budgétaire à 85 et 95 dollars le baril, avant les arbitrages de début d'année.",
+  "Inscrire la lutte anti-drones et le partage de renseignement transfrontalier en tête de l'agenda de coopération sécuritaire avec les partenaires.",
+  "Suivre chaque semaine les arrivées de cacao aux ports et les écarts de prix avec le Ghana pour anticiper les tensions de fin de campagne.",
+  "Préparer pour le sommet de 2027 une liste courte de projets prêts à financer plutôt qu'un catalogue d'intentions."
+ ],
+ "angles_morts": [
+  "L'offre iranienne aux juntes repose sur une analyse de presse, pas sur une source officielle.",
+  "Les chiffres d'arrivées de cacao proviennent de relevés d'exportateurs relayés par Bloomberg, non de publications du CCC.",
+  "Les bilans humains au Nigeria varient selon les sources et peuvent encore évoluer."
+ ],
+ "indicateurs": [
+  {
+   "libelle": "WTI",
+   "valeur": "81,5",
+   "unite": "$/baril",
+   "variation": "hausse",
+   "source": "TMGM, 9 déc."
+  },
+  {
+   "libelle": "Cacao ICE",
+   "valeur": "5 500+",
+   "unite": "$/t",
+   "variation": "hausse",
+   "source": "Trading Economics, 7 déc."
+  },
+  {
+   "libelle": "Arrivées cacao CI",
+   "valeur": "-46",
+   "unite": "% sur un an",
+   "variation": "baisse",
+   "source": "Bloomberg via Barchart, 29 nov."
+  },
+  {
+   "libelle": "Attaques par drones JNIM",
+   "valeur": "96",
+   "unite": "en 10 mois",
+   "variation": "hausse",
+   "source": "ACLED"
+  }
+ ],
+ "historique": [
+  {
+   "date": "2026-12-09",
+   "creneau": "12h00",
+   "indice": 66
+  }
+ ],
+ "sources_balayees": [
+  "Reuters",
+  "AFP",
+  "CNBC",
+  "BBC",
+  "DW",
+  "Al Jazeera",
+  "ONU Info",
+  "APA",
+  "AIP",
+  "Abidjan.net",
+  "Fraternité Matin",
+  "Koaci",
+  "Africa Intelligence",
+  "ACLED",
+  "Trading Economics",
+  "Barchart",
+  "Africa Defense Forum",
+  "Gouv.ci"
+ ]
+}

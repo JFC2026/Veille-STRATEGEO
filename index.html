@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille STRATEGEO</title>
+<meta name="claude:search" content="Plateforme de veille stratégique et géopolitique : actualité internationale, africaine et ivoirienne classée par niveau de criticité, avec analyse des risques et opportunités, signaux faibles et briefing quotidien exportable en PDF. Tableau de bord sobre à graphiques colorés, comparable à une note de renseignement ou à un bulletin de situation.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: bulletin de renseignement, sobre et dense, lu par un décideur pressé.
+   IDEA: la note de situation du matin, classée par criticité.
+   PICTURE: jauge de tension et matrice des risques, seules touches de couleur avec les graphiques.
+   COLOUR and TYPE: blanc cassé, encre noire, bandeau noir du logo, or discret; Barlow Condensed pour les titres, Source Sans 3 pour le texte.
+   LAYOUT: bandeau logo, onglets, vues empilées, pied de page STRATEGEO. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#121212);--card:light-dark(#ffffff,#1c1c1c);--ink:light-dark(#16181b,#ecebe7);--mute:light-dark(#5c6066,#a3a39e);--line:light-dark(#e1dfd9,#2e2e2e);--gold:#b8923a;--c5:#c62828;--c4:#ef6c00;--c3:#f2b01e;--c2:#1e88e5;--c1:#8a96a0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#0b0b0b;color:#f1efe9;border-bottom:3px solid var(--gold)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding-block:10px}
+.top img{width:64px;height:64px;border-radius:4px;flex:none}
+.brand{flex:1}
+.brand b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:26px;letter-spacing:.02em}
+.brand span{font-size:14px;color:#c9c5b9}
+.stat{font-size:13px;text-align:right;color:#c9c5b9;line-height:1.4}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#43a047;margin-right:6px;vertical-align:middle}
+.dot.off{background:#e53935}.dot.emb{background:var(--gold)}
+nav{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;padding:13px 14px;font-weight:600;font-size:15px;color:var(--mute);border-bottom:3px solid transparent;min-height:44px}
+nav a[aria-current]{color:var(--ink);border-bottom-color:var(--gold)}
+@media(max-width:600px){.top img{width:48px;height:48px}.brand b{font-size:21px}.stat{display:none}}
+</style>
+<header class="top"><div class="wrap">
+<img id="logo" alt="Logo STRATEGEO" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCADcANwDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4RooooAKKKKACiiigAooooAKKKWgBKKKKACjFBwOvH1pN6/31/OgBcUUDnpzRQAUUUUAFFFFABRRRQAUUUUALikxS0UAJiilpKACiiigBaSiigAooooAWikpcUAFWLGwu9Uu4rOxtZrq7mOI4YIy7ufZRya9G+F/wV1f4h7dRnZtN8NRk+ZfumWlx1WFTjee2fuj1J4r6Pax0L4T+Fpj4f0kWtr8sdzfyDzJ2U4zLI3UqDjIHA3fdABz5mLzOnRl7OHvS7f5/5HXRwcqi55aI8B8Pfs8eIdQW3m1u5ttFt5wSiORLOwAyTtBwOPU16bo3wF8CaVZLd6q99fhhuU3E5hQ4IBUqmDkHdkZ7exrrT4gltLC+AgX7RYlpHiVjvktmBKSKckkqOMeseO4xzOo6vAt5dwbybPXIZNkgkO3zghEh9t0TBs9zGT1avHqYvFV3rKy8v6vtqd8aFGmtr+p1dr4K8F2CTWth4e0M3aDaqNaB24YAli2WxnAyex98imP7Iu7DSkj8OaIkt8WQf6DF8u2PJwAh+YY/DB71w9t8QmlOkzXVxtnkgktrhkYfJNHwZD658st+VYf/AAmkfk6THbSRwta6ze26J2CPG5U7e33wPwqI4WtL4m2/X1/VFurBbL+tD0lPB/gjWIPOu/DGnRrJKfnaIAMu9ow5ZMbclScdMH1rgtX+CXhnVbA32nTXOjS7VxAXM6yMx42hvm28gdScn0wag0LxuqLabJmRilkS4yuUi8yQ8dxxtPtxVKz8WtaWGgW8c7mNo/MK7zndkyAf99yIOf7o9q3p08TTk+WbX+RnJ0pL3oo868TfDPXfDTzFolvLaLJaW2ySoBxll6jofWuNr6JsNRWS1s7t3PmXe8qJBu3I2QGJPQBFDYz1Yd6wNc+HFrrS3ckDJb6hCcvdKxMcpxk70A4PI5XrnPNenRx7Xu1vvOOphb60zxWirepaZd6RdvaXsDwXCgEq3oeQR6g1Ur0001dHG1bRhRRRTEFFFFABRRRQAUUUUAFFFFABRRRQAGiiigArofBVz4cs/ENtceK7S9vNHiyzW9mVDSN2DZI+T1AIJ6Vz1FTOPMnHuNOzufcelfFbQfE+nRQeF7i2aSBFC2O37PJEg4wqEHbgZAKhgM5461zGo+NLq3uXtxJK/llXlhkyZoxtwXxzuHbjIPUE8g/I8U0kEqSxO0cqHcroxVlPqCOQa7q1+Il5qskEeszD7REcxahEoSVDgDkj1x9Dk7gc5rwpZNGm7w1Xnv8A8H+tz0449zVpaP8AA9JfWv7NWxn0y92RIWaykJyIWf70TA/ehbBx/dJK8fJjgr/xU2BbI0kWwkpGZOLdw5YDPAODnBAGUfB6Vgajq9zqN0Iokke6uyUaOHLecW4ICcncT2HX34NdCngGLTI0uPGusSaXM4Bh0e2i8/UrgHoTH92EH1kOfauqFCFNXnv+P9f13MJVXJ2ichcai4aZlkICyC4iz0BI2n8cY/KqiauUlVkm2kXCzghuQ23Ga9MguNPUmLQPB+kWkRBIm1NW1O7OO/zERqevAGPWq7+JdciDM+vNaKifditbWDpn7qhe2Rx1rZVVsl/XyTM/Zvqzz1NXAQRhzgQiPCv1PT19OKsw6u/mF9zblUKM8jC4/wDiBW9ceJ9QuGAlvLDUU4cpeafCwPsSAD+orFll024Y/a7I2RbpNY5Kde6MemD2PpWqae6/r8CXdbM27PxJcGSJmZVNui28QLcIcDkj0woGPQN610mh629ybW2Z3kjaQEK/BunzksxHRB6dzgegrz2bSbqytvtduy3unEc3FvkhM9Q46oe3PFSabrc1mZHR8SMAobsg9h7ZOPzrGpQjNe6aQquLtI9s8WeDYPEmi+VLtOowxCRJiQvkOVB2kdl4Py8nHzHHBr54u7SWxupra4QpNCxR19CK9c0bxAFMW1nEYTcVVlAjOchmc9M/3V+8epPQUfifotvcWkWqwArdQALMHQoZIzyG2tzlSR+B7ACscJOVGfsp7PY0rwjUjzx3R5VRQaK9Y4AooooAKKKWgBKKKKACiiigAooooAKKKKACiiigAoop8UbzSLHGjO7nCqoJJPoAOtAHo3g7xLaafYQWOgRy6X4kudy3WsyzBptm3AjtzwI885P3umCati2ji1CPRdFsp9Z1y5kJ+wW6mQkkAlpH5LHOc9AAD0HJuWvwtgvrDw74ZsjDJ4s1TOo6jdSP+60q1UEbXweNoyWHXdgDpX1l8L/BeieCNIhtrDTlNjKyCe5lIM98Tz5suASQTwI8hVHJBOceJi8TTpe8tW+nfzv27I9CjSlLR6HzXo/wR8R6kwj13UZbdiAPsOlorkezS8RjoeAX6V11t+z7pFi0ay6RHPuzmS+u5XbIHomwf5619U6leae3+jwRiNpV2xtwVYdFGRn/AA5HtXBa5eSiBo5JolgUlcM+N3Prxzx2/LrXi1MzxEnZO3pod8MLTW6ufOmvfCLRLQNt0uAYXI+zXMkZznkfMSOMjtXluueCf7NDvZ3EqBRuMN0RjH++OPzAr6C8U3M8TPgTb1YsueUIzyM+vH615BrGov5RJZsNkfP2buMZ9unFelgsRWespXOevRp9FY80trm90K/EsRe2uV6g/ddfQjoyn06Gpb821yi3tjELZxxPbKSRGezKT/CfTtWpcxxXMLeav7kc7R1TPRl9vasNg+k32G2ShRyAfllQ9R+Ir24tS16nnOPL6F/Qr5orqNTPLHl929GwQfUHsfcZPpXpGmahp0lqsL2wUsrKzXL/ADSK33uDl8H1b2ryCVVjlxGzGI/NGT1Knp+PY+4r0Lw9qpFurPHMoVdoWM5UZHVlCewPU/SsMVTuuZGtCetmefahaGwvri1PJhcpnOcjsfyxVaum8dKr6yl0v3bmBH6YOQMHI9cYrma66UueCkzmnHlk0FFFFaEhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABX0V+z1oMmhaFrHjT7OZL+RJLTTyBlkUYWR19DudBuHQK3rXzqTtBPpzX3J4c0RfDHwy8O6YAqXTpZ2zBjtxLI/nyZ7kgIOBya8jOKzhRVNfaf4dTtwNNSqOT6GvbeGJtSu5by6gtru9ZMNPIxhmiwd20TJgkEbTtfIz2NMurzXfDnkz293+5BI8u/wAQyYI5C3C/uyfd1Q9t1dVZ6pA1qgtYzcQK3kzXEa5LuBnYO3JOM9Oafr9zDZ2BlSFCmw70U7s9c5/HGOua+VjVmnqro9lxT2ODv/iFFL9ms7q0ktJ3GUiul8vzuMBgejr1+4xA45HFcnrviaZpAYJpYjDlSOp4J6Z6n29Mc1V8UXlmVaCJfKDMWliwpjYe6MCpwfUfjXn9xfRxr+5uW8l87vs5Z0PbiOQkr/wB+n8PavSo4eM/eWhzTm46GjqOv3h05xIwkRz93kkE9eO3c9P/AK/A6nem4wcgMfvHaeTxzmrOt3U8iNNp4F6yMWlNs3msox1ZMB1xz1XHvXJQXs2oXSx2sT3N1N8qxxKZJHPso5z/AIV7FDDcqvY4qta+hNcTpu6gqfvbDyDz2/pVSSL7ZbtEFHmKS0YUdCOo+hp18Jbe7kgvLeW3u4uHhnQq68dCDz+dNtneMrIM/KwIB7H/ADmuxKyujnbu7MyEIeJgT80ZyM+h6j8+fzrpfDsib2O1Hc9hCGbODjj0rD1SL7LqVwq5Ckkj3B/ya0NCeISlJSVDYG8HA/8ArGrq+9C5NPSVjU8eiPytIZGRtySE7V245XjH+e9cZXUeM3KHTbYvIxgifKyLhlJboc81y9PDK1NCrO82FFFFbmQUUUUAFBNFFAAKKKKACiiigAooooAWkoooA1/C1rY3viTSLfVLqO106W6iW4nlztSPcMk4BOMcfjX2l44uWXWvDdhFbyXE3nXl3HbRDcXZPLgTvxz5nP5ZzXwsx+Vj14PFfWPxKS40H4aSNJKy32laLplgZ1kIkNxOoJB54wjSnPcgV42Z0uerT13uvv6nfg58sZfJnTXvxD8K/DGzu7fxTqrXmrzgH+xtHfzZYxggCWTOyM89Oo9K8x139qq6u4ntdG8HaZaWmTsN7PJcSD06bR+HIr54YbSRSZxjnAJ4961pZRh46zXM/wCuhnPG1Xs7Hp9z8ZbrUj/p+iWPIOXgZlIz7MSOvNNuriC4hV1hnsJXAk2OnIB6MByKm8C/Ce71C3TWdct54bQqZLSw2Hz73H8W3qkQ6lmwDjjjJrc1+2jido1lhubj7886Z8tMfKI0xxgbevftxycqjoQqclJbb2NqaqSjzTZ55M7QypKr7JE6OnBT3DDkfhWgmu6zJb3NrFfsv2lQZXj2RySYHAaRQHI+p+tV9Rh3kyxQ7AO+MD8B+dZQvBHCxkyEQ8YHUnt+ldUVzIxb5WSX1+1xoCWdyBLPY3IW3nzlljZWLR57rkBh6En1qjbM2zleGPUDn0qC6vDeeWqxiONOcZyWY4yxP4AY6AcfWa2BwqFuD2B71vy8sTG92O8Q4+1wsOrQqT+tSaPlZoH5If5DkZB5xgj8evaq+uvu1BkHSNFT9M/1qbS1Z4I9n3xKVBJxjgH+lD/hof22O8WTebrMgySI0VOR04zj9axKu6xJ5uqXjkYJkPFUq1pq0EjObvJsKKKKskKKKKAFpKKKACiilxQAlLSUUAKaSiigAopaSgDb8HaX/bfizQtO25F1ewxsMZyN4z+gNe+/tC687aFc2UZ/daj4haUAd1toNuPoDKvvXlPwTihPxF0y5muIIEsVkut88gRAUX1PA6k/h6V2HxG+InhGa3h07StOTXb2zjkSO/uN8dnbySH53jiyDO3Aw8mFG0YU15eIUpYuFldRX5nXTsqErvVnBfCnw9aeK/iLoelajbrPYTySPcxM7IDGkbu3zKQRwvUV9AeG/DHh/TrKyvrXT7e0dpChgsbFXl+U4ObiYu5yc9AOnPavJf2eYFPjbU752x9h0a7cOecNIFhB9z+9Ne52VuI9ItuQ7eXnBXC4b5s56jg/5zmuLNa8lU5E9LL9TpwVJOHM0Q63rE08EtkqG1jlBM0MYz5oA6TM2Wcjg8nHPAryPWFWODynZVYHJJx1z07+v6V22t3TSAyRMRh8KqdRkYP0rgb+QSmd2befuNxgZ+n1rnwsbG9VnNXpdIWLHKjkYOQP84rnNTjWLSLc8GSa6kJ46BVUAZ/4Ea0tRZl3rnLZznH+cViapNvtrGPdkKJHI9Cz/wD1q9yjHVHm1XuQ2lsZiFGcEZ9q0Tbm2liclXRWGWHAPNRaAi3V1HbDf57N+7Vf4++B75FdhqGlh7NgRiULvKsuCTgdvTP1xTq1OWXKxU4c0bo8+vizXtyX+8ZGz+daGgkvJLCMEnEm09wDz+hz+FRa3HI101w64MmFfno4AB/PGRVG3uJLWZZYmKuvQit7c8LIyvyzLOsqF1S6x91n3DjsQCP51RFaGoyreLHcqeR8jjuPTP6jP0qhVQ+FXFLcSilNJVkhRRRQAtJRRQAUUUUAFFFFAAaKKKACiiigAOMcgEDnmuj1q2SAWkKwiMQ2sO/C4Jdo1Zifclq50RmUiNRlnO0Aep4rrfFSh9RvSVVdkjLkf7OV/korGo7SSNILRs7T4HxmDT/HN8vyutlBbI2CcFpt5H5RV7RqM721vHFaMSII0UqMnAAGD1x2UHjgn2ryf4PQsPBOtsCUN9qtvADjOdqcj/yLXoFxdYaaTAG0tjecKT6ADqeevt7c/O4/3sRL+uiPVwulJHNardCKdJpJTmL7ucuSfXH+f1riddvGYM6KI1xyF459STyT0/Ouo1cgRLK0gMSLw4B2sxwAAOpJx/gPTitYkisVM2rO0e8Hy4EI86T9TtHPX+RGK6MNC7RFV2Rzt0DPuG5WPWSRuFTjuf6VgXckckiLESyRrt3EY3HJJP61Nf6lLqBWNUEcAOUhToPr6mnRWexeV3MRnAPSvZguRannSfM9CguVIKkhgcgg4Irp4PHmrLAltfJbajCowv2uPMgHtIuG/MmsOSIocBfm7j0qOWLMWQOV9KcownbmRMXKOzN3U9V0jWSzpDNYzHort5qEY6bhg9c4yPqa52aEwuVPI6g+oqOirhBQ0WwpS5tWGcZ96WkoqyQooooAKKKKACiiigAFFFFABRRRQAUtFJQAUUUUAX9DQSa1pqtjabmLOfTeKv8AiO9BupraNiSJGaVs5y2eR+ec/wD1qxre5mtJ0ngkaOZDlXXqp9RUY61m4XlzMtStGx7x8N5vsPgjQ4mjAS5vrm5LEcttIUD/AMh4z1610/2VpbSW5uLmO1sIgd95cN5cCg9ge/QHA9MZ7V53/wAJ3o3h3wx4Ys7dE1S/s7DLwkkRxSySNIwYjrjcOBk9QcYrz7xD4s1fxRIjalePLFGcxwL8sUX+6g4H15PvXkLBVK1Rzeiu/wAzv+sQpwUVq7Hd+I/iXYWO+Dw1B512ch9WuUxgdNsMfRR/tEZPpXmcks19NJPcSSTTyHLO5yT9TVYVZt5RGeecjucYr1KdCFFWh/wTinUlUfvF2ytPn5GGxnJFaUdsCrGP7gIyxPJ9vSssX8cK4yZMjDDoD7etVrnU57lQmQkY6InApOMpMalGKNW7jt0H+vjQDnBfJP5dartJYhCBcfNj+EEg/pWP70lWqXmS5+RauY7cbTBKGJHKkHr/AEqqaKK0StoZsKKKKYBRRRQAUUUtACUUppKACiiigArqvh/4FvviD4ij0qzdYUVfNuLh+RBECAWx3OSAB6nsMmuWFezfs3OsfivWixAQ6dySu7/lsmOO+TXNjKsqVCdSG6Rth4KdWMZbM69P2WrQxGQ6/qDqenl2sfI9etcl4r+Aknh7V/D0cWpzS6Xqt3HZSSvEvnQSMSBhAcODjt0PXsazfjZr+oJ8SL+KLULuG2WO2zFHO6oP3a5+UHAr0T4mfF7w1qPhCxfQtVhuNcsNSt7qCBoXxtjLHLZAGBkcZ5ryKcscvZy5+ZT8ttDvlHDPnXLZx89ymP2Xbbz0RvEd+ikDLHT1IGTgYIbn3ouP2YLKGURp4pnkJYKf9EXI5wc/N2rJ+CHjvxTr/wAQZG1LX9Ru41tJpzDJKzR5DLjEf3Rjd0A4qr8Y/HOv6F8SWfTdVu7eNLe3la2ztiZiCTui6EHgkHrS/wBv9v7D2utr7L/IP9m9l7Xk0vYp+B/g7pHi6bXLdtX1GGbSdQktHCwRkGMHCvyepw2QM4xXcv8Ast6Qrsq+JNTZduQ/2SMAHI4Izx160fs3au9xaeNbqQIt1fX0UowPlRmWRj16Dngn8c1leHfEGp3X7Rt/Yzanezac93dr9la4cwlfKYgbM7cA81Nati3WqxhUsoK+y7LyHTp0PZwco35nY8q+JPw/uvh7r32GSYXNlOpktLoDaZUBwcr2YHg9u461u/Cb4W2HxHg1NrrVbqxewdAwihR1dWBxgkjn5W/Suq/ai3f8JD4d3hQwspVIVcDiXt+n61s/s9bNK8H6pqRUCSa9Y72UEKkcYBPPYbm/EV1TxdX6hGsn7zt+ZjGhD606dtDg/H3wo07wbe+HbOHVry4l1m5EQ8yBV8pMqrE4PLBnHHQ812bfs4aLEzLJ4qvyQ4UH7Eig5z0y3P6VN+0K0kdp4c1m3Vt1peEo7LgKSNw4HQFk6D8Olct8G/Fmr618Rmk1XUru5inhmnliL5j3DBB8v7oxk4AHHas41cTUwqrRnayd9tdfTsVKFGFZ05R3tY6H/hnDTEuUSXxDfRo2RtNtGX3YGBwcDn1rJ0H4GaRreoeJbb+3b2P+xr9rMDy490qhAwbGe/zDHsPWj42+K9Z0Lxtp7aTq97bBbRZlEblELGR+dnQ8ADkdq6H4I6ld61pfi/VZWxezX8cjMucBmjOT3Pv+AqHUxccN7d1N7W0Xf0KUKEq3s1Hb/Iq/8M56MiKZPEOpK5HKpao+DnHUcYzxXF6D8GLnxD471/Qbe9Mem6LcGGe7kC+Y3JCgLnG44PsAPoDk+N/Fmu6d49182Wt6lAkN/KIlS4dQoDcDbnGPbFenfATxBfaxq/jHWL6eH7Vdywz3EhQKrMd+cKOASSPatZyxdChKtKd9FbTa7REVQqVFTUbakM/7OujwyGM+INSDeaqBmtowrLtySDn61wms/CuPw/430bSb3UXl0PWZSlrqFuilyM4G5CcAhioPbByPStrWfFWqt8bJ7a41e4OnJqZHktcMIAhXOMZwAa3fHV/BdeM/h6IJbZ4oL8j91KrYBaI5OOnf8uKVOrioTiqk7qUW9ttCpwoyi3GNrOxJL+zro8PltL4g1FFkwV/0eLODz688AmuT+JHwdg8IQ+H30fU7nU5NZuTaxxTQpHh+NvIOOSe/1rsf2g9WuLfStBNpdSwF52OYmZGKiJcEnOSD1H1ryjw54q1nVdd8KadqGoXF3aWmqwzwpOxdkZnQHBPOMAcU8G8VOCryqXWt1b1JxCoRk6Sjrpqelyfs5WllaxxXfiCdtUVB56W8KGFJD1VWJywHTOB69xWH4n+BZ0vRr2+0nVJL6WzUySwzRrHlAMnGD1HXHeug+OXiq8bTdOW0ubuB/tLKZUdo2dNpOODyue3qK0PBmoy3vwo3TyvNK1rcrMzsWdwTIASx5yOPw+tc8cRi1TjXlPRu1rI2dGg5uko7Lc+bOwx3opE+4v0FLX0Z5AUUUUAFFFFABXofwc8b2ngXxXJdag8sdje25tpJY13eUSysrlepAK8gevQ9K88qWC3nun2QQyzP12xoWP5Csq1KNWm6c9mXTm4SUo7o+pviL8N9M8f6TDqdjc28WtiLNtPGR5N5F1UsfQ8/Nzt7+lfLt/YXWl3k9lewSW91A2ySKQYZT/n867rwF8Qb/wAG3KaXqQum0lnyIG3K1s7fxqpxkc5K9D1HPX079oDRYH8LW+p3lnGNYtbhLZLqI8tEc/K/r7ehyOleThp1MHVjhqj5oy+FndVjDEQdaOjW5xP7Ohx4+uE27hLps8fXkbmQZFUPjwrx/EKaKXHnRWdukmOm4Kc4qf4ATvB48kaMKZDYTBc+uUP4dOtVPjlMZ/H0rlkZjZwZZOhOD0rZL/hRf+H9SH/unzO9/Zwnhh0TxP5sbOftEGAHK5zG/H4/zxV7SPAmtw/GS98UNbr/AGNLc3L70lHmYaMgDZwe/wDjVL9myGK40rxLFKCQ1zbkhR82ArH5T65x05rsvh948u7r4g+M9A1a686wsZQ9sjqoMcaMUYAgZPDDqema87FSqQr13TXRX9HZaHXQUZU6Sl30PNP2kbyK613w9Gg2tFZOpjLZKAyfLkdRwO/Wup8KeVoXwKlny6XR066uiQnG6QuF59wV/SvCfHlhe6X4w160v5pJ7yG6kBmkOWkBOVY/VSvt6V9M3/hRbjwInh03otxJZwW80saA7AoQkAEjcflwT71vilCjh6NJu6ve/l/TMqLlUq1J21t/X5HP+OgfEnwYW82kvFZWt6GHO4rt3k47/Mx/OvNvgHtHxCTcu7FjckKBkkhQePf0969vsfDxsPh7c+Ghdy3SrZy2pkZNpcMj7VCjPQkc5/h/CvDvgFIU+IUBP3jZTjn1wKWHmnha8Y7K9vRjrRarU2/It/tBweR40swGJDWKsA3BUGRzjFdH8AZJF8PeIkQSMHuYwwVQR/qmwSCDnB6D1rmvj+xbxfYnIIaxDjA4AMshrpP2f2mGh+IRBsDG5i+/91sIeK0q/wDItjfy/MiH+9v5/kSeI/hDZa1quq6ydSu1e5Z7v7OkKhTnJwHPP5jPtVH9nuUpZeKCCwV1gDkHA27ZP19K4Dxj4h1S28a689rqN7CPtcqhRKy8E8grnH4YxXffs+IJLXxMmQOISQTwVAfIPt0p16dSODl7SV17tvLVCpyhLELlVtzO1n4dt4x8V+Jr2LU0t4o78QgPbs2QY1IJ5GBzgCs2T4eT+CPFvhEm/trxr6+UJ5MZTbtZPvZPcMPpWm3iDV7X4t3ul20+y3vr9fNt2RSHYxAAZIz6DjFdB8SMQ+K/h8ryBk+1FyVIK/M8eTx+NNVa0Zxpt+64/oHJTcXNLVP9TqvH3guDx5YW+66uLZrSUncsYfeSoBB9MdvbrjmvGLjwxD4U+Inhays7ma4L3FrKXkAUh/OxgY6Y212Hxs1i5jsNH+y3M0KmdyphkZRjYARwc9Qf/r15Vo+rX934l0Oe4uZbme3uYRE0r5IxICBk+5/WjL6VX2HM5e7Z6Bipw9pa2ump6j8eLhZre22rgfb5MsTksQhHHsOn1rV8CA2nwwgkEuDLBcleuNw8zjPY9DxXMfFkn+xLBHIklivCGlAIyTGSQM9s5/Kt3wk7SfCy3h6AW1yVLeu5ycc8/wBOPWsHG2Dpr+9/map/7RJ+R4In3F+gpaRfur9BS19CeSFFFFABS0lFABXrn7P7iPxJq0g2eclmpjLnA/1q5ryPFWdP1C60q9hvLKeS3uoTuSRDgj/63qOhrDE0nWpSpp7mtGp7Oam+h7r8SPhbq/inxNPrNveW3lTLFHtm3bvkUKWyARyeR9a0vjXcB/BVyDafZz9qt0yrja5G7HHXdgEmvLj8ZvFpcP8AarPcOOLNAOmOnSua8Q+K9W8UzxS6pdGXyRtjjVQiJ6kKOMnueprzaOCxHPT9q1aG1jsqYmlyy5E7yOx+B0qweNJJWZlC2UnzKoODuTHXgfWq/wAao0i8dziNQIzbxFSBjP3sn65zXN+GPGGp+EnuX0w2ytcqFkaWEOSozwD2HPI71H4l8Vaj4suoLnUmgaaGPylaKIJ8uc4OOuMnFdioT+te26Wsc/tY+w9n1vc9p/ZrvVs7HxI7ShQJYTtJHzfI4HHU8kHj0rE8P3ksP7QeqGPaRPdXUbBxwwKZ5/FRXnvh3x/rvhay+x6XPbRQ+aZ/ntkdt5UKeSMkYAGOlRr441hfFcniYPbDVpMlmFsgjJKbCdg4zj9eawlgpurVnpaasjRYiKhTj/Kz0X4w+HZ5viVoszRtjVfJiJAJJZGAY+/ylTXSfFnxfe+HtFsm0e6ltZ7u6JLqqkFQhLAZBPUj6Yry7Vfi94n1uWymvpbGSaykMsEgs1VkYqVPTrkHv3xWF4h8X6p4nWFdQeFhCxdfLiC8kAH69KmngqjdJVbNR/r/ACKliILncL3ke7fBrxLrPibSLyS8kN3cWN6g8yQgF1dQQpAxkDa56d64v4XWg0X4w6paEFo7Zb2Pcey5GDwfQjp68VxHhH4h6/4Iiu4tGuo4Y7tleUPEH3FRgdfrUkPxJ8Q23iHUNft7i2h1TUEEdxLHaoA44524wCcAkgckZoeCqKVVQsoyWn9feJYiLUOa94s6T47CQ+KNOkcDa9iApBJyBI/OfyP411/7PaKdA17O5sXkTFAcBlEfOfz/ADxXjPiDxXqnigWn9pSxSG0VkiKRKhAOMjjryM/nV7w/8QNc8L6a9hpcsEMLyGRmMWXJOM859h+VaVMJUlhFQVr/APBJhXgq7qPY9C8U/BrV9U8Rapqv2/T4bC7ne5+87SRoxz90KMn6HGe9aHwmtbXR7rxvp8Nw1xbwzRRK7rguAJAHIHTn+dcSnxr8VrgM+nSDJJElmrbs+vNcvbeLdVsvEFxrlrOtvfXDu0gjQCNg3VSnTb7fTvzUfVsTUpSpVWtla3kV7ajCanBPzPYZ/Auo3fxKuvFBurZbSO7E5UMxk+5t446g89ar+O5/M8aeByNshjvCuMDaTvjOPQg/41xlx8Z/FM9vPCj2EAm5Z4bUBwcYyGJJBrnY/GerRTaPOJITNpAb7M7xBiCf4mz94+hNTTwmIclOpbRWX3Mcq9JRcY31d/xPX/G/hK+8XWGnQ21zFFIty7t9qJUAEYHABx24PY1wc3gOXwjfeHbm9vYpZZ9SjiKwq2xACGzvIGT9BWZL8TvEU4USz2zhegMAAH5Vma94u1XxJDBFqEsbpAcpsjCkcYx9AOnpWmHw+JppU21y6k1atGTcknc9g+I3he88UrHFphgKx3BlYv8AL1Q/LkZ6c+nrRo2mT6N4BvNOu5VS6ghmAK5AAO9iAT14IrzGD4l+I7e0S2F3FIiJs3SwhmYe5PU44yfQVT1rxxrWv2v2a8uVMROX8tdpf2bnke1ZRwWI5Y0m1yp3NHiaV3NJ3aObX7q/QUtFFewecFFFFABRRRQAvakoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAClpKKAFpKKKAClpKKAFpKKKACiiigAooooAKKO9FABRSGl70AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFHrQAUUUUAf/Z">
+<div class="brand"><b>Veille stratégique et géopolitique</b><span id="ed-line">Chargement de l'édition…</span></div>
+<div class="stat"><div><span class="dot" id="net-dot"></span><span id="net-txt">En ligne</span></div><div id="next-txt"></div></div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap" id="tabs">
+<a href="#accueil" data-v="accueil">Accueil</a>
+<a href="#tableau" data-v="tableau">Tableau de bord</a>
+<a href="#evenements" data-v="evenements">Événements</a>
+<a href="#risques" data-v="risques">Risques et opportunités</a>
+<a href="#signaux" data-v="signaux">Signaux faibles</a>
+<a href="#briefing" data-v="briefing">Briefing du jour</a>
+</div></nav>
+
+<style>
+main.wrap{padding-top:clamp(22px,3.5vw,44px);padding-bottom:56px}
+.view{display:none}.view.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+.h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+.lede{color:var(--mute);margin:0 0 22px;max-width:70ch}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:6px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,nav a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:13px;color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.hero h1{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.sched{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.sched div{border:1px solid var(--line);border-radius:6px;padding:10px;text-align:center}
+.sched b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:28px}
+.sched .now{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.zones h3{font-size:22px;margin-bottom:4px}
+.zones p{margin:0;color:var(--mute);font-size:15px}
+.big{font-family:"Barlow Condensed",sans-serif;font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1}
+@media(max-width:820px){.hero,.zones{grid-template-columns:1fr}}
+</style>
+<main class="wrap">
+
+<section class="view" id="v-accueil">
+<div class="hero">
+<div>
+<h1>La situation du jour, classée par criticité.</h1>
+<p class="lede" style="margin:0">Une veille ouverte sur l'actualité internationale, africaine et ivoirienne. Sécurité, défense, politique, économie, santé, relations internationales : chaque événement est noté, analysé sous l'angle des risques et des opportunités, et rapporté à ses conséquences pour la Côte d'Ivoire.</p>
+<div class="acts">
+<a class="btn" href="#tableau">Ouvrir le tableau de bord</a>
+<button class="btn alt" id="b-dl" type="button">Télécharger l'application</button>
+<button class="btn alt" id="b-pdf1" type="button">Briefing PDF</button>
+<button class="btn alt" id="b-inst" type="button" hidden>Installer sur l'ordinateur</button>
+</div>
+<p class="note" id="dl-msg">Le fichier téléchargé fonctionne hors ligne, sans connexion, avec la dernière édition embarquée.</p>
+</div>
+<div class="card">
+<div class="note">Indice de tension de l'édition</div>
+<div style="display:flex;align-items:baseline;gap:10px"><span class="big" id="h-idx">–</span><span class="note">/ 100</span></div>
+<div id="h-lvl" style="font-weight:600;margin-bottom:10px"></div>
+<div class="note">Mises à jour quotidiennes, heure d'Abidjan</div>
+<div class="sched" id="sched"><div data-h="6"><b>6h00</b><span class="note">Matin</span></div><div data-h="12"><b>12h00</b><span class="note">Mi-journée</span></div><div data-h="18"><b>18h00</b><span class="note">Soir</span></div></div>
+<p class="note" id="h-ed" style="margin:14px 0 0"></p>
+</div>
+</div>
+<div class="zones">
+<div class="card"><h3>International</h3><p>Grandes puissances, conflits, énergie, marchés, institutions multilatérales.</p><div class="big" id="z-International" style="font-size:36px;margin-top:8px">0</div><span class="note">événements suivis</span></div>
+<div class="card"><h3>Afrique</h3><p>Sahel, golfe de Guinée, Corne, Afrique centrale et australe, organisations régionales.</p><div class="big" id="z-Afrique" style="font-size:36px;margin-top:8px">0</div><span class="note">événements suivis</span></div>
+<div class="card"><h3>Côte d'Ivoire</h3><p>Politique intérieure, économie, défense, filières, diplomatie, signaux du terrain.</p><div class="big" id="z-CI" style="font-size:36px;margin-top:8px">0</div><span class="note">événements suivis</span></div>
+</div>
+</section>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.kpi .v{font-family:"Barlow Condensed",sans-serif;font-size:38px;font-weight:700;line-height:1.05}
+.kpi .l{font-size:14px;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:16px}
+.card h3{font-size:22px;margin-bottom:12px}
+.fig{position:relative;min-height:240px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.zrow{display:grid;grid-template-columns:110px minmax(0,1fr) 30px;gap:10px;align-items:center;margin:10px 0;font-size:15px}
+.bar{display:flex;height:26px;border-radius:4px;overflow:hidden;background:var(--line)}
+.bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.ind{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.ind .v{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700}
+.up{color:var(--c5)}.down{color:var(--c2)}
+.top5 li{margin:0 0 10px;padding-left:4px}
+.top5 small{color:var(--mute)}
+@media(max-width:900px){.kpis,.ind{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-tableau">
+<h2 class="h2">Tableau de bord</h2>
+<p class="lede" id="t-lede"></p>
+<div class="kpis">
+<div class="card kpi"><div class="fig" style="min-height:130px"><svg id="gauge" role="img" aria-label="Jauge de l'indice de tension"></svg></div></div>
+<div class="card kpi"><div class="v" id="k-crit">0</div><div class="l">événements critiques ou élevés</div></div>
+<div class="card kpi"><div class="v" id="k-tot">0</div><div class="l">événements analysés dans l'édition</div></div>
+<div class="card kpi"><div class="v" id="k-sig">0</div><div class="l">signaux faibles détectés</div></div>
+</div>
+<div class="ind" id="ind"></div>
+<div class="grid2">
+<div class="card"><h3>Criticité par zone</h3><div id="zbars"></div><div class="legend" id="clegend"></div></div>
+<div class="card"><h3>Répartition par domaine</h3><div class="fig"><svg id="donut" role="img" aria-label="Répartition des événements par domaine"></svg></div><div class="legend" id="dlegend"></div></div>
+</div>
+<div class="grid2">
+<div class="card"><h3>Évolution de l'indice de tension</h3><div class="fig"><svg id="hist" role="img" aria-label="Historique de l'indice de tension"></svg></div><p class="note" id="hist-note"></p></div>
+<div class="card"><h3>Les cinq points à retenir</h3><ol class="top5" id="top5"></ol></div>
+</div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+select,input[type=search]{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+input[type=search]{flex:1 1 220px}
+.ev{display:grid;grid-template-columns:8px minmax(0,1fr);gap:16px;margin-bottom:12px;padding:16px 18px 16px 0;overflow:hidden}
+.ev .rail{border-radius:0 4px 4px 0}
+.ev h3{font-size:21px;margin:6px 0 6px}
+.ev p{margin:0 0 8px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--mute);align-items:center}
+.chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;color:#fff}
+.chip.c3{color:#1b1b1b}
+.ana{border-left:2px solid var(--gold);padding-left:12px;color:var(--ink)}
+.empty{padding:30px;text-align:center;color:var(--mute)}
+</style>
+<section class="view" id="v-evenements">
+<h2 class="h2">Événements classés par criticité</h2>
+<p class="lede">Du plus critique au moins critique. Chaque fiche donne les faits, la lecture stratégique et la source.</p>
+<div class="filters">
+<select id="f-zone" aria-label="Zone"><option value="">Toutes les zones</option><option>International</option><option>Afrique</option><option>Côte d'Ivoire</option></select>
+<select id="f-dom" aria-label="Domaine"><option value="">Tous les domaines</option></select>
+<select id="f-crit" aria-label="Criticité minimale"><option value="1">Toute criticité</option><option value="3">Significatif et plus</option><option value="4">Élevé et plus</option><option value="5">Critique seulement</option></select>
+<input type="search" id="f-q" placeholder="Rechercher un mot, un pays, un acteur" aria-label="Recherche">
+</div>
+<div id="evlist"></div>
+</section>
+
+<style>
+.mx{display:grid;grid-template-columns:28px repeat(5,minmax(0,1fr));grid-template-rows:repeat(5,minmax(52px,auto)) 28px;gap:3px;font-size:12px}
+.mx .cell{border-radius:3px;display:flex;flex-wrap:wrap;gap:3px;align-content:center;justify-content:center;padding:3px}
+.mx .ax{display:flex;align-items:center;justify-content:center;color:var(--mute)}
+.pin{width:24px;height:24px;border-radius:50%;background:#16181b;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;border:2px solid #fff}
+.rlist{margin:14px 0 0;padding-left:0;list-style:none}
+.rlist li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.opp{margin:0;padding:0;list-style:none}
+.opp li{padding:12px 0;border-bottom:1px solid var(--line)}
+.opp b{display:block}
+.opp span{color:var(--mute);font-size:15px}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--mute);white-space:nowrap}
+</style>
+<section class="view" id="v-risques">
+<h2 class="h2">Risques et opportunités</h2>
+<p class="lede">Matrice probabilité × impact des risques identifiés dans l'édition, et pistes d'action à saisir.</p>
+<div class="grid2">
+<div class="card"><h3>Matrice des risques</h3><div class="mx" id="mx"></div><ul class="rlist" id="rlist"></ul></div>
+<div class="card"><h3>Opportunités</h3><ul class="opp" id="opps"></ul></div>
+</div>
+</section>
+
+<style>
+.sig{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;align-items:center;margin-bottom:12px}
+.sig h3{font-size:21px;margin-bottom:4px}
+.sig p{margin:0 0 6px}
+.meter{display:grid;grid-template-columns:repeat(5,1fr);gap:3px}
+.meter i{height:12px;border-radius:2px;background:var(--line)}
+@media(max-width:600px){.sig{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-signaux">
+<h2 class="h2">Signaux faibles</h2>
+<p class="lede">Ce qui ne fait pas encore les unes mais peut changer la donne. Intensité notée de 1 à 5, horizon estimé.</p>
+<div id="siglist"></div>
+</section>
+
+<style>
+.brief{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px}
+.brief p{margin:0 0 14px;max-width:70ch}
+.brief ol,.brief ul{padding-left:20px;margin:0}
+.brief li{margin-bottom:8px}
+@media(max-width:900px){.brief{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-briefing">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:end;margin-bottom:18px">
+<div><h2 class="h2">Briefing stratégique du jour</h2><p class="lede" style="margin:0" id="b-ed"></p></div>
+<button class="btn" id="b-pdf2" type="button">Générer le rapport PDF</button>
+</div>
+<p class="note" id="pdf-msg" style="margin-top:-6px"></p>
+<div class="brief">
+<div class="card"><h3>Synthèse</h3><p id="b-syn"></p><h3 style="margin-top:8px">Analyse stratégique</h3><div id="b-ana"></div></div>
+<div>
+<div class="card" style="margin-bottom:16px"><h3>Recommandations</h3><ol id="b-rec"></ol></div>
+<div class="card"><h3>Angles morts et réserves</h3><ul id="b-am"></ul></div>
+</div>
+</div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);background:var(--card);padding:22px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#16181b;color:#fff;padding:10px 16px;border-radius:6px;font-size:15px;z-index:20;max-width:92vw}
+</style>
+<footer><div class="wrap">
+<div><b>Développé par STRATEGEO</b> · Conseil en stratégie publique · strategeo-ci.com</div>
+<div id="src-line"></div>
+</div></footer>
+<div class="toast" id="toast" hidden></div>
+
+<!--DATA-->
+<script src="lib/jspdf.umd.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
+const CRIT={5:['Critique','var(--c5)','#c62828'],4:['Élevé','var(--c4)','#ef6c00'],3:['Significatif','var(--c3)','#f2b01e'],2:['Modéré','var(--c2)','#1e88e5'],1:['Faible','var(--c1)','#8a96a0']};
+const DOMC={'Sécurité':'#d84315','Défense':'#6d4c41','Politique':'#7e57c2','Économie':'#00897b','Santé':'#43a047','Relations internationales':'#1e88e5'};
+const ZONES=['International','Afrique',"Côte d'Ivoire"];
+const CACHE='stg-veille-cache-v1';
+const MK='<!--'+'DATA-->';let D=null,embedded=!!window.__EMBEDDED__,fromCache=false,dlApi=null,deskApi=null;
+let PRISTINE='';try{PRISTINE='<!DOCTYPE html>\n'+document.documentElement.outerHTML}catch(e){}
+
+function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toast.k);toast.k=setTimeout(()=>t.hidden=true,4200)}
+function idx(evs){if(!evs||!evs.length)return 0;const c=evs.map(e=>+e.criticite||1).sort((a,b)=>b-a);const top=c.slice(0,5);const tm=top.reduce((a,b)=>a+b,0)/top.length,m=c.reduce((a,b)=>a+b,0)/c.length;return Math.round(100*(0.6*(tm-1)/4+0.4*(m-1)/4))}
+function lvl(i){return i>=75?['Tension très élevée','#c62828']:i>=60?['Tension élevée','#ef6c00']:i>=40?['Tension modérée','#f2b01e']:['Tension contenue','#1e88e5']}
+function fdate(s){try{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return s}}
+function sdate(s){try{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}catch(e){return s}}
+function nextSlot(){const n=new Date();const h=n.getUTCHours()+n.getUTCMinutes()/60;const s=[6,12,18].find(x=>x>h);return s?s+'h00 aujourd\'hui':'6h00 demain'}
+
+async function load(){
+  if(window.__VEILLE__){D=window.__VEILLE__;return}
+  try{const r=await fetch('data/veille.json',{cache:'no-store'});if(!r.ok)throw 0;D=await r.json();try{localStorage.setItem(CACHE,JSON.stringify(D))}catch(e){}fromCache=false}
+  catch(e){try{const c=localStorage.getItem(CACHE);if(c){D=JSON.parse(c);fromCache=true}}catch(_){}}
+}
+function net(){const dot=$('#net-dot'),t=$('#net-txt');dot.className='dot';if(embedded){dot.classList.add('emb');t.textContent='Version hors ligne'}else if(!navigator.onLine||fromCache){dot.classList.add('off');t.textContent='Hors ligne, dernière édition en mémoire'}else t.textContent='En ligne';$('#next-txt').textContent=embedded?'Édition embarquée':'Prochaine mise à jour : '+nextSlot()}
+
+function render(){
+  if(!D){$('#ed-line').textContent='Aucune édition disponible pour le moment.';return}
+  const E=[...D.evenements].sort((a,b)=>b.criticite-a.criticite||String(b.date).localeCompare(String(a.date)));
+  const I=idx(E),L=lvl(I),ed=D.edition||{};
+  const edTxt='Édition du '+fdate(ed.date)+', '+(ed.creneau||'');
+  $('#ed-line').textContent=edTxt;
+  $('#h-idx').textContent=I;$('#h-lvl').textContent=L[0];$('#h-lvl').style.color=L[1];
+  $('#h-ed').textContent=edTxt+'. Référence '+(ed.numero||'')+'.';
+  document.querySelectorAll('#sched div').forEach(d=>d.classList.toggle('now',(ed.creneau||'').startsWith(d.dataset.h+'h')));
+  $('#z-International').textContent=E.filter(e=>e.zone==='International').length;
+  $('#z-Afrique').textContent=E.filter(e=>e.zone==='Afrique').length;
+  $('#z-CI').textContent=E.filter(e=>e.zone==="Côte d'Ivoire").length;
+  // tableau
+  $('#t-lede').textContent=edTxt+'. '+E.length+' événements, '+(D.signaux_faibles||[]).length+' signaux faibles.';
+  $('#k-crit').textContent=E.filter(e=>e.criticite>=4).length;$('#k-tot').textContent=E.length;$('#k-sig').textContent=(D.signaux_faibles||[]).length;
+  $('#ind').innerHTML=(D.indicateurs||[]).map(k=>`<div class="card"><div class="note">${esc(k.libelle)}</div><div class="v ${k.variation==='hausse'?'up':k.variation==='baisse'?'down':''}">${esc(k.valeur)} <span style="font-size:15px">${k.variation==='hausse'?'▲':k.variation==='baisse'?'▼':''}</span></div><div class="note">${esc(k.unite)} · ${esc(k.source)}</div></div>`).join('');
+  $('#zbars').innerHTML=ZONES.map(z=>{const zs=E.filter(e=>e.zone===z);const n=zs.length||1;return `<div class="zrow"><span>${esc(z)}</span><div class="bar">${[5,4,3,2,1].map(c=>{const k=zs.filter(e=>e.criticite===c).length;return k?`<i style="width:${k/n*100}%;background:${CRIT[c][2]}" title="${CRIT[c][0]} : ${k}"></i>`:''}).join('')}</div><b style="text-align:right">${zs.length}</b></div>`}).join('');
+  $('#clegend').innerHTML=[5,4,3,2,1].map(c=>`<span><i style="background:${CRIT[c][2]}"></i>${CRIT[c][0]}</span>`).join('');
+  const doms={};E.forEach(e=>doms[e.domaine]=(doms[e.domaine]||0)+1);
+  $('#dlegend').innerHTML=Object.entries(doms).sort((a,b)=>b[1]-a[1]).map(([d,n])=>`<span><i style="background:${DOMC[d]||'#999'}"></i>${esc(d)} (${n})</span>`).join('');
+  $('#top5').innerHTML=E.slice(0,5).map(e=>`<li><b>${esc(e.titre)}</b><br><small><span class="chip c${e.criticite}" style="background:${CRIT[e.criticite][2]}">${CRIT[e.criticite][0]}</span> ${esc(e.zone)} · ${esc(e.domaine)}</small></li>`).join('');
+  const H=(D.historique||[]);$('#hist-note').textContent=H.length<3?'L\'historique se construit à chaque édition (6h, 12h, 18h). Premier point : '+sdate(H[0]?.date||ed.date):'';
+  // filtres domaines
+  const fd=$('#f-dom');if(fd.options.length<2)Object.keys(DOMC).forEach(d=>{const o=document.createElement('option');o.textContent=d;fd.appendChild(o)});
+  renderEv();
+  // risques
+  const R=D.risques||[];const hc=(p,i)=>{const s=p*i;return s>=16?'rgba(198,40,40,.85)':s>=10?'rgba(239,108,0,.75)':s>=5?'rgba(242,176,30,.6)':'rgba(30,136,229,.35)'};
+  let mx='';for(let p=5;p>=1;p--){mx+=`<div class="ax">${p}</div>`;for(let i=1;i<=5;i++){const pins=R.map((r,k)=>r.probabilite===p&&r.impact===i?`<span class="pin" title="${esc(r.intitule)}">${k+1}</span>`:'').join('');mx+=`<div class="cell" style="background:${hc(p,i)}">${pins}</div>`}}
+  mx+='<div></div>'+[1,2,3,4,5].map(i=>`<div class="ax">${i}</div>`).join('');
+  $('#mx').innerHTML=mx+'';
+  $('#rlist').innerHTML=`<li style="font-size:13px;color:var(--mute)"><span></span><span>Probabilité en ordonnée, impact en abscisse</span><span>P × I</span></li>`+R.map((r,k)=>`<li><span class="pin">${k+1}</span><span>${esc(r.intitule)} <span class="tag">${esc(r.zone)}</span></span><b>${r.probabilite*r.impact}</b></li>`).join('');
+  $('#opps').innerHTML=(D.opportunites||[]).map(o=>`<li><b>${esc(o.intitule)}</b><span>${esc(o.description)}</span> <span class="tag">${esc(o.horizon)}</span></li>`).join('');
+  // signaux
+  $('#siglist').innerHTML=(D.signaux_faibles||[]).sort((a,b)=>b.intensite-a.intensite).map(s=>`<div class="card sig"><div><h3>${esc(s.titre)}</h3><p>${esc(s.description)}</p><div class="meta"><span class="tag">${esc(s.zone)}</span><span>Horizon : ${esc(s.horizon)}</span></div></div><div><div class="note">Intensité ${s.intensite}/5</div><div class="meter">${[1,2,3,4,5].map(n=>`<i style="${n<=s.intensite?'background:'+(s.intensite>=4?'#ef6c00':s.intensite>=3?'#f2b01e':'#1e88e5'):''}"></i>`).join('')}</div></div></div>`).join('')||'<div class="empty">Aucun signal faible dans cette édition.</div>';
+  // briefing
+  $('#b-ed').textContent=edTxt+' · Indice de tension '+I+'/100';
+  $('#b-syn').textContent=D.synthese||'';
+  $('#b-ana').innerHTML=(D.analyse_strategique||[]).map(p=>`<p>${esc(p)}</p>`).join('');
+  $('#b-rec').innerHTML=(D.recommandations||[]).map(r=>`<li>${esc(r)}</li>`).join('');
+  $('#b-am').innerHTML=(D.angles_morts||[]).map(r=>`<li>${esc(r)}</li>`).join('');
+  $('#src-line').textContent='Sources ouvertes balayées : '+(D.sources_balayees||[]).join(', ');
+  drawAll();net();
+}
+function renderEv(){
+  if(!D)return;const z=$('#f-zone').value,d=$('#f-dom').value,c=+$('#f-crit').value,q=$('#f-q').value.trim().toLowerCase();
+  const E=D.evenements.filter(e=>(!z||e.zone===z)&&(!d||e.domaine===d)&&e.criticite>=c&&(!q||(e.titre+' '+e.resume+' '+e.analyse).toLowerCase().includes(q))).sort((a,b)=>b.criticite-a.criticite||String(b.date).localeCompare(String(a.date)));
+  $('#evlist').innerHTML=E.map(e=>`<article class="card ev"><div class="rail" style="background:${CRIT[e.criticite][2]}"></div><div><div class="meta"><span class="chip c${e.criticite}" style="background:${CRIT[e.criticite][2]}">${CRIT[e.criticite][0]} · ${e.criticite}/5</span><span>${esc(e.zone)}</span><span>${esc(e.domaine)}</span><span>${esc(sdate(e.date))}</span><span>Tendance : ${esc(e.tendance)}</span></div><h3>${esc(e.titre)}</h3><p>${esc(e.resume)}</p><p class="ana">${esc(e.analyse)}</p><div class="meta">Source : <a href="${esc(safeUrl(e.source?.url))}" target="_blank" rel="noopener">${esc(e.source?.nom)}</a></div></div></article>`).join('')||'<div class="empty">Aucun événement ne correspond à ces filtres.</div>';
+}
+
+// graphiques SVG
+function gauge(){const s=$('#gauge');if(!s||!D)return;const W=s.clientWidth,H=s.clientHeight;if(!W)return;const I=idx(D.evenements);const r=Math.min(W/2-10,H-28),cx=W/2,cy=H-18;
+  const arc=(a0,a1,col)=>{const p=a=>[cx+r*Math.cos(Math.PI*(1-a)),cy-r*Math.sin(Math.PI*(1-a))];const [x0,y0]=p(a0),[x1,y1]=p(a1);return `<path d="M${x0},${y0} A${r},${r} 0 0 1 ${x1},${y1}" stroke="${col}" stroke-width="14" fill="none"/>`};
+  const a=I/100,px=cx+(r-4)*Math.cos(Math.PI*(1-a)),py=cy-(r-4)*Math.sin(Math.PI*(1-a));
+  s.innerHTML=arc(0,.4,'#1e88e5')+arc(.4,.6,'#f2b01e')+arc(.6,.75,'#ef6c00')+arc(.75,1,'#c62828')+`<line x1="${cx}" y1="${cy}" x2="${px}" y2="${py}" stroke="currentColor" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="5" fill="currentColor"/><text x="${cx}" y="${cy-r*.35}" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="30" fill="currentColor">${I}</text><text x="${cx}" y="${H-2}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">Indice de tension</text>`}
+function donut(){const s=$('#donut');if(!s||!D)return;const W=s.clientWidth,H=s.clientHeight;if(!W)return;const doms={};D.evenements.forEach(e=>doms[e.domaine]=(doms[e.domaine]||0)+1);const ent=Object.entries(doms).sort((a,b)=>b[1]-a[1]);const tot=D.evenements.length;const R=Math.min(W,H)/2-6,r=R*.6,cx=W/2,cy=H/2;let a=-Math.PI/2,out='';
+  ent.forEach(([d,n])=>{const a1=a+2*Math.PI*n/tot;const lg=a1-a>Math.PI?1:0;const P=(rr,t)=>[cx+rr*Math.cos(t),cy+rr*Math.sin(t)];const [x0,y0]=P(R,a),[x1,y1]=P(R,a1),[x2,y2]=P(r,a1),[x3,y3]=P(r,a);
+    out+=ent.length===1?`<circle cx="${cx}" cy="${cy}" r="${(R+r)/2}" stroke="${DOMC[d]||'#999'}" stroke-width="${R-r}" fill="none"/>`:`<path d="M${x0},${y0} A${R},${R} 0 ${lg} 1 ${x1},${y1} L${x2},${y2} A${r},${r} 0 ${lg} 0 ${x3},${y3}Z" fill="${DOMC[d]||'#999'}" stroke="var(--card)" stroke-width="2"><title>${esc(d)} : ${n}</title></path>`;a=a1});
+  s.innerHTML=out+`<text x="${cx}" y="${cy+4}" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="34" fill="currentColor">${tot}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">événements</text>`}
+function hist(){const s=$('#hist');if(!s||!D)return;const W=s.clientWidth,H=s.clientHeight;if(!W)return;const h=(D.historique||[]).slice(-30);const pl=34,pr=12,pt=12,pb=28;const iw=W-pl-pr,ih=H-pt-pb;const X=i=>pl+(h.length<2?iw/2:i*iw/(h.length-1)),Y=v=>pt+ih-(v/100)*ih;
+  let g='';[0,25,50,75,100].forEach(v=>{g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".12"/><text x="${pl-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".6">${v}</text>`});
+  const pts=h.map((p,i)=>`${X(i)},${Y(p.indice)}`).join(' ');
+  const step=Math.max(1,Math.ceil(h.length/(W<520?3:6)));
+  s.innerHTML=g+(h.length>1?`<polyline points="${pts}" fill="none" stroke="#b8923a" stroke-width="2.5"/>`:'')+h.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.indice)}" r="4.5" fill="${lvl(p.indice)[1]}"><title>${esc(sdate(p.date))} ${esc(p.creneau)} : ${p.indice}</title></circle>`+(i%step===0||i===h.length-1?`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".6">${esc(sdate(p.date))}${W>=520?' '+esc(p.creneau||''):''}</text>`:'')).join('')}
+function drawAll(){gauge();donut();hist()}
+const ro=new ResizeObserver(()=>drawAll());['#gauge','#donut','#hist'].forEach(q=>ro.observe($(q)));
+
+// navigation
+function route(){const v=(location.hash||'#accueil').slice(1);const ok=['accueil','tableau','evenements','risques','signaux','briefing'].includes(v)?v:'accueil';document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+ok));document.querySelectorAll('#tabs a').forEach(a=>a.dataset.v===ok?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));requestAnimationFrame(drawAll)}
+addEventListener('hashchange',route);
+['#f-zone','#f-dom','#f-crit'].forEach(q=>$(q).addEventListener('change',renderEv));$('#f-q').addEventListener('input',renderEv);
+addEventListener('online',net);addEventListener('offline',net);
+
+// enregistrement de fichiers
+async function saveFile(name,data){
+  if(dlApi){try{await dlApi.save({filename:name,data});return true}catch(e){if(e&&e.code==='declined')return false;if(!['unavailable','not_granted','capability_disabled','capability_removed','host_unavailable'].includes(e&&e.code))throw e}}
+  const url=URL.createObjectURL(data instanceof Blob?data:new Blob([data]));const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);return true}
+
+// rapport PDF, deux pages au plus
+function pdf(){
+  const J=window.jspdf&&window.jspdf.jsPDF;if(!J)throw new Error('Module PDF indisponible');
+  const doc=new J({unit:'mm',format:'a4'});const W=210,M=16,CW=W-2*M,BOT=280;let y=0,page=1,full=false;
+  const ed=D.edition||{},E=[...D.evenements].sort((a,b)=>b.criticite-a.criticite),I=idx(E);
+  const head=()=>{doc.setFillColor(11,11,11);doc.rect(0,0,W,26,'F');try{doc.addImage($('#logo').src,'JPEG',M,3,20,20)}catch(e){}doc.setTextColor(241,239,233);doc.setFont('helvetica','bold');doc.setFontSize(15);doc.text('BRIEFING STRATÉGIQUE QUOTIDIEN',M+25,12);doc.setFont('helvetica','normal');doc.setFontSize(9);doc.text('Veille internationale, africaine et ivoirienne · '+fdate(ed.date)+' · édition de '+(ed.creneau||''),M+25,18);doc.setDrawColor(184,146,58);doc.setLineWidth(.8);doc.line(0,26,W,26);doc.setTextColor(20,20,20);y=33};
+  const foot=()=>{doc.setFontSize(7.5);doc.setTextColor(110,110,110);doc.text('STRATEGEO · Document de travail confidentiel · Réf. '+(ed.numero||''),M,290);doc.text('Page '+page+' / 2',W-M,290,{align:'right'});doc.setTextColor(20,20,20)};
+  const room=h=>{if(y+h<=BOT)return true;if(page>=2){full=true;return false}foot();doc.addPage();page++;head();return true};
+  const title=t=>{if(y>40)y+=2.5;if(!room(9))return false;doc.setFont('helvetica','bold');doc.setFontSize(10.5);doc.text(t.toUpperCase(),M,y);doc.setDrawColor(184,146,58);doc.setLineWidth(.3);doc.line(M,y+1.4,M+CW,y+1.4);y+=6;return true};
+  const para=(t,sz=9,ind=0,st='normal')=>{doc.setFont('helvetica',st);doc.setFontSize(sz);const lines=doc.splitTextToSize(t,CW-ind);const lh=sz*.42;if(!room(lines.length*lh+1))return false;doc.text(lines,M+ind,y+lh*.8);y+=lines.length*lh+1.2;return true};
+  head();
+  // bandeau indice
+  const L=lvl(I);const rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));doc.setFillColor(...rgb(L[1]));doc.roundedRect(M,y-4,50,8,1.5,1.5,'F');doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(9);doc.text('Indice de tension : '+I+'/100',M+3,y+1.2);doc.setTextColor(20,20,20);doc.setFont('helvetica','normal');doc.text(L[0]+' · '+E.length+' événements · '+E.filter(e=>e.criticite>=4).length+' critiques ou élevés · '+(D.signaux_faibles||[]).length+' signaux faibles',M+54,y+1.2);y+=9;
+  title('Synthèse');para(D.synthese||'',9.2);y+=1.5;
+  title('Événements majeurs, par criticité');
+  for(const e of E.filter(e=>e.criticite>=3).slice(0,8)){const t1=e.titre+'  ['+CRIT[e.criticite][0]+' · '+e.zone+' · '+e.domaine+']';doc.setFont('helvetica','bold');doc.setFontSize(8.8);const n1=doc.splitTextToSize(t1,CW-5).length;doc.setFont('helvetica','normal');doc.setFontSize(8.4);const n2=doc.splitTextToSize(e.analyse,CW-5).length;const hh=n1*8.8*.42+n2*8.4*.42+2.4;if(!room(hh+1))break;doc.setFillColor(...rgb(CRIT[e.criticite][2]));doc.rect(M,y-.4,2,hh-1,'F');para(t1,8.8,5,'bold');para(e.analyse,8.4,5);y+=1}
+  y+=1;title('Analyse stratégique');for(const p of D.analyse_strategique||[]){if(!para(p,8.8))break;y+=.8}
+  if(!full){y+=1;title('Risques prioritaires (probabilité × impact)');for(const r of (D.risques||[]).slice().sort((a,b)=>b.probabilite*b.impact-a.probabilite*a.impact).slice(0,6)){if(!para('• '+r.intitule+' · '+r.zone+' · P'+r.probabilite+' × I'+r.impact+' = '+(r.probabilite*r.impact),8.6,2))break}}
+  if(!full){y+=1.5;title('Opportunités');for(const o of (D.opportunites||[]).slice(0,5)){if(!para('• '+o.intitule+' ('+o.horizon+') : '+o.description,8.6,2))break}}
+  if(!full){y+=1.5;title('Signaux faibles');for(const s of (D.signaux_faibles||[]).slice().sort((a,b)=>b.intensite-a.intensite).slice(0,5)){if(!para('• '+s.titre+' · intensité '+s.intensite+'/5 · '+s.horizon+'. '+s.description,8.6,2))break}}
+  if(!full){y+=1.5;title('Recommandations');(D.recommandations||[]).forEach((r,i)=>{if(!full)para((i+1)+'. '+r,8.8,2)})}
+  if(!full){y+=1.5;title('Angles morts et réserves');(D.angles_morts||[]).forEach(r=>{if(!full)para('• '+r,8.2,2,'italic')})}
+  if(!full&&y+8<=BOT){y+=2;para('Sources ouvertes : '+(D.sources_balayees||[]).join(', ')+'.',7.4)}
+  foot();return doc.output('blob');
+}
+async function doPdf(btn,msg){
+  btn.disabled=true;const o=btn.textContent;btn.textContent='Génération…';
+  try{const b=pdf();const ed=D.edition||{};const ok=await saveFile('Briefing STRATEGEO '+(ed.date||'')+' '+String(ed.creneau||'').replace(':','h')+'.pdf',b);if(msg)msg.textContent=ok?'Rapport PDF généré, deux pages au plus.':'Téléchargement annulé.'}
+  catch(e){if(msg)msg.textContent='Impossible de générer le PDF : '+(e.message||e.code||'erreur');}
+  btn.disabled=false;btn.textContent=o}
+$('#b-pdf1').addEventListener('click',e=>doPdf(e.currentTarget,$('#dl-msg')));
+$('#b-pdf2').addEventListener('click',e=>doPdf(e.currentTarget,$('#pdf-msg')));
+
+// application hors ligne
+async function offlineHtml(){
+  let html='';try{const r=await fetch('index.html',{cache:'no-store'});if(r.ok){const t=await r.text();if(t.includes(MK))html=t}}catch(e){}
+  if(!html)html=PRISTINE;
+  if(!html.includes(MK))throw new Error('modèle introuvable');
+  const tag='<script src="lib/jspdf.umd.min.js"><\/script>';
+  if(html.includes(tag)){const r=await fetch('lib/jspdf.umd.min.js');if(!r.ok)throw new Error('module PDF introuvable');const lib=(await r.text()).replace(/<\/script/gi,'<\\/script');html=html.split(tag).join('<script>'+lib+'<\/script>')}
+  const data='<script>window.__VEILLE__='+JSON.stringify(D).replace(/</g,'\\u003c')+';window.__EMBEDDED__=true;<\/script>';
+  return html.split(MK).join(data);
+}
+$('#b-dl').addEventListener('click',async e=>{const b=e.currentTarget,m=$('#dl-msg');b.disabled=true;
+  try{const h=await offlineHtml();const ok=await saveFile('Veille STRATEGEO '+(D.edition?.date||'')+'.html',new Blob([h],{type:'text/html'}));m.textContent=ok?'Application enregistrée. Ouvrez le fichier dans un navigateur, il fonctionne sans connexion avec l\'édition du '+sdate(D.edition?.date)+'.':'Téléchargement annulé.'}
+  catch(err){m.textContent='Téléchargement impossible : '+(err.message||err.code||'erreur')}b.disabled=false});
+$('#b-inst').addEventListener('click',async()=>{try{if(deskApi?.install){const st=await deskApi.install.state();if(st==='installed')deskApi.install.open?.();else await deskApi.install.request()}}catch(e){toast('Installation impossible ici.')}});
+
+// rafraîchissement automatique
+async function refresh(){if(embedded)return;const prev=D&&D.edition&&D.edition.numero;await load();if(D&&D.edition&&D.edition.numero!==prev){render();if(prev)toast('Nouvelle édition disponible : '+D.edition.creneau)}else net()}
+setInterval(refresh,10*60*1000);
+
+(async()=>{try{if('serviceWorker' in navigator&&/github\.io$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+  route();await load();render();
+  if(embedded){$('#b-dl').hidden=true;$('#dl-msg').textContent='Version hors ligne. Pour une édition plus récente, téléchargez à nouveau l\'application depuis la plateforme en ligne.'}
+  try{if(window.claude&&claude.use){claude.use('downloads').then(x=>{dlApi=x}).catch(()=>{});claude.use('desktop').then(async x=>{deskApi=x;try{const st=await x?.install?.state();if(st==='available'||st==='installed')$('#b-inst').hidden=false}catch(e){}}).catch(()=>{})}}catch(e){}
+})();
+}
+</script>
+</body>
+</html>
