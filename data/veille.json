@@ -2,245 +2,260 @@
   "version": 1,
   "edition": {
     "date": "2026-12-12",
-    "creneau": "6h00",
-    "genere_le": "2026-12-12T05:48:50Z",
-    "prochaine": "12h00",
-    "numero": "STG-VEILLE-2026-12-12-06"
+    "creneau": "12h00",
+    "genere_le": "2026-12-12T11:49:20Z",
+    "prochaine": "18h00",
+    "numero": "STG-VEILLE-2026-12-12-12"
   },
-  "synthese": "La semaine se termine sur deux mouvements contraires. Le Brent a clôturé vendredi à 84,77 dollars, en recul de 7,5 % en cinq séances, porté par l'espoir d'une désescalade avec l'Iran. Le blocus naval américain reste pourtant en place et Téhéran pourrait voir ses revenus pétroliers tarir d'ici fin décembre, ce qui fait craindre des attaques contre la navigation. En Ukraine, deux frappes sur des bus ont tué au moins 25 civils à Zaporijia, quelques heures avant que Donald Trump annonce deux trêves de fêtes acceptées par Moscou. En Afrique, l'ONU redoute un débordement de la guerre soudanaise vers l'Éthiopie et Ebola dépasse 13 000 cas confirmés en RDC. Au Mali, le JNIM tient toujours Tonka sous blocus. Pour la Côte d'Ivoire, le tableau est contrasté : un soutien sécuritaire européen et américain affiché, mais des arrivages de cacao en baisse de 43 % et une tonne à 5 151 dollars, qui pèsent sur les recettes attendues.",
+  "synthese": "La tension retombe d'un cran ce samedi, sans que les causes de fond aient disparu. Gadi Eisenkot a remplacé Benjamin Netanyahu et ne juge pas urgent de frapper l'Iran. À Washington, la Chambre a voté pour encadrer la guerre et Donald Trump pourrait repousser à janvier toute décision militaire. Le Brent a fini la semaine à 84,77 dollars, son plus bas depuis août. En Ukraine, Moscou et Kiev se disent favorables aux trêves de fêtes et à un échange de 3 404 prisonniers, au lendemain d'un attentat à Kiev et de frappes meurtrières sur Zaporijia. En Afrique, la CEDEAO tient dimanche son 70e sommet à Abuja, Ebola approche 13 000 cas confirmés en RDC et le Soudan du Sud glisse vers la famine. Pour la Côte d'Ivoire, la baisse du pétrole soulage la facture énergétique, mais le cacao reste sous pression avec des stocks ICE au plus haut depuis près de trois ans.",
   "analyse_strategique": [
-    "Énergie et Golfe. La baisse du Brent repose sur des signaux politiques, le vote de la Chambre américaine et l'arrivée d'Eisenkot, pas sur une réouverture du Golfe. Le blocus contre l'Iran peut pousser Téhéran à frapper la navigation si ses revenus s'effondrent d'ici fin décembre. Les frappes ukrainiennes sur Oust-Louga touchent en plus l'offre de produits raffinés. Pour Abidjan, la détente est une fenêtre d'achat, pas une tendance sur laquelle bâtir le budget.",
-    "Sahel et Afrique de l'Est. Le JNIM applique à Tonka la méthode du blocus déjà vue ailleurs au Mali, avec des victimes civiles sur les routes. Au Soudan, la montée des tensions à la frontière éthiopienne et l'échec du durcissement des sanctions à l'ONU installent la guerre dans la durée. Ebola progresse dans des zones de combat que les équipes n'atteignent pas. Ces crises captent l'attention de l'Union africaine au moment où la CEDEAO se réunit à Abuja.",
-    "Position ivoirienne. La visite de Kaja Kallas et la livraison américaine à l'AILCT confirment le rôle d'Abidjan comme partenaire sécuritaire de référence des Occidentaux face au Sahel. Le revers est économique : les arrivages de cacao reculent fortement, les cours aussi, et l'échéance du règlement européen contre la déforestation tombe le 30 décembre sans visibilité. La baisse des livraisons électriques du Ghana s'ajoute à ces contraintes, même si de nouveaux projets solaires trouvent leurs financements."
+    "Golfe et énergie. Le changement de gouvernement en Israël et le vote de la Chambre américaine réduisent le risque d'une frappe unilatérale sur l'Iran. Le blocus naval reste pourtant en place et les attaques contre la navigation n'ont pas cessé. La baisse du Brent tient donc à la politique, pas à un retour à la normale dans le détroit d'Ormuz. Pour Abidjan, c'est le moment d'acheter du produit raffiné, pas de réviser le budget sur un baril durablement bas.",
+    "Afrique de l'Ouest et Sahel. Le sommet d'Abuja s'ouvre sans le Mali, le Burkina Faso et le Niger, avec l'ECO et les arriérés de contributions à l'ordre du jour. Dans le même temps, Accra et Cotonou renouent avec Ouagadougou : John Mahama à l'Assemblée burkinabè, Romuald Wadagni au défilé du 11 décembre. Les pays côtiers cherchent un accord de sécurité direct avec l'AES. Abidjan a intérêt à ne pas rester en marge de ce mouvement.",
+    "Position ivoirienne. Les partenaires se bousculent : 143,5 millions d'euros européens pour le cacao, la FAO reçue par le ministre de la Défense, le Maroc engagé sur le PND 2026-2030. Le front intérieur est plus fragile. Les cours du cacao reculent, l'échéance du règlement européen contre la déforestation tombe le 30 décembre et une partie des agents des collectivités est en grève. Les prix à la pompe sont fixés jusqu'au 31 décembre : la révision de janvier dira si la baisse du baril profite aux ménages."
   ],
   "evenements": [
     {
       "id": "e1",
-      "titre": "Ukraine : au moins 25 morts dans deux frappes russes sur des bus à Zaporijia",
+      "titre": "Ukraine : Moscou et Kiev favorables aux trêves de fêtes et à un échange",
       "zone": "International",
-      "domaine": "Sécurité",
-      "criticite": 4,
-      "tendance": "hausse",
+      "domaine": "Relations internationales",
+      "criticite": 3,
+      "tendance": "baisse",
       "date": "2026-12-11",
-      "resume": "Deux frappes russes sur des bus de Zaporijia ont tué au moins 25 personnes vendredi. Le même jour, une voiture piégée a tué à Kiev le général de brigade Serhii Sirchenko et trois autres personnes, première attaque de ce type dans la capitale depuis 2022 selon Reuters. Le SBU parle d'un acte terroriste russe.",
-      "analyse": "Moscou frappe désormais les transports civils en pleine journée, ce qui fragilise d'avance les trêves annoncées. Pour Abidjan, le conflit reste surtout un facteur de prix sur l'énergie et les céréales.",
+      "resume": "Après deux appels séparés avec Donald Trump, Vladimir Poutine a accepté des trêves du 31 décembre au 2 janvier et du 6 au 8 janvier. Une troisième pause, du 24 au 26 décembre, est proposée. Volodymyr Zelensky soutient la démarche sans confirmer chaque date, et les deux camps parlent d'un échange portant sur 3 404 prisonniers.",
+      "analyse": "C'est la première séquence de désescalade concrète depuis des mois, mais elle reste suspendue au respect sur le terrain. Un succès pèserait à la baisse sur les prix du blé et des engrais importés par la Côte d'Ivoire.",
       "source": {
-        "nom": "Reuters",
-        "url": "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/"
+        "nom": "BBC",
+        "url": "https://www.bbc.com/news/articles/c6y80m73jd1go"
       }
     },
     {
       "id": "e2",
-      "titre": "Trump annonce deux trêves de fêtes acceptées par Poutine en Ukraine",
+      "titre": "Ukraine : attentat à Kiev, bus frappé à Zaporijia, 133 drones abattus près de Moscou",
       "zone": "International",
-      "domaine": "Relations internationales",
-      "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-11",
-      "resume": "Après des appels à Vladimir Poutine et Volodymyr Zelensky le 11 décembre, Donald Trump affirme que Moscou accepte un cessez-le-feu du 31 décembre au 2 janvier, puis du 6 au 8 janvier. Un important échange de prisonniers est aussi annoncé. Zelensky s'est dit favorable à la proposition.",
-      "analyse": "Deux pauses de trois jours ne font pas un processus de paix, et Poutine a dit la veille que ses troupes poursuivraient l'offensive dans l'est. Le respect effectif de ces trêves sera un premier test de la médiation américaine.",
+      "domaine": "Sécurité",
+      "criticite": 4,
+      "tendance": "hausse",
+      "date": "2026-12-12",
+      "resume": "Une frappe russe sur un bus de Zaporijia a tué 20 personnes vendredi, après une première frappe sur un minibus qui en a tué cinq. À Kiev, une voiture piégée a tué quatre personnes, dont le général de brigade Serhiy Sirchenko. Le maire de Moscou affirme de son côté que 133 drones ukrainiens ont été abattus en douze heures autour de la capitale.",
+      "analyse": "L'intensité des frappes juste avant les trêves fragilise l'annonce de Washington. Chaque camp cherche à négocier en position de force.",
       "source": {
-        "nom": "RFE/RL",
-        "url": "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html"
+        "nom": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call"
       }
     },
     {
       "id": "e3",
-      "titre": "Pétrole : le Brent finit la semaine à 84,77 dollars, en recul de 7,5 %",
+      "titre": "Israël : Gadi Eisenkot succède à Netanyahu et ne juge pas urgent de frapper l'Iran",
+      "zone": "International",
+      "domaine": "Politique",
+      "criticite": 3,
+      "tendance": "baisse",
+      "date": "2026-12-11",
+      "resume": "La Knesset a investi le gouvernement minoritaire de Gadi Eisenkot par 58 voix contre 50, mettant fin au mandat de Benjamin Netanyahu. L'ancien chef d'état-major promet que la capacité de défense d'Israël reste intacte. Il ne voit pas, selon Iran International, de justification nouvelle à une attaque immédiate contre l'Iran.",
+      "analyse": "Le risque d'une frappe israélienne unilatérale recule, ce qui retire une partie de la prime de risque sur le pétrole. La majorité très étroite rend toutefois ce gouvernement vulnérable.",
+      "source": {
+        "nom": "Iran International",
+        "url": "https://www.iranintl.com/en/202612112068"
+      }
+    },
+    {
+      "id": "e4",
+      "titre": "États-Unis : la Chambre veut encadrer la guerre contre l'Iran",
+      "zone": "International",
+      "domaine": "Relations internationales",
+      "criticite": 3,
+      "tendance": "baisse",
+      "date": "2026-12-11",
+      "resume": "La Chambre des représentants a adopté une résolution demandant l'arrêt des hostilités contre l'Iran faute d'autorisation du Congrès. Elle a aussi voté, par 344 voix contre 74, la prolongation du financement de l'État fédéral jusqu'au 19 mars. Donald Trump pourrait repousser à janvier toute décision militaire, tout en restant sceptique sur une négociation avec Téhéran.",
+      "analyse": "Le Congrès réduit la marge de manœuvre de la Maison Blanche, mais le blocus naval n'est pas levé. Les attaques contre la navigation restent possibles.",
+      "source": {
+        "nom": "Iran International",
+        "url": "https://www.iranintl.com/en/202612112068"
+      }
+    },
+    {
+      "id": "e5",
+      "titre": "Pétrole : le Brent recule de 6 % à 84,77 dollars, plus bas depuis août",
       "zone": "International",
       "domaine": "Économie",
       "criticite": 3,
       "tendance": "baisse",
       "date": "2026-12-11",
-      "resume": "Le Brent a terminé vendredi à 84,77 dollars et le WTI à 77,20 dollars. Sur la semaine, les deux références perdent respectivement 7,49 % et 7,16 %. Le marché parie sur une désescalade avec l'Iran après le vote de la Chambre américaine et le départ de Benjamin Netanyahu.",
-      "analyse": "La facture pétrolière ivoirienne s'allège, mais la baisse repose sur des anticipations. Le blocus naval contre l'Iran reste en place et peut inverser la tendance en quelques séances.",
+      "resume": "Le Brent a perdu 5,41 dollars vendredi pour finir à 84,77 dollars le baril, et le WTI est tombé à 77,20 dollars. Les stocks en hausse, la crainte d'un ralentissement américain et les signaux de détente avec l'Iran ont pesé. L'AIE prévoit par ailleurs un excédent de marché plus faible pour 2027.",
+      "analyse": "Bonne nouvelle pour la facture d'importation ivoirienne et pour les subventions aux carburants. Le recul reste fragile tant que la navigation dans le Golfe est menacée.",
       "source": {
-        "nom": "EnergyNow",
-        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
       }
     },
     {
-      "id": "e4",
-      "titre": "Iran : le blocus américain pourrait tarir ses revenus pétroliers d'ici fin décembre",
-      "zone": "International",
-      "domaine": "Sécurité",
-      "criticite": 4,
-      "tendance": "hausse",
-      "date": "2026-12-11",
-      "resume": "Selon des analystes cités par CNBC, l'Iran pourrait épuiser ses revenus pétroliers d'ici la fin du mois, sous l'effet des restrictions à l'exportation imposées en juillet. Ils s'attendent à une intensification des attaques iraniennes contre la navigation commerciale. Le régime ne serait pas au bord de l'effondrement, mais l'inflation et la contraction de l'économie alimentent les tensions internes.",
-      "analyse": "C'est le principal risque de rebond du brut. Un incident majeur dans le Golfe effacerait en quelques jours la détente de la semaine sur les prix des carburants en Afrique de l'Ouest.",
-      "source": {
-        "nom": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
-      }
-    },
-    {
-      "id": "e5",
-      "titre": "Kiev frappe le site Novatek d'Oust-Louga et une usine de semi-conducteurs",
-      "zone": "International",
-      "domaine": "Défense",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-11",
-      "resume": "L'état-major ukrainien revendique une frappe sur le site Novatek d'Oust-Louga, dans la région de Leningrad, à environ 850 km de la frontière. Le complexe traite plus de six millions de tonnes de condensat de gaz par an et le gouverneur a reconnu un incendie dans le port. L'usine de semi-conducteurs de Bolkhov, qui fournit des composants pour missiles, a aussi été touchée.",
-      "analyse": "Kiev vise désormais les capacités d'export russes en Baltique. Ces frappes ajoutent une incertitude sur l'offre de produits raffinés que la baisse du Brent ne reflète pas encore.",
-      "source": {
-        "nom": "ISW",
-        "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-11-2026/"
-      }
-    },
-    {
-      "id": "e6",
-      "titre": "Soudan : l'ONU redoute une escalade à la frontière éthiopienne",
+      "id": "a1",
+      "titre": "CEDEAO : 70e sommet dimanche à Abuja, l'ECO revient à l'ordre du jour",
       "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 4,
-      "tendance": "hausse",
+      "domaine": "Politique",
+      "criticite": 3,
+      "tendance": "stable",
       "date": "2026-12-11",
-      "resume": "Le Haut-Commissaire aux droits de l'homme, Volker Türk, a mis en garde contre une escalade sur le front oriental du Soudan, après un exposé de l'ambassadeur soudanais à Genève. L'armée et les FSR renforcent leurs positions, et les paramilitaires se mobiliseraient pour des attaques dans l'État de Gedaref. Khartoum accuse l'Éthiopie de les soutenir.",
-      "analyse": "Le risque d'un conflit qui déborde dans la Corne monte d'un cran. L'Union africaine et les partenaires du Golfe y consacreront une attention qui manquera au Sahel.",
+      "resume": "Les chefs d'État de la CEDEAO se retrouvent dimanche 13 décembre à Abuja, près de deux ans après le départ du Mali, du Burkina Faso et du Niger. Le président de la Commission, Birame Diop, a placé le lancement de la monnaie ECO prévu en 2027 en tête des priorités présentées aux ministres. La collecte du prélèvement communautaire figure aussi au menu.",
+      "analyse": "Pour la Côte d'Ivoire, membre de l'UEMOA, le calendrier de l'ECO pose la question de l'articulation avec le franc CFA. Le sommet dira aussi si l'organisation retrouve des moyens financiers.",
       "source": {
-        "nom": "Asharq Al-Awsat",
-        "url": "https://english.aawsat.com/arab-world/5351498-un-warns-escalation-eastern-sudan-horn-africa-spillover"
+        "nom": "News Ghana",
+        "url": "https://newsghana.com.gh/ecowas-puts-the-eco-back-on-the-abuja-agenda/"
       }
     },
     {
-      "id": "e7",
-      "titre": "Soudan : Washington échoue à durcir les sanctions au Conseil de sécurité",
+      "id": "a2",
+      "titre": "Soudan : l'ONU prolonge les sanctions de deux mois seulement",
       "zone": "Afrique",
       "domaine": "Relations internationales",
       "criticite": 3,
       "tendance": "stable",
       "date": "2026-12-11",
-      "resume": "Les États-Unis ont présenté cette semaine un projet réduit, renonçant à un embargo national sur les armes au profit de restrictions plus strictes sur les drones au Darfour. Faute de soutien suffisant, le Conseil de sécurité s'est contenté d'une nouvelle mesure provisoire. En parallèle, le projet de loi de défense américain prévoit de surveiller les soutiens étrangers aux belligérants.",
-      "analyse": "Le blocage confirme que la pression internationale sur les fournisseurs d'armes restera faible. La guerre soudanaise est partie pour durer en 2027.",
+      "resume": "Le Conseil de sécurité a prolongé à l'unanimité, par la résolution 2841, l'embargo sur les armes et les sanctions ciblées jusqu'au 12 février 2027. Le groupe d'experts est maintenu jusqu'au 12 mars 2027. Les États-Unis voulaient élargir les mesures, la Russie s'y est opposée.",
+      "analyse": "Un renouvellement court qui reporte le débat sans changer la donne sur le terrain. La guerre s'installe dans la durée et continue d'absorber l'attention de l'Union africaine.",
       "source": {
-        "nom": "Mada Masr",
-        "url": "https://www.madamasr.com/en/2026/12/11/news/u/scaled-back-un-arms-embargo-still-stalls-sudan-folded-into-us-defense-bill-petroleum-minister-out-in-govt-reshuffle-after-leading-china-fuel-push-zalingei-prison-break-underlines-rsf-political-woes/"
+        "nom": "DNE Africa",
+        "url": "https://africa.dailynewsegypt.com/sudan-sanctions-un-rollover/"
       }
     },
     {
-      "id": "e8",
-      "titre": "RDC : Ebola dépasse 13 000 cas confirmés, l'OMS réclame une trêve",
+      "id": "a3",
+      "titre": "Soudan du Sud : plus de 100 000 personnes menacées de famine avant les élections",
+      "zone": "Afrique",
+      "domaine": "Politique",
+      "criticite": 3,
+      "tendance": "hausse",
+      "date": "2026-12-11",
+      "resume": "Selon la dernière analyse IPC, huit zones de cinq comtés, dont Akobo et Uror, sont exposées à la famine entre avril et juillet 2027. Plus de 100 000 personnes sont concernées. Les agences de l'ONU craignent aussi des violences autour des premières élections du pays, prévues en février.",
+      "analyse": "Une crise de plus dans une Corne de l'Afrique déjà instable. Elle pèsera sur les financements humanitaires disponibles pour l'Afrique de l'Ouest.",
+      "source": {
+        "nom": "RFI",
+        "url": "https://www.rfi.fr/en/africa/20261211-un-raises-alarm-over-famine-and-violence-in-south-sudan-ahead-of-elections"
+      }
+    },
+    {
+      "id": "a4",
+      "titre": "RDC : Ebola approche 13 000 cas confirmés, létalité proche de 50 %",
       "zone": "Afrique",
       "domaine": "Santé",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-11",
-      "resume": "Depuis mai, 13 037 cas confirmés et 6 495 décès ont été enregistrés dans l'est de la RDC, soit une létalité proche de 50 %. Les combats près d'un camp de déplacés gênent la riposte, et 50 décès confirmés, dont 35 dans la communauté, ont été signalés en une journée. L'OMS plaide pour une trêve de six mois afin d'atteindre les patients.",
-      "analyse": "Les décès hors des centres de traitement signalent une circulation que les équipes ne contrôlent plus. Le risque d'importation en Afrique de l'Ouest reste faible, mais il justifie le maintien des contrôles aux points d'entrée ivoiriens.",
+      "resume": "Selon le dernier rapport d'Africa CDC, la RDC compte 12 956 cas confirmés et 6 445 décès, soit une létalité de 49,7 %. Le Kenya signale 9 cas et 2 décès, l'Ouganda 20 cas et 2 décès. Le directeur général de l'OMS demande au Conseil de sécurité une trêve de six mois pour atteindre les zones touchées.",
+      "analyse": "La présence de cas au Kenya et en Ouganda montre que l'épidémie déborde déjà. La vigilance aux points d'entrée ivoiriens reste justifiée.",
       "source": {
-        "nom": "ONU Info",
-        "url": "https://news.un.org/en/story/2026/12/1168991"
+        "nom": "Kivu Morning Post",
+        "url": "https://kivumorningpost.com/2026/12/11/ebola-en-rdc-pres-de-13-000-cas-confirmes-et-une-letalite-de-497/"
       }
     },
     {
-      "id": "e9",
-      "titre": "Mali : huit civils tués par un engin explosif près de Tonka, sous blocus",
+      "id": "a5",
+      "titre": "Nigeria : fin de l'épidémie d'Ebola, le paludisme regagne du terrain",
       "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 4,
-      "tendance": "hausse",
-      "date": "2026-12-09",
-      "resume": "Au moins huit personnes, dont deux femmes et deux enfants, ont été tuées par un engin explosif sur la route nationale 33, près de Tonka, selon la Commission nationale des droits de l'homme. La ville est soumise à un blocus du JNIM depuis début décembre. Les représailles jihadistes se sont multipliées après le déploiement de troupes maliennes et russes.",
-      "analyse": "Le JNIM étend sa stratégie d'étranglement économique à une zone rizicole du nord. La pression sur les axes maliens finit toujours par peser sur le corridor Abidjan-Bamako.",
-      "source": {
-        "nom": "Dakaractu",
-        "url": "https://www.dakaractu.com/Mali-huit-personnes-tuees-par-un-engin-explosif-dans-le-nord-dont-deux-enfants_a278991.html"
-      }
-    },
-    {
-      "id": "e10",
-      "titre": "Plateau : Tinubu ordonne la reconstruction des maisons détruites à Barkin Ladi",
-      "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-11",
-      "resume": "En visite à Barkin Ladi sur instruction du président, le vice-président Kashim Shettima a annoncé la reconstruction immédiate des habitations détruites et l'envoi de secours. Le ministère de l'Action humanitaire et la NEMA sont chargés de la réponse. Shettima a promis que les auteurs seraient poursuivis.",
-      "analyse": "La réponse reste humanitaire, sans mesure sécuritaire nouvelle. À cinq semaines de la présidentielle du 16 janvier, la violence intercommunautaire du centre du pays devient un enjeu de campagne.",
-      "source": {
-        "nom": "Channels TV",
-        "url": "https://www.channelstv.com/2026/12/11/plateau-attacks-tinubu-orders-immediate-rebuilding-of-destroyed-homes-relief-for-victims/"
-      }
-    },
-    {
-      "id": "e11",
-      "titre": "CEDEAO : sommet dimanche à Abuja sur fond d'arriérés",
-      "zone": "Afrique",
-      "domaine": "Politique",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-07",
-      "resume": "Les chefs d'État de la CEDEAO se réunissent dimanche 13 décembre à Abuja. L'organisation accuse environ 873 millions de dollars d'arriérés sur le prélèvement communautaire et n'avait exécuté que 46,4 % de son budget 2026 fin octobre. Le départ du Mali, du Burkina Faso et du Niger a réduit sa base de contribution.",
-      "analyse": "La crise budgétaire limite la capacité de la CEDEAO à financer sa force en attente. La Côte d'Ivoire, gros contributeur, sera sollicitée.",
-      "source": {
-        "nom": "Africtelegraph",
-        "url": "https://africtelegraph.com/blog/la-cedeao-traverse-une-crise-budgetaire-avant-le-sommet-dabuja/"
-      }
-    },
-    {
-      "id": "e12",
-      "titre": "UE : Kaja Kallas se dit prête à renforcer l'aide militaire à la Côte d'Ivoire",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Relations internationales",
-      "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-08",
-      "resume": "Reçue par le président Ouattara à Yamoussoukro, la cheffe de la diplomatie européenne a rappelé les 35 millions d'euros d'assistance militaire engagés via la Facilité européenne pour la paix et les 14 millions investis dans l'AILCT. Elle a cité 143,5 millions d'euros de Team Europe pour la filière cacao. Sur le règlement contre la déforestation, dont l'échéance tombe le 30 décembre, elle a indiqué que la discussion restait ouverte.",
-      "analyse": "Bruxelles fait d'Abidjan son partenaire sécuritaire de référence face au Sahel. L'incertitude sur le règlement déforestation, à moins de trois semaines de l'échéance, reste le point le plus sensible pour les exportateurs.",
-      "source": {
-        "nom": "SEAE",
-        "url": "https://www.eeas.europa.eu/eeas/cote-divoire-press-point-high-representativevice-president-kaja-kallas_en"
-      }
-    },
-    {
-      "id": "e13",
-      "titre": "Jacqueville : les États-Unis livrent un stand de tir de 1 000 mètres à l'AILCT",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Défense",
+      "domaine": "Santé",
       "criticite": 2,
-      "tendance": "hausse",
-      "date": "2026-12-11",
-      "resume": "Financé par l'AFRICOM, le stand a été inauguré en présence du général américain William Temple et du général de brigade Joseph Allah Kouamé. Il permet l'entraînement au tir longue distance des forces de la région. Il complète un stand de 300 mètres livré plus tôt dans l'année.",
-      "analyse": "Washington et Bruxelles investissent la même semaine dans l'académie de Jacqueville. L'AILCT s'installe comme point d'ancrage occidental de la formation antiterroriste en Afrique de l'Ouest.",
+      "tendance": "stable",
+      "date": "2026-12-12",
+      "resume": "Le Nigeria a déclaré la fin de son épidémie d'Ebola. Le Rapport mondial sur le paludisme 2026 constate en revanche des progrès à l'arrêt en Afrique, une hausse des cas et des décès, surtout chez les jeunes enfants, et des résistances qui s'étendent.",
+      "analyse": "La fin d'Ebola au Nigeria réduit un risque de proximité pour la sous-région. Le paludisme, lui, reste la première menace sanitaire en Côte d'Ivoire.",
       "source": {
-        "nom": "Military Africa",
-        "url": "https://www.military.africa/2026/12/us-1000-metre-range-cote-divoire-ailct-jacqueville/"
+        "nom": "Agence Ecofin",
+        "url": "https://www.agenceecofin.com/actualites-services/1212-144360-point-sante-le-paludisme-regagne-du-terrain-en-afrique-le-nigeria-tourne-la-page-ebola"
       }
     },
     {
-      "id": "e14",
-      "titre": "Cacao : arrivages ivoiriens en baisse de 43 %, stocks ICE au plus haut",
+      "id": "a6",
+      "titre": "Africa CDC : les ministres de la Santé statuent sur le sort de Jean Kaseya",
+      "zone": "Afrique",
+      "domaine": "Santé",
+      "criticite": 2,
+      "tendance": "stable",
+      "date": "2026-12-11",
+      "resume": "Le conseil d'administration d'Africa CDC, qui réunit les ministres africains de la Santé, devait dire vendredi s'il recommande la reconduction de son directeur, Jean Kaseya. Celui-ci fait face à des critiques sur ses résultats et le climat de travail interne. L'agence pilote en parallèle la riposte à Ebola en RDC.",
+      "analyse": "Une crise de direction en pleine épidémie affaiblirait la coordination continentale. L'issue de la réunion n'était pas connue à l'heure de ce passage.",
+      "source": {
+        "nom": "Zonebourse (Reuters)",
+        "url": "https://www.zonebourse.com/actualite-bourse/le-conseil-da-administration-de-la-agence-sanitaire-africaine-se-reunit-pour-decider-du-sort-de-so-ce7850d8d088f224"
+      }
+    },
+    {
+      "id": "a7",
+      "titre": "Burkina Faso : Mahama promet la solidarité du Ghana contre le terrorisme",
+      "zone": "Afrique",
+      "domaine": "Défense",
+      "criticite": 3,
+      "tendance": "hausse",
+      "date": "2026-12-11",
+      "resume": "Devant l'Assemblée législative burkinabè, John Mahama a rendu hommage aux victimes ghanéennes d'une récente attaque terroriste. Il a plaidé pour une coopération renforcée, dans le cadre de l'Initiative d'Accra et d'un possible accord entre le Sahel et le golfe de Guinée.",
+      "analyse": "Accra prend une longueur d'avance dans le dialogue sécuritaire avec l'AES. Un accord Sahel-golfe de Guinée concernerait directement la frontière nord ivoirienne.",
+      "source": {
+        "nom": "Ghana News Agency",
+        "url": "https://gna.org.gh/2026/12/president-mahama-pledges-ghanas-unwavering-solidarity-with-burkina-faso-against-terrorism/"
+      }
+    },
+    {
+      "id": "a8",
+      "titre": "Bénin : Romuald Wadagni à Ouagadougou pour le 66e anniversaire de l'indépendance",
+      "zone": "Afrique",
+      "domaine": "Relations internationales",
+      "criticite": 2,
+      "tendance": "baisse",
+      "date": "2026-12-11",
+      "resume": "Le président béninois a assisté le 11 décembre au défilé aux côtés du capitaine Ibrahim Traoré. C'est sa deuxième visite en six mois, après des années de brouille sous Patrice Talon. Le commerce par le port de Cotonou, la sécurité face aux jihadistes et l'énergie étaient au programme.",
+      "analyse": "Le dégel entre Cotonou et Ouagadougou peut détourner une partie du trafic burkinabè au détriment du port d'Abidjan. Il montre aussi que le dialogue direct avec l'AES devient la norme chez les côtiers.",
+      "source": {
+        "nom": "Afrique sur 7",
+        "url": "https://www.afrique-sur7.fr/romuald-wadagni-ouagadougou-11-decembre-burkina"
+      }
+    },
+    {
+      "id": "c1",
+      "titre": "Collectivités territoriales : grève partielle des agents, syndicats divisés",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Politique",
+      "criticite": 2,
+      "tendance": "stable",
+      "date": "2026-12-12",
+      "resume": "Une partie des agents des collectivités est en grève pour des indemnités de logement et de transport et le paiement de primes de fin d'année. Le mouvement touche Cocody mais pas toutes les communes. Les non-grévistes, reçus jeudi au ministère de l'Intérieur, évoquent une revalorisation de la prime de transport dès 2027 et la signature de quatre arrêtés sur la police municipale.",
+      "analyse": "La division syndicale limite l'impact immédiat. Le dossier reste ouvert depuis deux ans et peut ressurgir début 2027 si les engagements tardent.",
+      "source": {
+        "nom": "RFI",
+        "url": "https://www.rfi.fr/fr/afrique/20261212-c%C3%B4te-d-ivoire-gr%C3%A8ve-des-agents-des-collectivit%C3%A9s-territoriales"
+      }
+    },
+    {
+      "id": "c2",
+      "titre": "Cacao : stocks ICE au plus haut depuis près de trois ans, cours en repli",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 3,
       "tendance": "baisse",
       "date": "2026-12-11",
-      "resume": "Du 1er octobre au 6 décembre, 454 466 tonnes de cacao sont arrivées aux ports ivoiriens, contre 804 288 un an plus tôt, selon Bloomberg. Les stocks certifiés ICE atteignent 4 013 753 sacs, un sommet depuis deux ans et demi. Le contrat de mars à New York est tombé à son plus bas depuis trois semaines.",
-      "analyse": "Les cours baissent alors que l'offre ivoirienne recule : les stocks et la réduction du poids du cacao dans les indices pèsent plus que la récolte. Faibles volumes et prix bas, la combinaison frappe directement les recettes d'exportation.",
+      "resume": "Le cacao de mars à New York a cédé 0,98 % vendredi et touché un plus bas de trois semaines. Les stocks surveillés par l'ICE sont au plus haut depuis deux ans et neuf mois. Les arrivages aux ports ivoiriens restent en baisse de 43 % sur un an, et un El Niño fort menace les rendements à moyen terme.",
+      "analyse": "Des arrivages faibles qui ne font pas monter les prix : le marché n'a pas besoin du cacao ivoirien à court terme. La pression sur les recettes de la campagne 2026/27 persiste.",
       "source": {
         "nom": "Barchart via TradingView",
-        "url": "https://www.tradingview.com/news/barchart:336f7dd3a094b:0-cocoa-pressured-by-abundant-supplies/"
+        "url": "https://www.tradingview.com/news/barchart:48ab268fa094b:0-cocoa-pressured-by-rising-ice-inventories/"
       }
     },
     {
-      "id": "e15",
-      "titre": "Énergie : 42,4 millions d'euros pour la centrale solaire de Tongon",
+      "id": "c3",
+      "titre": "UE : 143,5 millions d'euros pour la filière cacao ivoirienne",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 2,
-      "tendance": "hausse",
+      "tendance": "stable",
       "date": "2026-12-11",
-      "resume": "Le fonds EAAIF, géré par Ninety One, et la banque allemande DEG apportent 42,4 millions d'euros de dette senior à Tongon Solar, une centrale photovoltaïque de 52 MWc dans le nord du pays. Le projet relève d'une concession de 25 ans et CI-Énergies achètera l'électricité en take-or-pay. EAAIF finance déjà le projet solaire de Ferké.",
-      "analyse": "Le bouclage tombe au moment où les livraisons ghanéennes chutent. Chaque mégawatt solaire ajouté au nord réduit la dépendance du réseau aux échanges régionaux.",
+      "resume": "L'initiative Team Europe mobilise 143,5 millions d'euros pour une filière cacao plus durable. L'objectif ivoirien est de transformer localement 50 % de la production d'ici 2030. Le cacao pèse 17 % du PIB et environ 40 % de la population active.",
+      "analyse": "Un appui utile, mais qui ne règle pas la question immédiate de l'échéance du règlement européen contre la déforestation, fixée au 30 décembre et toujours en discussion à Bruxelles.",
       "source": {
-        "nom": "Africa Private Equity News",
-        "url": "https://www.africaprivateequitynews.com/p/cote-divoire-eaaif-and-deg-provide"
+        "nom": "Agence Ecofin",
+        "url": "https://www.agenceecofin.com/actualites/1112-144359-cote-d-ivoire-l-ue-renforce-son-appui-a-la-filiere-cacao"
       }
     },
     {
-      "id": "e16",
+      "id": "c4",
       "titre": "Électricité : livraisons du Ghana à la Côte d'Ivoire ramenées de 90 à 40 MW",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
@@ -248,84 +263,99 @@
       "tendance": "stable",
       "date": "2026-12-11",
       "resume": "Aux heures de pointe, le Ghana a réduit ses exportations de 370 à 40 MW ; la Côte d'Ivoire passe de 90 à 40 MW, le Togo et le Bénin sont totalement coupés. Devant les sénateurs, le ministre Mamadou Sangafowa-Coulibaly a mis en avant plus de 3 000 MW installés pour des besoins d'un peu plus de 2 000 MW. Accra espère récupérer 500 à 600 MW d'ici une à deux semaines.",
-      "analyse": "Pas d'annonce nouvelle depuis jeudi. Capacité installée et puissance disponible ne se confondent pas : si la maintenance ghanéenne traîne, des délestages ponctuels ne sont pas à exclure.",
+      "analyse": "Aucun fait nouveau depuis jeudi. Capacité installée et puissance disponible ne se confondent pas : si la maintenance ghanéenne traîne, des délestages ponctuels restent possibles.",
       "source": {
         "nom": "Connectionivoirienne",
         "url": "https://connectionivoirienne.net/2026/12/11/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-le-togo-le-benin-et-le-burkina-faso-egalement-touches/"
       }
     },
     {
-      "id": "e17",
-      "titre": "Cacao : audit réclamé sur les 291 milliards FCFA du stock résiduel",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Politique",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-11",
-      "resume": "La CNMA-CI, par la voix de Bilé Bilé, exige un audit du stock résiduel de cacao évalué à 291 milliards FCFA et menace de saisir le pôle pénal économique et financier. Selon KOACI, 64 coopératives sont soupçonnées de fraude. Bruno Koné annonce des sanctions si des irrégularités sont établies.",
-      "analyse": "L'affaire arrive au pire moment, avec des cours en baisse et des arrivages faibles. Sa gestion sera lue par les bailleurs comme un indicateur de gouvernance de la filière.",
-      "source": {
-        "nom": "AIP",
-        "url": "https://www.aip.ci/cote-divoire-aip-revue-de-presse-crise-du-cacao-acces-a-leau-potable-succession-politique-et-enjeux-diplomatiques-a-la-une-des-journaux/"
-      }
-    },
-    {
-      "id": "e18",
-      "titre": "Volontariat : 1 900 jeunes déployés avec 75 000 FCFA par mois",
+      "id": "c5",
+      "titre": "PPA-CI : les militantes appelées à rendre hommage à Laurent Gbagbo ce samedi",
       "zone": "Côte d'Ivoire",
       "domaine": "Politique",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-11",
-      "resume": "L'État portera à 75 000 FCFA par mois, pendant six mois, l'allocation de 1 900 nouveaux volontaires affectés aux collectivités territoriales et aux organisations de la société civile. L'annonce a été faite le 10 décembre, lors de la Journée internationale des volontaires. Le programme, appuyé par l'Agence française de développement, couvre 85 communes, notamment pour l'état civil.",
-      "analyse": "La mesure reste modeste face au chômage des jeunes, mais elle renforce des services municipaux sous tension. Elle nourrira le débat sur l'emploi des jeunes dans le budget 2027.",
+      "resume": "Le PPA-CI invite les femmes du parti à un rassemblement en hommage à Laurent Gbagbo ce samedi 12 décembre. Dominique Bessé, chargée du pacte social et des affaires féminines, en fait un moment de fidélité aux idéaux de l'ancien président.",
+      "analyse": "Le parti entretient sa mobilisation hors période électorale. À suivre pour le ton des discours et l'affluence, indicateurs de sa capacité à peser en 2027.",
+      "source": {
+        "nom": "Connectionivoirienne",
+        "url": "https://connectionivoirienne.net/2026/12/11/ppa-ci-les-femmes-appelees-a-rendre-hommage-a-laurent-gbagbo-ce-samedi-12-decembre/"
+      }
+    },
+    {
+      "id": "c6",
+      "titre": "FAO : Téné Birahima Ouattara reçoit Qu Dongyu à Abidjan",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Relations internationales",
+      "criticite": 1,
+      "tendance": "stable",
+      "date": "2026-12-11",
+      "resume": "Le vice-Premier ministre, ministre de la Défense, a reçu vendredi le directeur général de la FAO pour une séance de travail sur la sécurité alimentaire. Productivité agricole, résilience climatique et insertion des jeunes et des femmes étaient au menu. Qu Dongyu a été décoré à cette occasion.",
+      "analyse": "Que la séance se tienne au cabinet du ministre de la Défense rappelle le lien fait à Abidjan entre sécurité alimentaire et stabilité des zones frontalières.",
       "source": {
         "nom": "AIP",
-        "url": "https://www.aip.ci/cote-divoire-aip-volontariat-letat-annonce-une-allocation-mensuelle-de-75-000-fcfa-pour-1-900-volontaires/"
+        "url": "https://www.aip.ci/aip-la-cote-divoire-et-la-fao-renforcent-leur-cooperation-en-matiere-de-securite-alimentaire/"
+      }
+    },
+    {
+      "id": "c7",
+      "titre": "Maroc : appui annoncé à la mise en œuvre du PND 2026-2030",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Relations internationales",
+      "criticite": 1,
+      "tendance": "stable",
+      "date": "2026-12-11",
+      "resume": "Reçu jeudi par le vice-président Tiémoko Meyliet Koné, l'ambassadeur du Maroc, Othmane El Ferdaous, a confirmé l'engagement des institutions et entreprises marocaines à accompagner le Plan national de développement 2026-2030. Les deux pays veulent faire émerger des champions panafricains communs.",
+      "analyse": "Rabat se positionne tôt sur les grands chantiers du PND. Les entreprises ivoiriennes peuvent en tirer des partenariats, à condition de négocier la part de contenu local.",
+      "source": {
+        "nom": "Agence Afrique",
+        "url": "https://www.agenceafrique.com/66056-le-maroc-mobilise-ses-institutions-et-ses-entreprises-pour-accompagner-la-cote-divoire-dans-la-mise-en-oeuvre-de-son-pnd-2026-2030.html"
       }
     }
   ],
   "signaux_faibles": [
     {
-      "titre": "Riposte iranienne au blocus",
-      "description": "Des revenus pétroliers proches de zéro d'ici fin décembre peuvent pousser Téhéran à multiplier les attaques contre les navires marchands.",
-      "intensite": 4,
-      "horizon": "2 à 6 semaines",
-      "zone": "International"
-    },
-    {
-      "titre": "Ciblage des transports civils en Ukraine",
-      "description": "Deux bus frappés en trois jours à Zaporijia. La campagne russe vise la vie quotidienne à l'approche des trêves annoncées, ce qui en menace le respect.",
+      "titre": "Trêves fragilisées par les frappes",
+      "description": "Attentat à Kiev, bus visés à Zaporijia, drones massifs vers Moscou : l'escalade juste avant les pauses annoncées peut servir de prétexte à leur rupture.",
       "intensite": 3,
       "horizon": "1 à 4 semaines",
       "zone": "International"
     },
     {
-      "titre": "Front oriental au Soudan",
-      "description": "Mobilisation des FSR vers Gedaref et accusations contre l'Éthiopie. L'ONU évoque ouvertement un risque de débordement dans la Corne.",
-      "intensite": 4,
+      "titre": "Riposte iranienne malgré la détente politique",
+      "description": "Le blocus naval reste en place. Si les revenus pétroliers iraniens s'effondrent, Téhéran peut viser la navigation quelle que soit la ligne d'Eisenkot.",
+      "intensite": 3,
+      "horizon": "2 à 6 semaines",
+      "zone": "International"
+    },
+    {
+      "titre": "Accord de sécurité côtiers-AES",
+      "description": "Mahama évoque un accord Sahel-golfe de Guinée, Wadagni renoue avec Ouagadougou. Un cadre bilatéral peut se construire sans Abidjan.",
+      "intensite": 3,
+      "horizon": "1 à 6 mois",
+      "zone": "Afrique"
+    },
+    {
+      "titre": "Calendrier de l'ECO",
+      "description": "La Commission de la CEDEAO remet le lancement de 2027 au premier plan. La question de la place du franc CFA reviendra vite dans le débat public ivoirien.",
+      "intensite": 2,
+      "horizon": "3 à 12 mois",
+      "zone": "Afrique"
+    },
+    {
+      "titre": "Vacance à la tête d'Africa CDC",
+      "description": "Une non-reconduction de Jean Kaseya en pleine épidémie d'Ebola pourrait ralentir la coordination continentale.",
+      "intensite": 2,
       "horizon": "2 à 8 semaines",
       "zone": "Afrique"
     },
     {
-      "titre": "Blocus jihadistes sur les zones rizicoles",
-      "description": "Après Tonka, le JNIM peut étendre l'étranglement à d'autres bassins agricoles du Mali, avec des effets sur les prix des céréales dans la sous-région.",
+      "titre": "Effet El Niño sur la campagne 2027/28",
+      "description": "Barchart évoque un des El Niño les plus forts depuis des décennies. Les rendements ouest-africains pourraient en souffrir l'an prochain.",
       "intensite": 3,
-      "horizon": "1 à 3 mois",
-      "zone": "Afrique"
-    },
-    {
-      "titre": "Flou sur le règlement européen contre la déforestation",
-      "description": "L'échéance du 30 décembre approche sans décision claire de Bruxelles. Les exportateurs ivoiriens risquent des contrôles et des retards en début d'année.",
-      "intensite": 3,
-      "horizon": "3 à 6 semaines",
-      "zone": "Côte d'Ivoire"
-    },
-    {
-      "titre": "Désengagement des indices sur le cacao",
-      "description": "Le S&P GSCI réduit de plus de moitié le poids du cacao en 2027, à 0,5 %. Les ventes des fonds indiciels peuvent prolonger la baisse des cours au premier trimestre.",
-      "intensite": 3,
-      "horizon": "1 à 3 mois",
+      "horizon": "6 à 12 mois",
       "zone": "Côte d'Ivoire"
     }
   ],
@@ -337,110 +367,110 @@
       "zone": "Côte d'Ivoire"
     },
     {
-      "intitule": "Retards ou blocages des exportations de cacao vers l'UE après le 30 décembre",
+      "intitule": "Retards des exportations de cacao vers l'UE après le 30 décembre",
       "probabilite": 2,
       "impact": 4,
       "zone": "Côte d'Ivoire"
     },
     {
-      "intitule": "Délestages ponctuels si la maintenance ghanéenne se prolonge",
+      "intitule": "Délestages si la maintenance ghanéenne se prolonge",
       "probabilite": 2,
       "impact": 3,
       "zone": "Côte d'Ivoire"
     },
     {
-      "intitule": "Rebond du Brent après une attaque iranienne contre la navigation",
+      "intitule": "Rebond du Brent après une attaque contre la navigation dans le Golfe",
       "probabilite": 3,
       "impact": 4,
       "zone": "International"
     },
     {
-      "intitule": "Extension régionale de la guerre au Soudan par l'Éthiopie",
+      "intitule": "Échec des trêves en Ukraine et reprise de l'escalade",
       "probabilite": 3,
-      "impact": 4,
-      "zone": "Afrique"
+      "impact": 2,
+      "zone": "International"
     },
     {
-      "intitule": "Perturbation du corridor Abidjan-Bamako par l'extension des blocus jihadistes",
-      "probabilite": 3,
-      "impact": 3,
-      "zone": "Afrique"
-    },
-    {
-      "intitule": "Propagation d'Ebola hors de la RDC",
+      "intitule": "Propagation d'Ebola au-delà de l'Afrique de l'Est et centrale",
       "probabilite": 2,
       "impact": 5,
+      "zone": "Afrique"
+    },
+    {
+      "intitule": "Perte de trafic burkinabè au profit du port de Cotonou",
+      "probabilite": 2,
+      "impact": 3,
       "zone": "Afrique"
     }
   ],
   "opportunites": [
     {
-      "intitule": "Profiter de la détente sur le pétrole",
-      "description": "Sécuriser des cargaisons de produits raffinés tant que le Brent reste sous 85 dollars, sans réviser trop tôt les hypothèses budgétaires.",
+      "intitule": "Acheter du produit raffiné sous 85 dollars",
+      "description": "Le Brent est à son plus bas depuis août. Sécuriser des cargaisons pour le premier trimestre 2027 sans réviser trop tôt les hypothèses budgétaires.",
       "horizon": "2 à 6 semaines"
     },
     {
-      "intitule": "Transformer l'offre européenne en engagements chiffrés",
-      "description": "Kaja Kallas s'est dite prête à aller au-delà des 35 millions d'euros déjà engagés. C'est le moment de présenter des besoins précis.",
+      "intitule": "Peser au sommet d'Abuja",
+      "description": "Avec l'ECO et les finances de la CEDEAO au programme, un contributeur régulier comme la Côte d'Ivoire peut orienter les priorités, y compris sécuritaires.",
+      "horizon": "Immédiat"
+    },
+    {
+      "intitule": "Rejoindre le dialogue côtiers-AES",
+      "description": "Proposer une initiative ivoirienne ou s'associer à celle d'Accra pour ne pas subir un accord négocié ailleurs.",
       "horizon": "1 à 6 mois"
     },
     {
-      "intitule": "Consolider l'AILCT comme pôle régional",
-      "description": "Deux stands de tir américains en un an et 14 millions d'euros européens : l'académie peut viser le statut de centre de référence pour la CEDEAO.",
-      "horizon": "6 à 12 mois"
+      "intitule": "Orienter l'enveloppe Team Europe vers la transformation",
+      "description": "Les 143,5 millions d'euros peuvent appuyer l'objectif de 50 % de transformation locale si les projets sont prêts rapidement.",
+      "horizon": "3 à 12 mois"
     },
     {
-      "intitule": "Accélérer le solaire dans le nord",
-      "description": "Le bouclage de Tongon Solar montre l'appétit des financeurs. D'autres projets peuvent suivre et réduire la dépendance aux importations ghanéennes.",
+      "intitule": "Structurer l'offre marocaine autour du PND",
+      "description": "Cibler des partenariats précis, avec contenu local, dans les secteurs prioritaires du plan 2026-2030.",
       "horizon": "6 à 18 mois"
-    },
-    {
-      "intitule": "Peser au sommet de la CEDEAO du 13 décembre",
-      "description": "La crise budgétaire de l'organisation donne aux contributeurs réguliers comme Abidjan une voix plus forte sur les priorités sécuritaires.",
-      "horizon": "Immédiat"
     }
   ],
   "recommandations": [
     "Faire établir avant le 30 décembre l'état de conformité des principaux exportateurs de cacao au règlement européen contre la déforestation.",
-    "Profiter du Brent sous 85 dollars pour sécuriser des cargaisons de produits raffinés sur le premier trimestre 2027.",
-    "Préparer, dans la foulée de la visite de Kaja Kallas, une liste chiffrée de besoins à soumettre au titre de la Facilité européenne pour la paix.",
-    "Maintenir les contrôles sanitaires aux aéroports et aux frontières tant qu'Ebola progresse en RDC.",
-    "Demander aux transporteurs du corridor Abidjan-Bamako un point hebdomadaire sur les incidents dans le centre et le nord du Mali."
+    "Profiter du Brent sous 85 dollars pour sécuriser des cargaisons de produits raffinés sur le premier trimestre 2027, et préparer la révision des prix à la pompe de janvier.",
+    "Arriver au sommet d'Abuja avec une position claire sur le calendrier de l'ECO et sur un cadre de coopération sécuritaire avec l'AES.",
+    "Maintenir les contrôles sanitaires aux aéroports et aux frontières tant qu'Ebola progresse en RDC et dans les pays voisins.",
+    "Ouvrir un canal de discussion avec les syndicats des collectivités avant les primes de fin d'année pour éviter une extension de la grève."
   ],
   "angles_morts": [
-    "Le fait malien date du 9 décembre. Aucune source plus récente sur le Sahel central n'a été trouvée pendant ce passage, ce qui ne signifie pas que la situation est calme.",
-    "Les arrivages de cacao cités par Bloomberg sont comptés depuis le 1er octobre, alors que la campagne ivoirienne 2026/27 a démarré le 1er septembre ; la baisse réelle peut être différente.",
-    "La mobilisation des FSR vers l'Éthiopie et l'accord russe sur les trêves reposent sur des déclarations de parties prenantes, sans confirmation indépendante.",
-    "Aucun article récent de KOACI, Abidjan.net ou Fraternité Matin n'a pu être lu ce matin. Les faits sur l'électricité et le stock résiduel de cacao sont repris de l'édition précédente sans élément nouveau."
+    "Aucun fait sécuritaire nouveau sur le Mali, le Burkina Faso ou le Niger n'a été trouvé dans les dernières 48 heures. Cela ne veut pas dire que la situation est calme.",
+    "L'issue de la réunion du conseil d'Africa CDC sur Jean Kaseya n'était pas publiée au moment de ce passage.",
+    "Les chiffres d'Ebola varient selon les sources : 12 956 cas confirmés selon Africa CDC, 13 037 selon ONU Info dans l'édition précédente, près de 12 700 selon Agence Ecofin. Les dates d'arrêté des données diffèrent.",
+    "L'accord russe sur les trêves et l'échange de prisonniers repose sur des déclarations de Washington et de Moscou, sans calendrier détaillé confirmé par Kiev."
   ],
   "indicateurs": [
     {
       "libelle": "Brent",
       "valeur": "84,77",
-      "unite": "$/baril",
+      "unite": "$/baril (-6 % sur la séance)",
       "variation": "baisse",
-      "source": "EnergyNow, 11 déc."
+      "source": "Reuters, 11 déc."
     },
     {
-      "libelle": "Cacao (contrat de référence)",
-      "valeur": "5 151",
-      "unite": "$/tonne (-1,23 %)",
-      "variation": "baisse",
-      "source": "Trading Economics, 11 déc."
-    },
-    {
-      "libelle": "Arrivages de cacao aux ports ivoiriens",
-      "valeur": "454 466",
-      "unite": "t du 1er oct. au 6 déc. (-43 %)",
+      "libelle": "Cacao ICE New York (mars)",
+      "valeur": "-0,98",
+      "unite": "% sur la séance, plus bas de 3 semaines",
       "variation": "baisse",
       "source": "Barchart, 11 déc."
     },
     {
+      "libelle": "WTI",
+      "valeur": "77,20",
+      "unite": "$/baril",
+      "variation": "baisse",
+      "source": "Reuters, 11 déc."
+    },
+    {
       "libelle": "Cas confirmés d'Ebola en RDC",
-      "valeur": "13 037",
-      "unite": "cas depuis mai",
+      "valeur": "12 956",
+      "unite": "cas, 6 445 décès",
       "variation": "hausse",
-      "source": "ONU Info, 11 déc."
+      "source": "Africa CDC via Kivu Morning Post, 11 déc."
     }
   ],
   "historique": [
@@ -488,31 +518,33 @@
       "date": "2026-12-12",
       "creneau": "6h00",
       "indice": 66
+    },
+    {
+      "date": "2026-12-12",
+      "creneau": "12h00",
+      "indice": 52
     }
   ],
   "sources_balayees": [
     "Reuters",
     "BBC",
-    "AFP",
-    "Al Jazeera",
-    "RFE/RL",
-    "ISW",
-    "EnergyNow",
     "The Guardian",
-    "CNBC",
-    "Asharq Al-Awsat",
-    "Mada Masr",
-    "ONU Info",
-    "DW",
-    "Medical Daily",
-    "Channels TV",
+    "Politico",
+    "Iran International",
+    "Al Jazeera",
     "RFI",
-    "Dakaractu",
+    "News Ghana",
+    "DNE Africa",
+    "Ghana News Agency",
+    "Afrique sur 7",
+    "Agence Ecofin",
+    "Kivu Morning Post",
+    "Zonebourse",
     "Barchart",
-    "Trading Economics",
-    "SEAE",
-    "Military Africa",
-    "Africa Private Equity News",
-    "AIP"
+    "AIP",
+    "Agence Afrique",
+    "Connectionivoirienne",
+    "Bénin Web TV",
+    "SEAE"
   ]
 }
