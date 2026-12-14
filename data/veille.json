@@ -2,269 +2,284 @@
   "version": 1,
   "edition": {
     "date": "2026-12-14",
-    "creneau": "12h00",
-    "genere_le": "2026-12-14T11:51:05Z",
-    "prochaine": "18h00",
-    "numero": "STG-VEILLE-2026-12-14-12"
+    "creneau": "18h00",
+    "genere_le": "2026-12-14T17:49:23Z",
+    "prochaine": "6h00",
+    "numero": "STG-VEILLE-2026-12-14-18"
   },
   "evenements": [
     {
       "id": "i1",
-      "titre": "Ormuz : un pétrolier en feu abandonné, Téhéran revendique trois navires minés de plus",
+      "titre": "Ormuz : Téhéran revendique cinq pétroliers en feu, Washington dément",
       "zone": "International",
       "domaine": "Sécurité",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-14",
-      "resume": "Un pétrolier sortant du détroit a été touché par un projectile lundi vers 00h05 GMT, au nord-est de Limah, au large d'Oman. Selon TradeWinds, l'équipage n'a pas pu éteindre l'incendie et a quitté le navire, qui laisse fuir une cargaison en feu. La marine iranienne affirme de son côté que trois autres pétroliers ont heurté des mines à l'est du détroit, après les cinq revendiqués dimanche par les Gardiens de la révolution.",
-      "analyse": "Un navire en feu et sans équipage dans un chenal de transit majeur, c'est un risque d'épave et de pollution. Les assureurs n'attendront pas de savoir qui a tiré pour relever leurs primes.",
+      "resume": "La marine iranienne affirme que cinq pétroliers ont pris feu lundi dans le détroit après avoir heurté des mines, et que la voie reste minée et fermée aux navires qui ne respectent pas ses restrictions. Le commandement central américain répète qu'aucun navire n'a touché de mine dans les couloirs reconnus. Reuters n'a pas pu vérifier les revendications iraniennes.",
+      "analyse": "Vraies ou non, ces annonces suffisent à faire monter le fret et l'assurance. Le coût du transit pèse sur toute cargaison qui passe par le Golfe, y compris celles destinées à l'Afrique de l'Ouest.",
       "source": {
-        "nom": "TradeWinds",
-        "url": "https://www.tradewindsnews.com/casualties/tanker-leaking-burning-cargo-and-abandoned-after-new-strait-of-hormuz-attack/2-1-2088169"
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/"
       }
     },
     {
       "id": "i2",
-      "titre": "Koweït : les Gardiens de la révolution frappent de nouveau la base d'Ali Al Salem",
+      "titre": "Golfe : Koweït visé, cargo émirati touché, hôpital frappé à Hodeïda",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-14",
-      "resume": "Les Gardiens de la révolution revendiquent une frappe de drones contre la base aérienne d'Ali Al Salem, utilisée par les forces américaines. Ils disent avoir visé un centre de drones servant, selon eux, à contourner leurs restrictions dans Ormuz. Le Koweït dénonce une violation de sa souveraineté et une « escalade dangereuse ». Washington n'a pas commenté.",
-      "analyse": "Téhéran reporte la pression sur les pays qui accueillent des bases américaines. Chaque monarchie du Golfe devient une cible possible, ce qui complique l'escorte des pétroliers.",
+      "resume": "L'Iran revendique une attaque de drones contre une base aérienne koweïtienne utilisée par les forces américaines ; Koweït parle de violation de sa souveraineté et d'escalade dangereuse. Trois membres d'équipage d'un cargo émirati ont été blessés par un missile dans Ormuz. Au Yémen, les Houthis accusent l'Arabie saoudite d'une frappe sur un hôpital de Hodeïda qui aurait fait sept morts.",
+      "analyse": "Le conflit déborde sur plusieurs fronts à la fois. Plus il s'étend aux pays du Golfe, plus l'escorte des navires devient coûteuse et incertaine.",
       "source": {
-        "nom": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+        "nom": "Associated Press (Delco Times)",
+        "url": "https://www.delcotimes.com/2026/12/14/iran-drone-attack-kuwait-air-base-mideast-news/"
       }
     },
     {
       "id": "i3",
-      "titre": "Pétrole : le Brent à 85,71 dollars, le marché croit davantage à l'excédent",
+      "titre": "Pétrole : le Brent sort de ses plus bas, autour de 85 dollars",
       "zone": "International",
       "domaine": "Économie",
       "criticite": 3,
       "tendance": "stable",
       "date": "2026-12-14",
-      "resume": "Le Brent gagne environ 1 % lundi matin, à 85,71 dollars, après une clôture vendredi à 84,77 dollars, son plus bas depuis août. Le WTI tourne autour de 77 dollars. Le baril a perdu près de 27 % depuis le sommet d'octobre à 117,64 dollars.",
-      "analyse": "Les stocks et une production du Golfe revenue près de son niveau d'avant-guerre pèsent plus que les attaques. Le prix reste favorable aux achats ivoiriens, mais un incident grave suffirait à le renvoyer au-dessus de 90 dollars.",
+      "resume": "Le Brent gagnait 12 cents à 84,89 dollars lundi en fin de matinée à New York, et le WTI 77,58 dollars, après une chute de plus de 7 % la semaine dernière. Le rebond tient aux nouvelles attaques et à la baisse de plus de 10 % de la production saoudienne en novembre. Le marché continue de parier sur un excédent en 2027.",
+      "analyse": "Le prix reste favorable aux importateurs comme la Côte d'Ivoire. Mais une offre saoudienne en recul rend le marché plus sensible au moindre incident grave.",
       "source": {
-        "nom": "FinanceFeeds",
-        "url": "https://financefeeds.com/oil-price-today-brent-85-71-monday-us-denies-iran-mine-claims-bull-90-bear-79/"
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/"
       }
     },
     {
       "id": "i4",
-      "titre": "G20 de Doral : Poutine en visio, Zelensky et Ramaphosa absents",
+      "titre": "G20 de Doral : Trump ouvre sur le commerce, l'Ukraine divise",
       "zone": "International",
       "domaine": "Relations internationales",
       "criticite": 3,
       "tendance": "stable",
       "date": "2026-12-14",
-      "resume": "Le sommet se tient lundi et mardi dans le complexe de golf de Donald Trump, avec environ 35 dirigeants. Vladimir Poutine doit intervenir à distance. L'ordre du jour porte sur le commerce, l'énergie et l'intelligence artificielle ; le climat et le développement en sont absents, tout comme l'ONU, le FMI et la Banque mondiale.",
-      "analyse": "Sans l'Afrique du Sud et sans volet développement, la dette et le financement des pays africains n'ont pas de place à Doral. Abidjan doit porter ces dossiers ailleurs, à l'Union africaine et auprès des bailleurs.",
+      "resume": "Donald Trump a ouvert lundi le sommet dans son club de golf de Floride, centré selon lui sur « le commerce, la guerre et la paix ». Un accord commercial avec le Vietnam figure au programme, et un dîner avec Xi Jinping est prévu mardi. Vladimir Poutine est intervenu par écran, Volodymyr Zelensky n'a pas été invité.",
+      "analyse": "Le sommet se joue sur des relations personnelles entre dirigeants, pas sur des engagements collectifs. Les dossiers africains, dette en tête, n'y trouvent pas de place.",
       "source": {
-        "nom": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
       }
     },
     {
       "id": "i5",
-      "titre": "Ukraine : Zelensky met en garde le G20 contre le retour de la Russie",
+      "titre": "Ukraine : selon Trump, Poutine accepte d'allonger la trêve des fêtes",
       "zone": "International",
-      "domaine": "Relations internationales",
+      "domaine": "Politique",
       "criticite": 3,
-      "tendance": "stable",
+      "tendance": "baisse",
       "date": "2026-12-14",
-      "resume": "Non invité à Miami, Volodymyr Zelensky demande aux partenaires de ne pas réintégrer la Russie tant qu'elle frappe le réseau électrique ukrainien en plein hiver. Donald Trump répète que Kiev doit « conclure un accord ». Sergueï Lavrov conduit la délégation russe sur place.",
-      "analyse": "Si Moscou revient dans le jeu diplomatique sans cessez-le-feu, l'Europe portera presque seule l'effort ukrainien. Ses marges pour d'autres priorités, aide au développement comprise, se réduiront.",
+      "resume": "Donald Trump a annoncé à l'ouverture du G20 que Vladimir Poutine acceptait, à la demande de Kiev, de prolonger la trêve prévue autour de Noël pour la porter à neuf jours, jusqu'au Nouvel An. On ignore si elle couvre la ligne de front ou seulement les frappes à longue portée. Un échange de plus de 3 400 prisonniers est attendu cette semaine.",
+      "analyse": "C'est la première détente concrète depuis des mois, mais elle repose sur une annonce américaine. Tant que Moscou ne précise pas le périmètre, il faut la traiter comme une intention.",
       "source": {
-        "nom": "The Guardian",
-        "url": "https://www.theguardian.com/world/2026/dec/14/ukraine-war-briefing-zelenskyy-warns-g20-leaders-against-welcoming-putin-back-into-the-fold"
+        "nom": "Axios",
+        "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
       }
     },
     {
       "id": "i6",
-      "titre": "Israël : le gouvernement Eisenkot lance une commission d'enquête sur le 7-Octobre",
+      "titre": "Ukraine : Washington retarde aussi les intercepteurs NASAMS jusqu'en janvier",
       "zone": "International",
-      "domaine": "Politique",
-      "criticite": 2,
-      "tendance": "stable",
+      "domaine": "Défense",
+      "criticite": 3,
+      "tendance": "hausse",
       "date": "2026-12-14",
-      "resume": "Au premier conseil des ministres de son gouvernement, Gadi Eisenkot a fait approuver une commission d'enquête indépendante de cinq membres sur les défaillances du 7 octobre 2023. Un premier rapport est attendu sous un an. Le Likoud dénonce une démarche politique.",
-      "analyse": "Le changement de gouvernement à Jérusalem pèse sur la décision américaine concernant l'Iran. Eisenkot doit être reçu par Trump, ce qui en fait un acteur direct du dossier Ormuz.",
+      "resume": "Volodymyr Zelensky dénonce des livraisons américaines au ralenti, pour les Patriot comme pour les NASAMS. Kiev s'est vu expliquer que des problèmes de logiciel repoussaient les intercepteurs NASAMS à janvier, une raison qu'il juge peu crédible. Plus de 250 frappes russes ont visé le réseau énergétique la semaine dernière.",
+      "analyse": "Moins d'intercepteurs en plein hiver, c'est plus de coupures en Ukraine et plus de pression sur l'Europe pour combler le manque. Les budgets européens d'aide extérieure s'en ressentiront.",
       "source": {
-        "nom": "Le Monde (AFP)",
-        "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/14/israel-le-nouveau-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821550_6325529.html"
+        "nom": "The Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-faces-delays-in-us-deliveries-of-nasams-not-just-patriot-interceptors-zelensky-says/"
       }
     },
     {
       "id": "a1",
-      "titre": "Nigeria : plus de 15 400 morts liées aux conflits en 2026 selon ACLED",
+      "titre": "Nigeria : 7 637 incidents violents en un an, à un mois du scrutin",
       "zone": "Afrique",
       "domaine": "Sécurité",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-14",
-      "resume": "ACLED classe le Nigeria deuxième pays le plus meurtrier au monde après l'Ukraine, avec plus de 15 400 morts, soit 42 par jour. Près de la moitié des 244 millions d'habitants vit à proximité d'une zone de conflit, et le Borno reste l'État le plus touché. Les attaques contre des événements de campagne se multiplient avant la présidentielle de janvier 2027.",
-      "analyse": "La violence électorale vient s'ajouter aux insurrections jihadistes et au banditisme. Un Nigeria absorbé par sa crise intérieure pèsera moins dans la CEDEAO, au moment où la brigade antiterroriste doit s'installer sur son sol.",
+      "resume": "ACLED recense plus de 15 400 morts liées aux conflits entre décembre 2025 et novembre 2026, ce qui place le Nigeria au deuxième rang mondial derrière l'Ukraine. Les incidents violents ont augmenté de 10,6 %, à 7 637. Environ 108 millions de Nigérians vivent à moins de cinq kilomètres d'un événement violent, et Bola Tinubu brigue un second mandat le 16 janvier.",
+      "analyse": "ACLED note que l'insurrection sahélienne s'étend vers le nord-ouest du pays. Un Nigeria absorbé par sa campagne et sa sécurité intérieure pèsera moins dans la CEDEAO.",
       "source": {
-        "nom": "BBC",
-        "url": "https://www.bbc.com/news/articles/crvg2yvdxqx8o"
+        "nom": "Euronews",
+        "url": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says"
       }
     },
     {
       "id": "a2",
-      "titre": "Soudan : l'armée accuse l'Éthiopie d'abriter des drones des FSR visant Khartoum",
+      "titre": "Niger : au moins 37 civils tués dans une embuscade près des trois frontières",
+      "zone": "Afrique",
+      "domaine": "Sécurité",
+      "criticite": 4,
+      "tendance": "hausse",
+      "date": "2026-12-11",
+      "resume": "Des hommes armés ont tué au moins 37 civils jeudi dans l'ouest du Niger, près des frontières avec le Burkina Faso et le Mali. Les victimes se rendaient au marché sous l'escorte d'un groupe d'autodéfense, dont des membres figurent parmi les morts, tout comme des femmes. La région de Tillabéri est l'un des foyers des groupes liés à Al-Qaïda et à l'État islamique.",
+      "analyse": "Les marchés et les routes commerciales sont devenus des cibles. Chaque attaque de ce type pousse des familles vers le sud, jusqu'aux pays côtiers.",
+      "source": {
+        "nom": "New Age",
+        "url": "https://www.newagebd.net/post/africa/322283/at-least-37-civilians-killed-in-ambush-in-western-niger"
+      }
+    },
+    {
+      "id": "a3",
+      "titre": "Soudan : 257 000 déplacés au Nil Bleu en 2026, dont la moitié d'enfants",
       "zone": "Afrique",
       "domaine": "Sécurité",
       "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-14",
-      "resume": "L'armée soudanaise affirme que des drones lancés depuis le territoire éthiopien par les Forces de soutien rapide ont frappé Khartoum lundi, blessant des civils. Elle accuse aussi Addis-Abeba de laisser passer des armes. Les FSR n'ont pas réagi. La guerre, commencée en avril 2023, a déplacé environ 13 millions de personnes.",
-      "analyse": "Si l'accusation se confirme, le conflit soudanais s'étend à la Corne de l'Afrique. L'Union africaine aurait un contentieux de plus entre deux de ses membres, sans moyen réel de le trancher.",
+      "resume": "L'Unicef indique que l'insécurité dans l'État du Nil Bleu a déplacé plus de 257 000 personnes cette année, dont plus de 137 000 entre la mi-octobre et la fin novembre. Au moins dix enfants ont été tués ou blessés. Les frappes de drones ont détruit des centres de santé et la malnutrition atteint des niveaux critiques chez les déplacés.",
+      "analyse": "Le front s'étend vers la frontière éthiopienne, là même où Khartoum accuse Addis-Abeba d'abriter des drones des FSR. La crise humanitaire soudanaise devient régionale.",
       "source": {
-        "nom": "Anadolu",
-        "url": "https://www.aa.com.tr/fr/afrique/soudan-l-arm%C3%A9e-affirme-que-des-drones-des-fsr-lanc%C3%A9s-depuis-l-%C3%A9thiopie-ont-vis%C3%A9-khartoum/4157918"
-      }
-    },
-    {
-      "id": "a3",
-      "titre": "RDC : Kigali rejette les conditions de Kinshasa pour une trêve à Minembwe",
-      "zone": "Afrique",
-      "domaine": "Relations internationales",
-      "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-14",
-      "resume": "Kinshasa accepte le principe d'une pause humanitaire d'un mois dans les Hauts-Plateaux du Sud-Kivu, mais exige un engagement formel du Rwanda. Le ministre rwandais des Affaires étrangères, Olivier Nduhungirehe, répond que Kigali n'a pas à répondre d'un différend entre Kinshasa et le mouvement armé local, seul à avoir accepté la trêve. Il accuse le gouvernement congolais d'aggraver la crise chez les Banyamulenge.",
-      "analyse": "La trêve bute sur la question de la responsabilité rwandaise. L'est de la RDC est aussi le foyer d'Ebola, ce qui rend chaque blocage humanitaire plus coûteux.",
-      "source": {
-        "nom": "Kivu Morning Post",
-        "url": "https://kivumorningpost.com/2026/12/14/rdc-kigali-rejette-les-accusations-de-kinshasa-sur-la-treve-humanitaire-a-minembwe/"
+        "nom": "ONU Info",
+        "url": "https://news.un.org/en/story/2026/12/1168997"
       }
     },
     {
       "id": "a4",
-      "titre": "Ebola en RDC : 98 % des nouveaux cas en Ituri et au Nord-Kivu",
+      "titre": "Sénégal : le FMI examinera le 22 décembre un prêt de 2,2 milliards de dollars",
       "zone": "Afrique",
-      "domaine": "Santé",
-      "criticite": 4,
-      "tendance": "hausse",
-      "date": "2026-12-11",
-      "resume": "L'épidémie compte 13 037 cas confirmés et 6 495 décès depuis mai, soit une létalité proche de 50 %. L'OMS indique que l'Ituri et le Nord-Kivu concentrent 98 % des nouvelles infections. Des tirs d'artillerie près d'un camp de déplacés ont fermé des centres de santé, et l'organisation demande une trêve humanitaire.",
-      "analyse": "Le foyer reste confiné à l'est du pays, mais il n'existe aucun vaccin homologué contre la souche Bundibugyo. La surveillance aux points d'entrée ivoiriens doit rester active pendant les fêtes.",
+      "domaine": "Économie",
+      "criticite": 3,
+      "tendance": "baisse",
+      "date": "2026-12-14",
+      "resume": "Selon trois sources citées par Reuters, le conseil d'administration du FMI doit étudier le 22 décembre un programme de trois ans pour le Sénégal. Plusieurs étapes restent à franchir avant l'approbation, dont des dérogations pour les fausses déclarations de dette passées et des assurances de financement des créanciers bilatéraux.",
+      "analyse": "Un feu vert du FMI détendrait le marché obligataire de l'UEMOA, où la Côte d'Ivoire lève une part de ses ressources. Un report aurait l'effet inverse.",
       "source": {
-        "nom": "ONU Info",
-        "url": "https://news.un.org/en/story/2026/12/1168991"
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/world/africa/imf-board-set-consider-senegal-loan-program-december-22-sources-say-2026-12-14/"
       }
     },
     {
       "id": "a5",
-      "titre": "Mozambique : ExxonMobil engage 100 millions de dollars autour de Rovuma LNG",
+      "titre": "RDC : l'UE sanctionne la directrice de l'office rwandais des mines",
       "zone": "Afrique",
-      "domaine": "Économie",
-      "criticite": 2,
+      "domaine": "Relations internationales",
+      "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-14",
-      "resume": "ExxonMobil Mozambique et le ministère de la Planification ont signé le 11 décembre un protocole pour 100 millions de dollars d'investissements communautaires au Cabo Delgado. Le programme vise l'emploi local, la diversification et la résilience des communautés. Rovuma LNG doit produire jusqu'à 18,6 millions de tonnes de GNL par an.",
-      "analyse": "Les majors reviennent vers le gaz africain malgré l'insurrection au Cabo Delgado. La Côte d'Ivoire, avec Baleine, cherche les mêmes capitaux et sera jugée sur son contenu local.",
+      "resume": "L'Union européenne a placé Alice Uwase, directrice générale de l'office rwandais des mines, du pétrole et du gaz, sous gel d'avoirs et interdiction de voyager. Bruxelles l'accuse de superviser un secteur qui écoule des minerais extraits des zones rebelles de l'est de la RDC. Kigali nie toute implication.",
+      "analyse": "Les sanctions montent d'un cran vers l'appareil d'État rwandais. Le contrôle de l'origine des minerais par l'UE se durcit, et l'or ouest-africain sera tôt ou tard soumis aux mêmes exigences.",
       "source": {
-        "nom": "Financial Afrik",
-        "url": "https://www.financialafrik.com/2026/12/14/mozambique-exxonmobil-et-le-gouvernement-saccordent-sur-100-millions-usd-dinvestissements-communautaires-autour-de-rovuma-lng/"
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/world/africa/eu-sanctions-senior-rwandan-mining-official-over-minerals-trafficked-congo-2026-12-14/"
       }
     },
     {
       "id": "a6",
-      "titre": "Nord du Niger : le déploiement algérien attise les rivalités régionales",
+      "titre": "Africa CDC : Jean Kaseya contesté en pleine épidémie d'Ebola",
       "zone": "Afrique",
-      "domaine": "Défense",
-      "criticite": 2,
-      "tendance": "hausse",
-      "date": "2026-12-11",
-      "resume": "L'ISS revient sur le déploiement de troupes algériennes au Niger, approuvé par le Parlement algérien fin octobre dans le cadre d'un accord bilatéral. Alger veut protéger ses intérêts énergétiques, dont le bloc de Kafra et le gazoduc transsaharien. Une force conjointe Niger-Libye opère aussi dans la zone, avec un risque de dispositifs concurrents.",
-      "analyse": "Niamey diversifie ses partenaires, mais multiplie aussi les acteurs armés dans une zone où des groupes rebelles restent actifs. L'AES gagne en autonomie face à la CEDEAO, pas forcément en stabilité.",
+      "domaine": "Santé",
+      "criticite": 3,
+      "tendance": "stable",
+      "date": "2026-12-14",
+      "resume": "Le directeur général d'Africa CDC qualifie de campagne de dénigrement les accusations de mauvaise gestion et de climat de travail hostile, apparues au moment où son mandat doit être renouvelé. Des audits ont relevé des irrégularités, que l'agence dit avoir corrigées pour l'essentiel. Africa CDC copilote avec l'OMS la riposte à l'épidémie d'Ebola en RDC, qui a fait environ 6 500 morts depuis mai.",
+      "analyse": "Une agence fragilisée par une querelle de succession coordonne mal. Les États, Côte d'Ivoire comprise, ont intérêt à garder leur propre dispositif de surveillance aux frontières.",
       "source": {
-        "nom": "ISS Africa",
-        "url": "https://issafrica.org/fr/iss-today/le-nord-du-niger-nouveau-terrain-des-rivalites-regionales"
+        "nom": "Semafor",
+        "url": "https://www.semafor.com/article/12/14/2026/africa-health-chief-blames-smear-campaign-on-rivals-eyeing-his-job"
       }
     },
     {
       "id": "c1",
-      "titre": "Cacao : les arrivages aux ports reculent de 43 % sur un an",
+      "titre": "Kaja Kallas à Abidjan : sécurité, cacao et règlement déforestation",
       "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 4,
+      "domaine": "Relations internationales",
+      "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-11",
-      "resume": "Du 1er octobre au 6 décembre, 454 466 tonnes ont été livrées aux ports, contre 804 288 tonnes un an plus tôt. La semaine close le 6 décembre a apporté 67 063 tonnes, contre 85 837. Les premières estimations placent la récolte principale autour de 1,8 million de tonnes, en baisse de 18 %, sur fond d'El Niño.",
-      "analyse": "Les cours ne suivent pas : les stocks certifiés de l'ICE sont au plus haut depuis deux ans et demi. Le pays perd du volume sans gain de prix, ce qui pèse sur les recettes et sur les exportateurs engagés à l'avance.",
+      "date": "2026-12-13",
+      "resume": "La cheffe de la diplomatie européenne a été reçue par le président Ouattara. Elle rappelle 35 millions d'euros d'aide militaire déjà engagés via la Facilité européenne pour la paix, 14 millions pour l'Académie internationale de lutte contre le terrorisme et 143,5 millions d'euros de l'initiative Team Europe pour la filière cacao. Sur le règlement déforestation, dont l'échéance tombe le 30 décembre, elle salue les efforts ivoiriens mais dit que la discussion reste ouverte.",
+      "analyse": "Bruxelles se pose en premier partenaire de sécurité d'Abidjan et se dit « prête à faire plus ». Sur le cacao, en revanche, aucune garantie n'a été donnée pour l'échéance du 30 décembre.",
       "source": {
-        "nom": "Nasdaq (Barchart)",
-        "url": "https://www.nasdaq.com/articles/cocoa-pressured-abundant-supplies"
+        "nom": "Service européen pour l'action extérieure",
+        "url": "https://www.eeas.europa.eu/eeas/cote-divoire-press-point-high-representativevice-president-kaja-kallas_en"
       }
     },
     {
       "id": "c2",
-      "titre": "BAD : 119,75 millions d'euros pour la réforme fiscale ivoirienne",
+      "titre": "Cacao : les stocks de l'ICE au plus haut depuis près de trois ans",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 3,
+      "tendance": "hausse",
+      "date": "2026-12-11",
+      "resume": "Les stocks certifiés de l'ICE ont atteint 4 023 700 sacs, au plus haut depuis deux ans et neuf mois. Le contrat de mars à New York a cédé 51 points vendredi, à un plus bas de trois semaines. Le temps sec en Côte d'Ivoire fait pourtant craindre un déficit en 2026-2027, sur fond d'El Niño.",
+      "analyse": "Le pays perd du volume sans profiter d'une hausse des prix. C'est la pire combinaison pour les recettes publiques et pour les exportateurs engagés à l'avance.",
+      "source": {
+        "nom": "Nasdaq (Barchart)",
+        "url": "https://www.nasdaq.com/articles/cocoa-pressured-rising-ice-inventories"
+      }
+    },
+    {
+      "id": "c3",
+      "titre": "FAO : Qu Dongyu visite Transcao et soutient la transformation du cacao",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-13",
-      "resume": "La Banque africaine de développement a approuvé un prêt de 119,75 millions d'euros, soit environ 78,6 milliards de FCFA. Il accompagne l'élargissement de l'assiette fiscale, la rationalisation des avantages fiscaux et une plateforme numérique destinée à réduire les coûts logistiques du transport. Le gouvernement table sur 6,6 % de croissance en 2027.",
-      "analyse": "Le financement arrive au moment où les recettes cacao reculent. Il donne de la marge, mais revoir les exonérations touchera des intérêts établis et prendra du temps.",
+      "resume": "Au terme d'une visite de 72 heures, le directeur général de la FAO a visité samedi Transcao, première unité de transformation de cacao du pays. Il appelle la Côte d'Ivoire à devenir un pays producteur de chocolat. Le gouvernement vise à porter la part de fèves transformées localement de 40 % à 50 % d'ici 2030.",
+      "analyse": "La transformation locale est la meilleure parade aux cycles de prix. Encore faut-il de l'électricité stable et des financements, deux points encore fragiles.",
       "source": {
-        "nom": "LSi Africa",
-        "url": "https://www.lsi-africa.com/fr/economie-finances/cote-d-ivoire-economie.html"
-      }
-    },
-    {
-      "id": "c3",
-      "titre": "Électricité : le Ghana ramène ses livraisons ivoiriennes de 90 à 40 MW",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-11",
-      "resume": "Accra a ramené ses exportations aux heures de pointe de 370 à 40 MW pour servir sa demande intérieure pendant la maintenance de plusieurs centrales. La Côte d'Ivoire passe de 90 à 40 MW, le Togo et le Bénin sont coupés aux heures de pointe. Le ministre Sangafowa-Coulibaly a rappelé une capacité installée de plus de 3 000 MW pour des besoins d'un peu plus de 2 000 MW.",
-      "analyse": "Capacité installée et capacité disponible ne se confondent pas. Le Ghana espère récupérer 500 à 600 MW d'ici une à deux semaines, sans date ferme.",
-      "source": {
-        "nom": "Connection Ivoirienne",
-        "url": "https://connectionivoirienne.net/2026/12/11/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-le-togo-le-benin-et-le-burkina-faso-egalement-touches/"
+        "nom": "APA",
+        "url": "https://fr.apanews.net/cote-divoire/cacao-le-dg-de-la-fao-salue-lelan-industriel-ivoirien/"
       }
     },
     {
       "id": "c4",
-      "titre": "CEDEAO : Tiémoko Meyliet Koné représente Abidjan au 70e sommet d'Abuja",
+      "titre": "Télécoms : MTN lance la 5G dans 19 villes ivoiriennes",
       "zone": "Côte d'Ivoire",
-      "domaine": "Relations internationales",
-      "criticite": 2,
-      "tendance": "stable",
+      "domaine": "Économie",
+      "criticite": 1,
+      "tendance": "hausse",
       "date": "2026-12-14",
-      "resume": "Le vice-président a représenté le chef de l'État au sommet du 13 décembre. Les chefs d'État ont validé un lancement progressif de l'Eco entre 2027 et 2030 et l'installation au Nigeria du quartier général d'une brigade antiterroriste, attendue en juillet 2027. Le dialogue avec l'AES se poursuit.",
-      "analyse": "Le siège de la brigade ira au Nigeria. Le poids d'Abidjan se jouera donc sur ce qu'elle apportera en hommes, en renseignement et en logistique.",
+      "resume": "MTN Côte d'Ivoire a annoncé le 11 décembre le lancement commercial de la 5G dans 19 villes, dont Abidjan, Bouaké et Yamoussoukro. L'opérateur se présente comme le premier à offrir cette technologie dans le pays et promet une extension du réseau.",
+      "analyse": "Un atout pour les services portuaires, financiers et de santé. Il élargit aussi la surface exposée aux cyberattaques, ce qui renforce l'intérêt des formations engagées à Abidjan.",
       "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/14/cote-divoire/politique/cote-divoire-nigeria-cedeao-le-vp-tiemoko-meyliet-kone-a-pris-part-au-70e-sommet-a-abuja_203646.html"
+        "nom": "Abidjan.net",
+        "url": "https://news.abidjan.net/articles/750398/cote-divoire-telecommunications-la-5g-officiellement-lancee-dans-19-villes-du-pays"
       }
     },
     {
       "id": "c5",
-      "titre": "Orpaillage clandestin : la Nasa met un satellite à disposition d'Abidjan",
+      "titre": "Koumassi Campement : les déguerpis se rassemblent et réclament leurs terrains",
       "zone": "Côte d'Ivoire",
-      "domaine": "Sécurité",
+      "domaine": "Politique",
       "criticite": 2,
       "tendance": "hausse",
       "date": "2026-12-14",
-      "resume": "Selon Africa Intelligence, l'agence spatiale américaine fournit depuis novembre un satellite de surveillance et d'observation à la Côte d'Ivoire, pour plus de deux mois. L'appui vise l'orpaillage illégal, en hausse selon la lettre.",
-      "analyse": "L'orpaillage alimente des réseaux criminels et, au nord, peut servir de ressource aux groupes armés sahéliens. L'image satellite aide, mais sans moyens au sol elle se limitera à recenser les sites.",
+      "resume": "Des dizaines d'anciens habitants se sont rassemblés dimanche sur le site, démoli le 3 juin, pour demander la restitution de leurs terrains et un dédommagement. Leur représentant parle de 420 familles et de plus de 20 000 personnes touchées. Le district d'Abidjan a reconnu avoir ordonné la démolition, d'abord revendiquée par un particulier.",
+      "analyse": "Le dossier ne s'éteint pas et gagne en visibilité dans les médias internationaux. Plus il dure, plus il devient un argument politique.",
       "source": {
-        "nom": "Africa Intelligence",
-        "url": "https://www.africaintelligence.fr/afrique-ouest/2026/12/14/la-nasa-soutien-d-abidjan-contre-l-orpaillage-clandestin,110971139-bre"
+        "nom": "Africa Radio",
+        "url": "https://www.africaradio.com/actualite-117837-cote-d-ivoire-six-mois-apres-la-demolition-de-leur-quartier-des-habitants-de-koumassi-campement-reclament-reparation"
       }
     },
     {
       "id": "c6",
+      "titre": "BRVM : le rebond marque une pause, l'indice composite à 483,08 points",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 2,
+      "tendance": "baisse",
+      "date": "2026-12-14",
+      "resume": "Après une semaine de hausse, la Bourse régionale recule : le BRVM Composite cède 1,12 % à 483,08 points et le BRVM-30 1,16 % à 234,31 points. Filtisac progresse à contre-courant.",
+      "analyse": "Le marché attend des signaux régionaux, dont la décision du FMI sur le Sénégal. Les valeurs ivoiriennes, qui dominent la cote, suivront ce climat.",
+      "source": {
+        "nom": "Sikafinance",
+        "url": "https://www.sikafinance.com/premium/brvm-le-rebond-fait-face-a-ses-premieres-resistances-filtisac-se-distingue-a-contre-courant_66327"
+      }
+    },
+    {
+      "id": "c7",
       "titre": "Ports : 22 cadres africains formés à Abidjan à la gestion des cybercrises",
       "zone": "Côte d'Ivoire",
       "domaine": "Sécurité",
@@ -272,105 +287,87 @@
       "tendance": "stable",
       "date": "2026-12-14",
       "resume": "L'Institut de sécurité maritime interrégional a clos un atelier de quatre jours pour 22 cadres de ports d'Afrique de l'Ouest et du Centre. La formation entre dans le projet SCOPE AFRICA, financé par l'Union européenne, qui prévoit ensuite diagnostics, plans de sécurité et certification des ports.",
-      "analyse": "Un port paralysé par une attaque informatique coûte autant qu'un blocus. Le Port autonome d'Abidjan, porte d'entrée du Sahel, a intérêt à figurer parmi les premiers certifiés.",
+      "analyse": "Un port bloqué par une attaque informatique coûte autant qu'un blocus. Le Port autonome d'Abidjan a intérêt à figurer parmi les premiers certifiés.",
       "source": {
         "nom": "AIP",
         "url": "https://www.aip.ci/cote-divoire-aip-vingt-deux-cadres-africains-formes-a-la-gestion-des-crises-cybernetiques-portuaires-a-abidjan/"
       }
-    },
-    {
-      "id": "c7",
-      "titre": "Koumassi Campement : six mois après, 420 familles toujours sans solution",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Politique",
-      "criticite": 2,
-      "tendance": "stable",
-      "date": "2026-12-14",
-      "resume": "Six mois après les démolitions, près de 420 familles déguerpies vivent dans la précarité, certaines dans des baraques de fortune. Mobilisées derrière le mot d'ordre « On veut nos terrains », elles réclament leurs parcelles et un accompagnement de l'État. Une enquête a été annoncée pour établir les responsabilités.",
-      "analyse": "Le dossier reste local, mais il entretient un ressentiment urbain que l'opposition peut reprendre. Une réponse rapide coûterait moins qu'un contentieux qui s'éternise.",
-      "source": {
-        "nom": "DW",
-        "url": "https://www.dw.com/fr/c%C3%B4te-divoire-les-d%C3%A9guerpis-koumassi-campement-r%C3%A9clament-justice/a-80215798"
-      }
-    },
-    {
-      "id": "c8",
-      "titre": "Riz : Abidjan resserre sa coopération avec la FAO et AfricaRice pour 2027",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 2,
-      "tendance": "stable",
-      "date": "2026-12-14",
-      "resume": "Le ministre Bernard Kini Comoé veut accroître la production nationale et éviter des ruptures d'approvisionnement en 2027. L'effort porte sur la recherche, la diffusion de variétés à haut rendement adaptées au pays et la résilience face à El Niño.",
-      "analyse": "Le riz reste en bonne partie importé. Si El Niño frappe aussi l'Asie, la facture et les prix sur les marchés urbains monteront en 2027.",
-      "source": {
-        "nom": "AIP",
-        "url": "https://www.aip.ci/cote-divoire-aip-le-gouvernement-renforce-sa-cooperation-avec-la-fao-et-africarice-pour-accelerer-lautosuffisance-en-riz/"
-      }
     }
   ],
-  "synthese": "Le Golfe reste en tête. Un pétrolier touché lundi au large d'Oman a été abandonné par son équipage, sa cargaison en feu. Téhéran revendique trois navires minés de plus et une frappe de drones contre la base d'Ali Al Salem, au Koweït. Le Brent bouge peu, à 85,71 dollars, après sa plus basse clôture depuis août : le marché croit davantage à l'excédent qu'à la menace. Le G20 s'ouvre à Doral sans Zelensky ni Ramaphosa, avec Poutine en visio et un ordre du jour qui ignore le développement. En Afrique, ACLED compte plus de 15 400 morts au Nigeria cette année, avant une présidentielle prévue en janvier. Khartoum accuse l'Éthiopie de laisser décoller des drones des FSR. Pour la Côte d'Ivoire, la journée est calme mais le fond se tend : arrivages de cacao en recul de 43 %, électricité ghanéenne réduite, et un prêt de la BAD de 78,6 milliards de FCFA pour soutenir la réforme fiscale.",
+  "synthese": "Le Golfe reste le premier foyer de tension. Téhéran affirme que cinq pétroliers ont pris feu lundi dans Ormuz après avoir heurté des mines, Washington dément et Reuters ne peut rien vérifier. Le Koweït a de nouveau été visé et un cargo émirati touché. Le Brent remonte à peine, autour de 85 dollars, soutenu par la baisse de la production saoudienne. À Doral, le G20 s'ouvre sur le commerce, sans Zelensky, et Donald Trump annonce que Moscou allongerait la trêve des fêtes en Ukraine. En Afrique, ACLED classe le Nigeria deuxième pays le plus meurtrier au monde à un mois de la présidentielle, et une embuscade a tué au moins 37 civils dans l'ouest du Niger. Le FMI examinera le 22 décembre le programme du Sénégal. Pour la Côte d'Ivoire, la visite de Kaja Kallas confirme l'Union européenne comme premier partenaire de sécurité, mais rien n'est réglé sur le règlement déforestation, alors que les stocks mondiaux de cacao pèsent sur les cours.",
   "analyse_strategique": [
-    "Golfe et énergie. L'Iran change de cible : après les pétroliers, les bases qui servent à escorter le trafic. La frappe sur Ali Al Salem vise le dispositif américain qui permet de contourner ses restrictions dans Ormuz. Le marché, lui, regarde les stocks et l'excédent attendu en 2027. Ce décalage ne tiendra pas si un navire coule ou si une base est sérieusement touchée. Pour Abidjan, le prix actuel est une fenêtre pour sécuriser les cargaisons du premier trimestre.",
-    "Nigeria et façade côtière. Avec 42 morts par jour selon ACLED, le Nigeria aborde sa présidentielle sous très forte tension. Le risque pour la région tient moins à un débordement armé qu'à la distraction d'Abuja, qui doit pourtant accueillir le quartier général de la brigade antiterroriste de la CEDEAO. Si le Nigeria se replie sur sa crise intérieure, le poids des pays côtiers stables, Côte d'Ivoire en tête, augmente mécaniquement dans le dispositif régional.",
-    "Finances publiques ivoiriennes. Le prêt de la BAD tombe bien. Il finance des réformes fiscales que la baisse des recettes cacao rend plus pressantes. Le budget 2027 repose sur 6,6 % de croissance, une hypothèse posée avant la chute des arrivages. Il faudra élargir l'assiette, revoir les exonérations et suivre la campagne semaine après semaine. Une loi de finances rectificative au premier semestre devient un scénario à préparer, pas une hypothèse lointaine."
+    "Golfe et pétrole. Le brouillard s'épaissit dans Ormuz. L'Iran multiplie les revendications, Washington les conteste, et les observateurs maritimes n'ont que deux attaques confirmées. Le baril ne suit pas, car le marché anticipe un excédent en 2027. Ce calme reste fragile : la production saoudienne a reculé de plus de 10 % en novembre. Pour Abidjan, le prix actuel est une fenêtre pour acheter, pas une tendance sur laquelle bâtir le budget.",
+    "Sahel et Nigeria. L'embuscade de Tillabéri et le bilan d'ACLED disent la même chose : la violence jihadiste gagne du terrain vers le sud et l'ouest, et le Nigeria entre en campagne avec 7 637 incidents en un an. Le nord ivoirien n'est pas en première ligne, mais les couloirs du Burkina et du Niger se rapprochent. L'aide européenne, 35 millions d'euros déjà engagés, doit se traduire en renseignement et en surveillance des frontières.",
+    "Cacao et règles européennes. L'échéance du 30 décembre pour le règlement sur la déforestation approche et Bruxelles n'a rien tranché. Les félicitations de Kaja Kallas ne valent pas dérogation. Dans le même temps, les arrivages reculent et les stocks de l'ICE pèsent sur les prix. Le pays doit défendre ses volumes à l'export et accélérer la transformation locale, avec l'objectif de 50 % en 2030, pour garder davantage de valeur sur place."
   ],
   "signaux_faibles": [
     {
-      "titre": "L'Iran vise les bases d'escorte plutôt que les navires",
-      "description": "Deuxième frappe revendiquée contre Ali Al Salem. Les pays hôtes de forces américaines deviennent la cible, ce qui élargit le théâtre au-delà d'Ormuz.",
+      "titre": "Ormuz, une guerre de communication",
+      "description": "Les revendications iraniennes et les démentis américains se contredisent chaque jour. L'incertitude devient une arme qui renchérit le transport sans avoir besoin de frapper.",
       "intensite": 4,
       "horizon": "1 à 4 semaines",
       "zone": "International"
     },
     {
-      "titre": "Un G20 sans institutions multilatérales",
-      "description": "ONU, FMI et Banque mondiale écartés, développement et climat retirés de l'ordre du jour. Les pays africains perdent une tribune pour la dette.",
-      "intensite": 3,
-      "horizon": "6 à 12 mois",
+      "titre": "Une trêve de fin d'année annoncée depuis Washington",
+      "description": "La prolongation de la trêve en Ukraine n'est confirmée que par Donald Trump. L'échange de plus de 3 400 prisonniers dira si l'annonce a du contenu.",
+      "intensite": 2,
+      "horizon": "2 à 4 semaines",
       "zone": "International"
     },
     {
-      "titre": "La guerre du Soudan touche la Corne",
-      "description": "Khartoum accuse l'Éthiopie d'abriter des drones des FSR. Une accusation de cette nature précède souvent une crise diplomatique ouverte.",
+      "titre": "Bruxelles assume de parler aux juntes de l'AES",
+      "description": "Interrogée sur la demande de neuf États membres de reprendre la coopération avec le Burkina, le Mali et le Niger, Kaja Kallas défend une approche au cas par cas pour ne pas laisser le terrain à d'autres.",
       "intensite": 3,
-      "horizon": "1 à 6 mois",
+      "horizon": "3 à 12 mois",
       "zone": "Afrique"
     },
     {
-      "titre": "L'Algérie s'installe au nord du Niger",
-      "description": "Troupes algériennes et force Niger-Libye dans la même zone : l'AES gagne des partenaires mais aussi des rivalités.",
+      "titre": "L'UE remonte la chaîne des minerais de conflit",
+      "description": "La sanction contre la dirigeante de l'office rwandais des mines vise l'État, plus seulement les rebelles. Les exigences de traçabilité vont s'étendre à d'autres filières, l'or compris.",
       "intensite": 2,
-      "horizon": "6 à 18 mois",
+      "horizon": "6 à 12 mois",
       "zone": "Afrique"
     },
     {
-      "titre": "Washington élargit sa coopération de surveillance avec Abidjan",
-      "description": "Le satellite prêté par la Nasa contre l'orpaillage montre un appui américain qui passe par la technologie plutôt que par la présence militaire.",
+      "titre": "Querelle de succession à Africa CDC",
+      "description": "La contestation de Jean Kaseya intervient en pleine épidémie d'Ebola. Une agence divisée coordonnera moins bien la riposte continentale.",
+      "intensite": 2,
+      "horizon": "1 à 3 mois",
+      "zone": "Afrique"
+    },
+    {
+      "titre": "Les déguerpis de Koumassi restent mobilisés",
+      "description": "Six mois après la démolition, le rassemblement de dimanche et l'écho dans la presse internationale montrent que le dossier ne retombe pas.",
       "intensite": 2,
       "horizon": "3 à 6 mois",
-      "zone": "Côte d'Ivoire"
-    },
-    {
-      "titre": "Un écart grandissant entre budget voté et campagne cacao",
-      "description": "Les hypothèses de la loi de finances 2027 datent d'avant la chute des arrivages. Le prêt de la BAD ne comble pas ce trou.",
-      "intensite": 3,
-      "horizon": "3 à 9 mois",
       "zone": "Côte d'Ivoire"
     }
   ],
   "risques": [
     {
-      "intitule": "Naufrage ou marée noire d'un pétrolier dans Ormuz, avec flambée des primes d'assurance",
+      "intitule": "Incident majeur dans Ormuz, naufrage ou marée noire, avec envolée du fret et de l'assurance",
       "probabilite": 3,
       "impact": 4,
       "zone": "International"
     },
     {
-      "intitule": "Escalade entre l'Iran et les monarchies du Golfe après les frappes au Koweït",
+      "intitule": "Extension des frappes iraniennes aux pays du Golfe qui accueillent des forces américaines",
       "probabilite": 3,
       "impact": 4,
       "zone": "International"
+    },
+    {
+      "intitule": "Violences électorales au Nigeria autour du scrutin du 16 janvier",
+      "probabilite": 4,
+      "impact": 3,
+      "zone": "Afrique"
+    },
+    {
+      "intitule": "Nouvelles tueries de civils dans la zone des trois frontières et déplacés vers le sud",
+      "probabilite": 4,
+      "impact": 3,
+      "zone": "Afrique"
     },
     {
       "intitule": "Recettes cacao 2026-2027 très en dessous des prévisions budgétaires",
@@ -379,98 +376,86 @@
       "zone": "Côte d'Ivoire"
     },
     {
-      "intitule": "Violences électorales au Nigeria et déplacements de population vers le Bénin et le Togo",
-      "probabilite": 4,
-      "impact": 3,
-      "zone": "Afrique"
-    },
-    {
-      "intitule": "Délestages en Côte d'Ivoire si la maintenance ghanéenne se prolonge",
+      "intitule": "Application stricte du règlement déforestation au 30 décembre et contrôles renforcés sur les lots ivoiriens",
       "probabilite": 2,
-      "impact": 3,
+      "impact": 4,
       "zone": "Côte d'Ivoire"
     },
     {
-      "intitule": "Crise ouverte entre le Soudan et l'Éthiopie",
+      "intitule": "Report du programme FMI du Sénégal et hausse des taux sur le marché de l'UEMOA",
       "probabilite": 2,
       "impact": 3,
-      "zone": "Afrique"
-    },
-    {
-      "intitule": "Cas d'Ebola importé en Afrique de l'Ouest pendant les fêtes",
-      "probabilite": 1,
-      "impact": 5,
       "zone": "Afrique"
     }
   ],
   "opportunites": [
     {
       "intitule": "Sécuriser les cargaisons pétrolières du premier trimestre",
-      "description": "Le Brent est sous 86 dollars malgré les attaques. Contracter maintenant limite l'exposition à un rebond brutal.",
+      "description": "Le Brent tourne autour de 85 dollars malgré les attaques. Contracter maintenant limite l'exposition à un rebond brutal.",
       "horizon": "Immédiat"
     },
     {
-      "intitule": "Accélérer la réforme fiscale avec l'appui de la BAD",
-      "description": "Le prêt couvre l'assiette, les exonérations et la logistique. C'est le moment de lancer les mesures les plus difficiles, financement en main.",
-      "horizon": "3 à 12 mois"
-    },
-    {
-      "intitule": "Faire d'Abidjan le pôle régional de sûreté portuaire",
-      "description": "L'ISMI et SCOPE AFRICA forment déjà les cadres de la région. Une certification rapide du port d'Abidjan renforcerait son attractivité.",
+      "intitule": "Mobiliser l'enveloppe Team Europe pour la transformation du cacao",
+      "description": "Les 143,5 millions d'euros annoncés peuvent financer des unités de transformation et la traçabilité exigée par Bruxelles.",
       "horizon": "6 à 18 mois"
     },
     {
-      "intitule": "Peser dans la brigade antiterroriste de la CEDEAO",
-      "description": "Le siège ira au Nigeria, mais les contributions en renseignement et en logistique restent à répartir avant juillet 2027.",
-      "horizon": "1 à 6 mois"
+      "intitule": "Faire de l'Académie internationale de lutte contre le terrorisme un pôle régional",
+      "description": "L'UE y a déjà investi 14 millions d'euros. Une offre de formation pour les pays côtiers renforcerait le rôle d'Abidjan.",
+      "horizon": "6 à 12 mois"
     },
     {
-      "intitule": "Réduire la dépendance au riz importé",
-      "description": "La coopération avec la FAO et AfricaRice peut accélérer la diffusion de variétés productives avant un éventuel choc El Niño en Asie.",
-      "horizon": "6 à 12 mois"
+      "intitule": "Appuyer les services numériques sur la 5G",
+      "description": "Ports, banques et santé peuvent tirer parti du réseau lancé dans 19 villes, à condition d'investir en même temps dans la cybersécurité.",
+      "horizon": "12 à 24 mois"
+    },
+    {
+      "intitule": "Demander davantage au titre de la Facilité européenne pour la paix",
+      "description": "Kaja Kallas se dit prête à aller au-delà des 35 millions d'euros. C'est le moment de présenter des besoins précis.",
+      "horizon": "1 à 6 mois"
     }
   ],
   "recommandations": [
     "Contracter dès cette semaine une partie des produits pétroliers du premier trimestre, tant que le Brent reste sous 90 dollars.",
-    "Comparer chaque vendredi les arrivages de cacao aux hypothèses de la loi de finances 2027 et préparer dès janvier un scénario de collectif budgétaire.",
-    "Demander au Port autonome d'Abidjan un plan de réponse aux incidents cyber, appuyé sur les cadres formés par l'ISMI, et viser une certification SCOPE AFRICA en 2027.",
-    "Ouvrir un suivi dédié de la présidentielle nigériane : incidents de campagne, flux vers le Bénin et le Togo, décisions de la CEDEAO.",
-    "Maintenir le contrôle sanitaire renforcé aux aéroports et aux frontières jusqu'à la fin des fêtes, en raison du foyer Ebola en RDC."
+    "Obtenir de la Commission européenne, avant le 30 décembre, une position écrite sur le traitement des lots de cacao ivoiriens au titre du règlement déforestation.",
+    "Présenter à l'UE une demande chiffrée au titre de la Facilité européenne pour la paix, centrée sur la surveillance des frontières nord et le renseignement.",
+    "Suivre la décision du FMI sur le Sénégal le 22 décembre et caler le calendrier des émissions ivoiriennes sur le marché régional en conséquence.",
+    "Ouvrir un suivi dédié de la présidentielle nigériane du 16 janvier : incidents de campagne, flux vers le Bénin et le Togo, décisions de la CEDEAO."
   ],
   "angles_morts": [
-    "Les revendications iraniennes sur les navires minés ne sont pas vérifiées. Seul l'UKMTO confirme des attaques, sans en désigner l'auteur.",
-    "L'accusation contre l'Éthiopie vient de l'armée soudanaise, partie au conflit. Ni les FSR ni Addis-Abeba n'ont répondu au moment de l'édition.",
-    "Aucun incident sécuritaire nouveau et vérifié n'a été trouvé au Mali, au Burkina Faso ou au Niger sur 48 heures, ce qui peut tenir à la couverture des médias plus qu'à une accalmie.",
-    "Les données sur le cacao, Ebola et l'électricité ghanéenne datent du 11 décembre et sont reprises de l'édition précédente. L'article d'Africa Intelligence n'a été lu qu'en accès partiel."
+    "Les revendications iraniennes sur les navires minés ne sont pas vérifiées. Reuters n'a pas pu les confirmer et Seatrade ne retient que deux attaques avérées ces derniers jours.",
+    "La prolongation de la trêve en Ukraine ne repose que sur une déclaration de Donald Trump. Aucune confirmation du Kremlin n'a été lue, et le périmètre reste inconnu.",
+    "La page du Service européen pour l'action extérieure ne permet pas de dater précisément la visite de Kaja Kallas à Abidjan. Les chiffres cités viennent de sa déclaration officielle.",
+    "L'embuscade au Niger date de jeudi et provient d'une seule source relayant des témoignages locaux. L'article de Sikafinance sur la BRVM est réservé aux abonnés : seuls les niveaux d'indices ont pu être lus. Une page sur les coupures d'électricité au Bénin n'a pas pu être ouverte."
   ],
   "indicateurs": [
     {
       "libelle": "Brent",
-      "valeur": "85,71",
-      "unite": "$/baril, lundi matin (+1 %)",
+      "valeur": "84,89",
+      "unite": "$/baril, lundi en fin de matinée (New York)",
       "variation": "hausse",
-      "source": "FinanceFeeds, 14 déc."
+      "source": "Reuters, 14 déc."
     },
     {
-      "libelle": "Cacao, arrivages aux ports ivoiriens",
-      "valeur": "454 466",
-      "unite": "tonnes du 1er oct. au 6 déc. (-43 % sur un an)",
-      "variation": "baisse",
+      "libelle": "Cacao, stocks certifiés ICE",
+      "valeur": "4 023 700",
+      "unite": "sacs, plus haut depuis 2 ans et 9 mois",
+      "variation": "hausse",
       "source": "Nasdaq (Barchart), 11 déc."
     },
     {
-      "libelle": "Morts liées aux conflits au Nigeria",
-      "valeur": "15 400",
-      "unite": "en 2026, soit 42 par jour (ACLED)",
-      "variation": "hausse",
-      "source": "BBC, 14 déc."
+      "libelle": "BRVM Composite",
+      "valeur": "483,08",
+      "unite": "points (-1,12 %)",
+      "variation": "baisse",
+      "source": "Sikafinance, 14 déc."
     },
     {
-      "libelle": "Prêt de la BAD à la Côte d'Ivoire",
-      "valeur": "78,6",
-      "unite": "milliards de FCFA (119,75 millions d'euros)",
+      "libelle": "Programme FMI du Sénégal",
+      "valeur": "2,2",
+      "unite": "milliards de dollars, examen le 22 décembre",
       "variation": "stable",
-      "source": "LSi Africa, 13 déc."
+      "source": "Reuters, 14 déc."
     }
   ],
   "historique": [
@@ -553,37 +538,53 @@
       "date": "2026-12-14",
       "creneau": "12h00",
       "indice": 63
+    },
+    {
+      "date": "2026-12-14",
+      "creneau": "18h00",
+      "indice": 61
     }
   ],
   "sources_balayees": [
-    "TradeWinds",
-    "Seatrade Maritime News",
-    "Arab News",
-    "Iran International",
-    "The National",
-    "IBTimes",
-    "Al Jazeera",
-    "FinanceFeeds",
-    "NDTV Profit",
-    "Times of India",
     "Reuters",
-    "DW",
-    "The Guardian",
-    "BBC",
-    "Kyiv Post",
+    "Arab News",
+    "The Jerusalem Post",
+    "OilPrice.com",
+    "Seatrade Maritime News",
+    "Shafaq News",
+    "Associated Press",
+    "Axios",
+    "The Kyiv Independent",
     "EA WorldView",
-    "Le Monde",
-    "Anadolu",
-    "Kivu Morning Post",
-    "Financial Afrik",
-    "ISS Africa",
-    "KOACI",
-    "AIP",
-    "RTI Info",
-    "LSi Africa",
-    "Africa Intelligence",
-    "Agence Ecofin",
+    "DW",
+    "The Hill",
+    "The New York Times",
+    "Time",
+    "ABC News",
+    "NPR",
+    "USA Today",
+    "Los Angeles Times",
+    "Newsweek",
+    "Fortune",
+    "Transport Topics",
+    "BBC",
+    "Euronews",
+    "Semafor",
+    "South China Morning Post",
+    "The Africa Report",
+    "ONU Info",
+    "New Age",
+    "ACLED",
+    "Service européen pour l'action extérieure",
+    "APA",
     "Abidjan.net",
-    "Barchart"
+    "AIP",
+    "Africa Radio",
+    "KOACI",
+    "Agence Ecofin",
+    "Financial Afrik",
+    "Sikafinance",
+    "Nasdaq (Barchart)",
+    "Timbuktu Institute"
   ]
 }
