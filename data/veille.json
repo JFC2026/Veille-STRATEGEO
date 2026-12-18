@@ -2,433 +2,427 @@
   "version": 1,
   "edition": {
     "date": "2026-12-18",
-    "creneau": "6h00",
-    "genere_le": "2026-12-18T05:47:08Z",
-    "prochaine": "12h00",
-    "numero": "STG-VEILLE-2026-12-18-06"
+    "creneau": "12h00",
+    "genere_le": "2026-12-18T11:47:44Z",
+    "prochaine": "18h00",
+    "numero": "STG-VEILLE-2026-12-18-12"
   },
   "evenements": [
     {
       "id": "i1",
-      "titre": "Golfe : drones iraniens sur des pétroliers au large de Bassora",
+      "titre": "Ormuz : l'Iran parle de mines et de « nouvelle phase » de contrôle",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-18",
-      "resume": "L'Iran a frappé jeudi au moins huit pétroliers au Moyen-Orient, dont six chargés de brut, selon des sources de sécurité maritime citées par Reuters. Deux navires en chargement près du port irakien de Bassora ont été visés par des drones, l'un a pris feu et les deux équipages ont été évacués. C'est le bilan quotidien le plus lourd depuis le début de la guerre en février.",
-      "analyse": "Les frappes sortent du seul détroit d'Ormuz et touchent désormais les terminaux irakiens. Le risque se déplace vers les points de chargement, ce qui pèse sur l'assurance de toute la chaîne d'approvisionnement en produits raffinés dont dépend Abidjan.",
+      "resume": "Téhéran affirme que des pétroliers ont pris feu après avoir heurté des mines navales à l'est du détroit d'Ormuz. La marine des Gardiens de la révolution parle d'une « nouvelle phase » de gestion du trafic et exige que les navires se coordonnent avec ses forces pour passer. Les responsables américains assurent que les grandes routes maritimes restent sûres.",
+      "analyse": "Que les mines soient réelles ou non, l'annonce suffit à faire monter l'assurance et le fret. C'est par ce canal que le choc arrive à Abidjan, bien avant une éventuelle rupture physique d'approvisionnement.",
       "source": {
-        "nom": "The Economic Times (Reuters)",
-        "url": "https://m.economictimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms"
+        "nom": "Arise News",
+        "url": "https://www.arise.tv/iran-says-tankers-hit-naval-mines-near-strait-of-hormuz-amid-rising-shipping-tensions/"
       }
     },
     {
       "id": "i2",
-      "titre": "Pétrole : le Brent vers 5 % de hausse sur la semaine",
+      "titre": "Brent à 89 dollars, en route pour 5,5 % de hausse sur la semaine",
       "zone": "International",
       "domaine": "Économie",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-18",
-      "resume": "Le Brent reculait légèrement vendredi matin à 89,54 dollars le baril, le WTI à 81,37 dollars, après des hausses d'environ 3 % mercredi et 4 % jeudi. Les deux références restent en route pour un gain hebdomadaire de 5 %. Les analystes notent que le trafic à Ormuz n'est pas interrompu pour l'instant : c'est une prime de risque, pas encore une rupture.",
-      "analyse": "Le marché a effacé en deux séances le creux de quatre mois atteint en début de semaine. Pour le budget ivoirien, la question n'est plus le niveau ponctuel mais la durée : chaque semaine au-dessus de 85 dollars alourdit le coût du soutien aux prix à la pompe.",
+      "resume": "Vendredi midi, heure des Émirats, le Brent cédait 0,65 % à 89,08 dollars et le WTI 0,59 % à 81,03 dollars. Sur la semaine, le Brent reste parti pour gagner 5,5 %, loin toutefois du record annuel de 118,03 dollars du 29 avril. Les attaques touchent désormais les zones de transbordement de navire à navire que les exportateurs du Golfe utilisaient pour contourner Ormuz.",
+      "analyse": "L'AIE avait déjà relevé une baisse de l'offre mondiale de 2,3 millions de barils par jour en novembre. Chaque semaine au-dessus de 85 dollars alourdit la facture d'importation de produits raffinés et la charge de soutien des prix à la pompe.",
       "source": {
-        "nom": "The Economic Times (Reuters)",
-        "url": "https://m.economictimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms"
+        "nom": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
       }
     },
     {
       "id": "i3",
-      "titre": "Ukraine : frappe sur une usine de missiles russe et la raffinerie de Riazan",
+      "titre": "Ukraine : nouvelle frappe sur le pont de Kertch, Moscou dépasse son budget militaire",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-17",
-      "resume": "L'état-major ukrainien affirme avoir perturbé la production de 250 missiles Iskander et de tous les missiles Yars prévus, en frappant une usine de la région de Leningrad. Kiev confirme aussi des dégâts sur deux unités de traitement de la grande raffinerie de Riazan. Le Kremlin a d'abord exclu la mer Noire de la trêve proposée pour Noël et le Nouvel An, avant de se raviser.",
-      "analyse": "Le raffinage russe tourne déjà à environ la moitié de sa capacité nominale en décembre selon Reuters. Moins de produits russes à l'export, c'est une pression de plus sur le gazole importé en Afrique de l'Ouest.",
+      "date": "2026-12-18",
+      "resume": "Kiev a de nouveau visé le pont de Kertch, seul lien terrestre direct entre la Russie et la Crimée occupée, avec drones et missiles. Selon le ministre russe de la Défense Andreï Belooussov, les dépenses militaires atteignent 8 % du PIB, soit 223 milliards de dollars, contre 145 milliards prévus au budget 2026.",
+      "analyse": "Un dépassement de 54 % montre une économie russe tournée vers la guerre pour longtemps. Pas d'effet direct sur Abidjan, mais cela réduit les chances d'une détente rapide sur l'énergie et les engrais.",
       "source": {
-        "nom": "The Kyiv Independent",
-        "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"
+        "nom": "EA WorldView",
+        "url": "https://eaworldview.com/2026/12/ukraine-war-kerch-bridge-kyiv-again-targets/"
       }
     },
     {
       "id": "i4",
-      "titre": "Roumanie : plusieurs sabotages pilotés depuis la Russie déjoués",
+      "titre": "Le Kremlin propose d'étendre la trêve des fêtes à la mer Noire",
       "zone": "International",
-      "domaine": "Sécurité",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-18",
-      "resume": "Le renseignement et le ministère roumain de la Défense disent avoir empêché depuis fin novembre plusieurs tentatives de sabotage coordonnées depuis la Russie. Les cibles comprenaient la base aérienne de l'OTAN de Mihail Kogalniceanu, des fabricants de drones et d'explosifs et des sites énergétiques. Des recrues étaient approchées sur les réseaux sociaux pour faire du repérage.",
-      "analyse": "La guerre hybride contre les soutiens de Kiev monte d'un cran sur le flanc est de l'OTAN. Pour l'Afrique de l'Ouest, l'effet est indirect : une Europe absorbée par sa propre sécurité dégage moins de moyens pour le Sahel et le golfe de Guinée.",
-      "source": {
-        "nom": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
-      }
-    },
-    {
-      "id": "i5",
-      "titre": "Poutine annonce de nouveaux sous-marins, bombardiers et plus d'IA au front",
-      "zone": "International",
-      "domaine": "Défense",
+      "domaine": "Relations internationales",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-18",
-      "resume": "Vladimir Poutine a présenté un plan de modernisation de l'armée russe : nouveaux missiles à capacité nucléaire, sous-marins, bombardiers, extension du réseau internet par satellite et usage accru de l'intelligence artificielle sur le champ de bataille ukrainien. Il répète que les objectifs en Ukraine restent la priorité. L'UE a adopté le même jour son 22e paquet de sanctions.",
-      "analyse": "Le discours ferme la porte à une sortie rapide du conflit malgré l'échange de prisonniers record de cette semaine. L'économie de guerre russe reste un facteur de tension durable sur l'énergie et les engrais.",
+      "resume": "Selon Interfax, le porte-parole du Kremlin Dmitri Peskov indique que la trêve de Noël et du Nouvel An avec l'Ukraine serait étendue à la mer Noire, à condition que Kiev n'y frappe pas. Le même jour, l'Union européenne a adopté de nouvelles sanctions contre la Russie.",
+      "analyse": "Une accalmie en mer Noire soulagerait le fret céréalier vers l'Afrique de l'Ouest. La condition posée et la frappe sur Kertch rendent toutefois cette trêve fragile.",
       "source": {
         "nom": "The Guardian",
         "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-war-briefing-russia-ai-battlefield-new-submarines-bombers"
       }
     },
     {
-      "id": "i6",
-      "titre": "Pékin confirme travailler à prolonger la trêve commerciale avec Washington",
+      "id": "i5",
+      "titre": "Taïwan : Washington dément la version chinoise des propos de Trump à Xi",
       "zone": "International",
       "domaine": "Relations internationales",
-      "criticite": 2,
-      "tendance": "baisse",
-      "date": "2026-12-17",
-      "resume": "Le ministère chinois du Commerce confirme que les équipes des deux pays travaillent à prolonger la trêve tarifaire, qui arrive à échéance en janvier. C'est la première déclaration officielle de Pékin depuis les propos de Donald Trump la semaine dernière. Aucun détail n'a été donné sur les nouvelles conditions.",
-      "analyse": "Une prolongation éviterait un nouveau choc sur le commerce mondial et sur les cours des matières premières. Les sujets de fond, puces et terres rares, restent ouverts.",
+      "criticite": 3,
+      "tendance": "hausse",
+      "date": "2026-12-18",
+      "resume": "Pékin affirme que Donald Trump a dit à Xi Jinping, lors d'un dîner en marge du G20, que les États-Unis « ne soutiennent pas les positions et les actes » du dirigeant taïwanais. Washington juge la citation inexacte. Taïwan dénonce une manipulation, alors que les États-Unis retiennent de nouvelles ventes d'armes à l'île.",
+      "analyse": "La relation sino-américaine reste cordiale en surface mais fragile sur le fond. Tout raidissement pèserait sur la demande chinoise de matières premières, dont l'anacarde ivoirien.",
       "source": {
-        "nom": "ABC News (AP)",
-        "url": "https://abcnews.com/Business/wireStory/beijing-working-extending-trade-truce-us-138998427"
+        "nom": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+      }
+    },
+    {
+      "id": "i6",
+      "titre": "Le Congrès américain bannit les voitures chinoises jusqu'en 2042",
+      "zone": "International",
+      "domaine": "Économie",
+      "criticite": 2,
+      "tendance": "stable",
+      "date": "2026-12-18",
+      "resume": "Le Congrès a voté l'interdiction des véhicules chinois sur le marché américain pendant 15 ans, jusqu'en 2042 au moins. Le seuil de participation chinoise a été assoupli pour épargner Mercedes-Benz et Volvo Cars. Le texte attend la signature de Donald Trump.",
+      "analyse": "Fermé aux États-Unis, BYD et les autres constructeurs chinois vont pousser plus fort sur les marchés émergents. L'Afrique de l'Ouest, Abidjan compris, peut s'attendre à une offre plus agressive en véhicules électriques et utilitaires.",
+      "source": {
+        "nom": "Automotive News",
+        "url": "https://www.autonews.com/manufacturing/automakers/ane-mercedes-volvo-react-us-china-car-ban-bill-1218/"
       }
     },
     {
       "id": "a1",
-      "titre": "Mali : le JNIM revendique une attaque de drones sur la base aérienne de Gao",
+      "titre": "Mali : le JNIM tient le blocus de Tonka depuis trois semaines",
       "zone": "Afrique",
       "domaine": "Sécurité",
       "criticite": 4,
       "tendance": "hausse",
-      "date": "2026-12-17",
-      "resume": "Le JNIM revendique une attaque contre le camp Firhoun Ag Al-Ansar à Gao, utilisé par l'armée malienne et l'Africa Corps russe, menée avec des drones et des projectiles. Des sources locales évoquent la destruction d'un Su-24 russe et de deux hélicoptères maliens, sans confirmation. Aucun bilan humain n'a été communiqué.",
-      "analyse": "Si les pertes se confirment, le groupe montre qu'il peut frapper l'aviation, l'outil principal de Bamako et de ses alliés russes. C'est une capacité à surveiller pour les zones frontalières du nord ivoirien.",
+      "date": "2026-12-18",
+      "resume": "Depuis le 28 novembre, le JNIM bloque Tonka, dans la région de Tombouctou, en minant les routes et en attaquant l'armée malienne et l'Africa Corps russe. Des civils ont été tués et une tête tranchée a été retrouvée dans la ville. L'armée dément le blocus mais multiplie les opérations, pendant que les habitants peinent à se ravitailler.",
+      "analyse": "Le JNIM applique à Tonka la méthode d'asphyxie déjà testée ailleurs au Mali. Chaque blocus qui tient affaiblit l'État malien et renforce la pression sur les flux de personnes vers le nord ivoirien.",
       "source": {
-        "nom": "Horn Observer",
-        "url": "https://hornobserver.com/articles/3831/Russian-Linked-Military-Base-Attacked-in-Malis-Gao"
+        "nom": "RFI",
+        "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"
       }
     },
     {
       "id": "a2",
-      "titre": "Nigeria : les violences politiques bondissent de 86,5 % avant la présidentielle",
+      "titre": "Mali : 18 otages chinois libérés près de la Guinée, rançon soupçonnée",
       "zone": "Afrique",
-      "domaine": "Politique",
-      "criticite": 4,
+      "domaine": "Sécurité",
+      "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-17",
-      "resume": "Le Kimpact Development Initiative a recensé 179 incidents violents entre le 28 octobre et le 6 décembre, en hausse de 86,5 %, avec 31 morts. L'État du Delta est le plus touché et des groupes liés aux partis sont impliqués dans 82,3 % des cas. Un meeting de l'opposition a été attaqué à Lagos et des convois de candidats ont été visés.",
-      "analyse": "À un mois du scrutin du 16 janvier 2027, la première économie de la CEDEAO entre dans une zone de turbulence. Un scrutin contesté au Nigeria pèserait sur le commerce régional et sur l'agenda de la CEDEAO.",
+      "resume": "L'armée malienne dit avoir libéré le 13 décembre dix-huit Chinois enlevés le 11 décembre sur des sites miniers de Béréko et Zamana, cercle de Yanfolila, près de la frontière guinéenne. Elle parle d'une « opération spéciale ». Plusieurs sources affirment qu'une rançon a été versée.",
+      "analyse": "Des enlèvements sur l'orpaillage du sud malien, à proximité de la Guinée et du nord-ouest ivoirien, signalent un front qui descend. Si la rançon est confirmée, elle finance les groupes et encourage d'autres rapts dans la zone.",
       "source": {
-        "nom": "Anadolu Agency",
-        "url": "https://www.aa.com.tr/en/africa/rising-political-violence-raises-security-voter-turnout-concerns-ahead-of-nigeria-s-2027-elections/4162612"
+        "nom": "RFI",
+        "url": "https://www.rfi.fr/fr/afrique/20261217-mali-l-arm%C3%A9e-affirme-avoir-lib%C3%A9r%C3%A9-dix-huit-otages-chinois-op%C3%A9ration-ou-ran%C3%A7on"
       }
     },
     {
       "id": "a3",
-      "titre": "Ebola en RDC : 13 346 cas confirmés, l'OMS plaide pour une trêve",
+      "titre": "Niger : près de 15 000 Mahamid expulsés, le HCR craint des apatrides",
       "zone": "Afrique",
-      "domaine": "Santé",
-      "criticite": 4,
+      "domaine": "Politique",
+      "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-17",
-      "resume": "Au 14 décembre, la RDC comptait 13 346 cas confirmés d'Ebola Bundibugyo et 6 678 décès, soit une létalité de 50 %. L'OMS relève 138 attaques contre les structures de soins depuis mai et six décès sur dix hors des centres de traitement. Le Dr Tedros, en visite à Kinshasa, demande une trêve de six mois entre belligérants.",
-      "analyse": "L'insécurité dans l'est empêche de casser les chaînes de transmission, et la crainte d'une extension vers Kinshasa grandit. Les liaisons aériennes entre Abidjan et Kinshasa justifient une vigilance sanitaire renforcée aux points d'entrée.",
+      "resume": "Au moins 14 759 nomades arabes Mahamid ont fui vers le Nigeria et le Tchad depuis que Niamey, qui les accuse de soutenir des groupes jihadistes, leur a ordonné de quitter le pays avant le 31 décembre. Le HCR alerte sur un risque d'apatridie et rappelle l'interdiction des expulsions collectives. Les réfugiés font état de biens confisqués ou détruits.",
+      "analyse": "Ces expulsions ethniques déplacent le problème vers l'État de Yobe et le Tchad, deux zones déjà fragiles. Elles nourrissent aussi un discours de stigmatisation que les groupes armés savent exploiter.",
       "source": {
-        "nom": "OMS",
-        "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+        "nom": "Africa Radio (AFP)",
+        "url": "https://www.africaradio.com/actualite-117902-mahamid-expulses-du-niger-le-hcr-alerte-sur-un-risque-d-apatridie"
       }
     },
     {
       "id": "a4",
-      "titre": "CEDEAO et AES : séparation actée, libre circulation et coopération sécuritaire maintenues",
+      "titre": "Ebola en RDC : Tedros sur place, les centres de soins incendiés",
       "zone": "Afrique",
-      "domaine": "Relations internationales",
-      "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-17",
-      "resume": "Réunis à Abuja, les dirigeants de la CEDEAO semblent avoir tourné la page d'un retour du Mali, du Burkina Faso et du Niger. Ils privilégient une coopération avec l'AES sur deux points : la libre circulation sans visa des ressortissants des trois pays et la lutte contre les groupes djihadistes transfrontaliers.",
-      "analyse": "C'est une bonne nouvelle pour les corridors commerciaux ivoiriens vers le Sahel. Reste à traduire la coopération sécuritaire en mécanismes concrets, ce qui n'est pas encore le cas.",
+      "domaine": "Santé",
+      "criticite": 4,
+      "tendance": "hausse",
+      "date": "2026-12-18",
+      "resume": "Le directeur général de l'OMS effectue sa troisième visite en RDC depuis mai et réclame une trêve dans toutes les zones touchées. Selon les données congolaises, plus de 13 000 personnes ont été infectées et la moitié en sont mortes, dans huit provinces. MSF signale deux incendies criminels mercredi contre son centre Ebola de Beni, et l'OMS compte plus de 130 attaques contre des structures de santé.",
+      "analyse": "Le virus Bundibugyo n'a ni vaccin ni traitement homologué. La riposte dépend de la sécurité, et c'est elle qui manque. La vigilance sanitaire aux aéroports d'Abidjan reste justifiée.",
       "source": {
-        "nom": "Deutsche Welle",
-        "url": "https://www.dw.com/fr/sahel-la-c%C3%A9d%C3%A9ao-privil%C3%A9gie-la-coop%C3%A9ration-avec-laes/a-80247315"
+        "nom": "AP via US News",
+        "url": "https://www.usnews.com/news/health-news/articles/2026-12-18/who-chief-arrives-in-congo-to-push-for-truce-in-the-rebel-conflict-disrupting-ebola-response"
       }
     },
     {
       "id": "a5",
-      "titre": "Somalie : Mogadiscio condamne la nomination d'un représentant émirien à Hargeisa",
+      "titre": "CEDEAO : la carte biométrique remplace le passeport dès le 1er janvier",
       "zone": "Afrique",
       "domaine": "Relations internationales",
       "criticite": 2,
-      "tendance": "hausse",
+      "tendance": "stable",
       "date": "2026-12-17",
-      "resume": "Le gouvernement fédéral somalien dénonce la nomination par les Émirats arabes unis d'un représentant au Somaliland sans son accord. Il y voit une atteinte à sa souveraineté, demande le retrait de la décision et se dit prêt à des mesures diplomatiques et juridiques.",
-      "analyse": "La rivalité des puissances du Golfe dans la Corne de l'Afrique se durcit au moment où la mer Rouge et le Golfe concentrent déjà les risques sur le fret maritime.",
+      "resume": "À partir du 1er janvier 2027, la carte d'identité biométrique CEDEAO (ENBIC) permettra de voyager sans passeport par air, terre ou mer dans onze pays, dont la Côte d'Ivoire. La mesure a été validée à la 70e session des chefs d'État en décembre. Au Nigeria, la carte coûte 33 500 nairas et se demande en ligne.",
+      "analyse": "C'est un gain réel pour le commerce et les déplacements d'affaires. Pour la Côte d'Ivoire, cela suppose des contrôles biométriques fiables aux frontières, faute de quoi la mesure ouvre une faille.",
       "source": {
-        "nom": "Horn Observer",
-        "url": "https://hornobserver.com/articles/3828/Somalia-Condemns-UAE-Move-to-Appoint-Representative-in-Hargeisa"
+        "nom": "Pulse Nigeria",
+        "url": "https://www.pulse.ng/story/how-to-get-ecowas-biometric-id-card-nigeria-2026121714441104913"
+      }
+    },
+    {
+      "id": "a6",
+      "titre": "Monnaie unique Eco : le Nigeria loin des critères de convergence",
+      "zone": "Afrique",
+      "domaine": "Économie",
+      "criticite": 2,
+      "tendance": "stable",
+      "date": "2026-12-18",
+      "resume": "Les dirigeants ouest-africains maintiennent une introduction progressive de l'Eco à partir de 2027. Les critères imposent un déficit budgétaire de 3 % du PIB au plus et une inflation sous 5 %. Le Nigeria, première économie de la zone, n'en remplit qu'une partie à cause d'une inflation et d'un déficit encore élevés.",
+      "analyse": "Sans le Nigeria, l'Eco n'a pas de sens économique, et le franc CFA reste la référence pour Abidjan. Le calendrier de 2027 paraît plus politique que réaliste.",
+      "source": {
+        "nom": "BNE IntelliNews",
+        "url": "https://www.intellinews.com/nigeria-faces-hurdles-to-joining-ecowas-planned-single-currency/"
       }
     },
     {
       "id": "c1",
-      "titre": "Conseil national de sécurité : l'indice baisse, opération Mirador pour les fêtes",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Sécurité",
-      "criticite": 3,
-      "tendance": "baisse",
-      "date": "2026-12-17",
-      "resume": "Le CNS présidé par Alassane Ouattara a constaté une amélioration : l'indice général de sécurité passe de 1,6 en septembre à 1,3 en novembre. L'opération Mirador mobilise 7 220 agents pour les fêtes de fin d'année. Contre l'orpaillage clandestin, 891 sites ont été fermés et 423 personnes interpellées, avec des expulsions annoncées.",
-      "analyse": "Le message est celui d'une situation maîtrisée, mais l'orpaillage reste une porte d'entrée possible des réseaux armés venus du nord. Le chiffre de 891 sites dit l'ampleur du phénomène autant que l'efficacité de la riposte.",
-      "source": {
-        "nom": "Abidjan.net",
-        "url": "https://news.abidjan.net/articles/750455/communique-du-conseil-national-de-securite-du-jeudi-17-decembre-2026"
-      }
-    },
-    {
-      "id": "c2",
-      "titre": "Code électoral : création d'une Commission nationale de recensement des votes",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Politique",
-      "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-17",
-      "resume": "Le Conseil des ministres du 16 décembre a adopté un projet de loi réformant le Code électoral. Une Commission nationale de recensement des votes, présidée par le premier président de la Cour d'appel d'Abidjan, compilera les procès-verbaux et proclamera les résultats. Elle ne siègera qu'en période électorale. Les conditions d'éligibilité et le droit de vote ne changent pas.",
-      "analyse": "Après la dissolution de la CEI votée cette semaine, l'architecture électorale passe sous contrôle de magistrats. L'opposition jugera la réforme sur la nomination de ces magistrats, pas sur le texte.",
-      "source": {
-        "nom": "Ouestaf",
-        "url": "https://www.ouestaf.com/cote-divoire-un-projet-loi-prevoyant-la-creation-dune-commission-de-recensement-des-votes-adopte/"
-      }
-    },
-    {
-      "id": "c3",
-      "titre": "PDCI : Tidjane Thiam fait appel, un président intérimaire doit être désigné",
+      "titre": "PDCI : le tribunal juge frauduleux le certificat de nationalité de Thiam",
       "zone": "Côte d'Ivoire",
       "domaine": "Politique",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-17",
-      "resume": "Le tribunal d'Abidjan a fait droit le 17 décembre au recours de deux militants contre la réélection de Tidjane Thiam à la tête du PDCI. La décision ordonne la désignation d'un président intérimaire. Les avocats de Tidjane Thiam ont annoncé faire appel immédiatement.",
-      "analyse": "Le principal parti d'opposition entre dans une bataille judiciaire et une crise de direction au moment où la réforme électorale avance. Le risque est une opposition affaiblie et divisée face aux prochaines échéances.",
+      "resume": "Le tribunal d'Abidjan a annulé le 17 décembre la réélection de Tidjane Thiam à la tête du PDCI-RDA, sur requête de deux militants. Il retient un certificat de nationalité ivoirienne jugé frauduleux et l'absence des dix ans d'ancienneté exigés au bureau politique. Un président intérimaire doit être désigné, les avocats de Thiam font appel.",
+      "analyse": "Les motifs retenus vont au delà d'un vice de procédure : ils touchent la nationalité, sujet le plus sensible du débat politique ivoirien. Le principal parti d'opposition entre dans une période de flottement juridique et interne.",
       "source": {
         "nom": "Jeune Afrique",
         "url": "https://www.jeuneafrique.com/1872140/politique/en-cote-divoire-tidjane-thiam-perd-la-presidence-du-pdci/"
       }
     },
     {
-      "id": "c4",
-      "titre": "La Banque asiatique AIIB prête 300 millions d'euros à l'État ivoirien",
+      "id": "c2",
+      "titre": "Abidjan ratifie un accord de coopération sécuritaire avec la Türkiye",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Défense",
+      "criticite": 2,
+      "tendance": "stable",
+      "date": "2026-12-18",
+      "resume": "Le gouvernement ivoirien a ratifié un accord de sécurité avec la Türkiye, signé à l'origine en mars 2015. Il vise la criminalité organisée, le trafic de stupéfiants et d'armes, avec un échange de renseignements et une coopération militaire renforcés.",
+      "analyse": "Onze ans entre signature et ratification : le geste est surtout politique. Il confirme la diversification des partenaires de sécurité d'Abidjan, au moment où Ankara s'installe durablement en Afrique de l'Ouest.",
+      "source": {
+        "nom": "Mali Actu",
+        "url": "https://maliactu.net/cote-divoire-turkiye-ratification-dun-accord-securitaire/"
+      }
+    },
+    {
+      "id": "c3",
+      "titre": "PND 2026-2030 : premier conseil présidentiel de suivi sous Meyliet Koné",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-18",
-      "resume": "Le gouvernement a ratifié le 16 décembre un prêt de 300 millions d'euros, environ 324 millions de dollars, de la Banque asiatique d'investissement pour les infrastructures. Cet appui budgétaire accompagne le Programme d'investissement privé et emplois productifs. Avec les concours de la Banque mondiale, l'enveloppe atteint environ 425,8 milliards de FCFA.",
-      "analyse": "Abidjan diversifie ses bailleurs vers des guichets asiatiques. Les conditions portent sur le foncier et le climat des affaires, deux chantiers que les investisseurs suivront de près.",
+      "resume": "Le vice-président Tiémoko Meyliet Koné a présidé jeudi à Abidjan la première session du Conseil présidentiel d'orientation et de suivi du PND 2026-2030. Les échanges ont porté sur l'accélération des projets, le suivi des réformes et la mobilisation des investissements. Le plan d'investissement est évalué à environ 114 800 milliards de FCFA selon KOACI.",
+      "analyse": "La création d'un pilotage au niveau de la vice-présidence montre que l'exécution est devenue la priorité. Le vrai test sera le décaissement effectif des engagements des bailleurs en 2027.",
       "source": {
-        "nom": "Africa News Agency",
-        "url": "https://africa-news-agency.com/cote-divoire-la-banque-asiatique-aiib-prete-324-millions-pour-linvestissement-prive-et-lemploi/"
+        "nom": "KOACI",
+        "url": "https://www.koaci.com/article/2026/12/18/cote-divoire/economie/cote-divoire-pnd-2026-2030-tiemoko-meyliet-kone-a-preside-la-1ere-session-du-conseil-presidentiel-dorientation-et-de-suivi_203800.html"
+      }
+    },
+    {
+      "id": "c4",
+      "titre": "Dette sénégalaise : les banques ivoiriennes en détiennent 42 %",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 3,
+      "tendance": "stable",
+      "date": "2026-12-18",
+      "resume": "Selon Jeune Afrique, les banques ivoiriennes portent 42 % de la dette sénégalaise détenue dans la région, au moment où une restructuration est discutée. S'y ajoute la concurrence des corridors logistiques pour capter le trafic vers le Sahel. Les bailleurs ont par ailleurs promis plus de 80 milliards de dollars pour le PND 2026-2030.",
+      "analyse": "L'exposition est réelle mais ne menace pas la croissance ivoirienne. Le risque se loge dans les bilans bancaires et dans la capacité de crédit à l'économie si Dakar impose une décote.",
+      "source": {
+        "nom": "Jeune Afrique",
+        "url": "https://www.jeuneafrique.com/1865114/economie-entreprises/cote-divoire-du-senegal-a-laes-jusquou-les-crises-de-ses-voisins-peuvent-elles-affecter-la-croissance-de-la-locomotive-regionale/"
       }
     },
     {
       "id": "c5",
-      "titre": "Air Côte d'Ivoire : 35 milliards de FCFA pour un centre de maintenance aéronautique",
+      "titre": "Anacarde : prix proches des records, la Chine tire la demande",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 2,
+      "tendance": "hausse",
+      "date": "2026-12-18",
+      "resume": "Les noix de cajou brutes se négocient autour de 1 700 à 1 800 dollars la tonne et les amandes vers 7 000 dollars, près de leurs niveaux historiques. La Chine a remplacé les États-Unis comme premier importateur. La Côte d'Ivoire transforme désormais 55 % de ses noix en amandes.",
+      "analyse": "Les prix hauts tombent au bon moment pour la campagne 2027. La part transformée localement donne à la filière ivoirienne une marge que ses voisins n'ont pas.",
+      "source": {
+        "nom": "RFI",
+        "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261218-les-prix-de-l-anacarde-au-sommet"
+      }
+    },
+    {
+      "id": "c6",
+      "titre": "Métro d'Abidjan : le chantier avance, la mobilité de masse reste à construire",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-17",
-      "resume": "Le Conseil des ministres a ratifié un accord de prêt de 35 milliards de FCFA pour financer en partie un centre de maintenance, réparation et révision d'aéronefs à Abidjan. L'outil servira Air Côte d'Ivoire et d'autres compagnies d'Afrique de l'Ouest et du Centre.",
-      "analyse": "Le projet vise à réduire la dépendance aux ateliers étrangers et à faire d'Abidjan un pôle technique régional. Son intérêt dépendra de la clientèle extérieure qu'il saura attirer.",
-      "source": {
-        "nom": "Financial Afrik",
-        "url": "https://www.financialafrik.com/2026/12/17/air-cote-divoire-35-milliards-de-fcfa-pour-batir-un-centre-de-maintenance-aeronautique-a-abidjan/"
-      }
-    },
-    {
-      "id": "c6",
-      "titre": "Cacao : +3,91 % à New York et Londres sur la sécheresse de l'harmattan",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-17",
-      "resume": "Le cacao de mars a clôturé jeudi en hausse de 3,91 % à New York (+203 points) et à Londres (+171 points), au plus haut d'une semaine. Les marchés réagissent à la sécheresse liée à l'harmattan et à des relevés ivoiriens montrant une formation de chérelles inférieure à la moyenne. La baisse du poids du cacao dans les indices S&P GSCI et Bloomberg en 2027 freine la hausse.",
-      "analyse": "Une récolte principale plus faible soutiendrait les prix mais réduirait les volumes. Pour l'État, l'arbitrage porte sur le prix garanti au producteur et sur les recettes d'exportation de la campagne 2026-2027.",
-      "source": {
-        "nom": "Barchart",
-        "url": "https://www.barchart.com/story/news/9336201/cocoa-prices-surge-on-west-african-crop-concerns"
-      }
-    },
-    {
-      "id": "c7",
-      "titre": "Un accord avec Meta sur la monétisation de Facebook et Instagram début 2027",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 1,
-      "tendance": "stable",
-      "date": "2026-12-17",
-      "resume": "Les autorités préparent avec Meta un accord qui permettrait aux créateurs ivoiriens de monétiser leur audience sur Facebook et Instagram à partir de début 2027. Une équipe dédiée a été mise en place pour la négociation. Une part importante des créateurs gagne aujourd'hui moins de 100 dollars par mois.",
-      "analyse": "L'accès restera soumis aux critères d'éligibilité fixés par Meta. L'enjeu fiscal et la mesure de l'économie numérique informelle suivront.",
+      "resume": "La BOAD a apporté un financement supplémentaire au métro d'Abidjan, conçu pour transporter jusqu'à 540 000 passagers par jour, avec des échéances évoquées jusqu'en 2029. Un bus rapide électrique doit le compléter. Les embouteillages coûtent environ 1,2 milliard de dollars par an à l'économie.",
+      "analyse": "Le métro ne réglera pas seul la congestion tant que les transports informels ne sont pas intégrés au réseau. C'est un chantier de gouvernance autant que d'infrastructure.",
       "source": {
         "nom": "Agence Ecofin",
-        "url": "https://www.agenceecofin.com/actualites-numerique/1712-144552-cote-d-ivoire-un-accord-sur-la-monetisation-de-facebook-et-instagram-prevu-debut-2027"
+        "url": "https://www.agenceecofin.com/actualites-services/1712-144547-cote-divoire-le-metro-dabidjan-avance-mais-le-defi-de-la-mobilite-de-masse-reste-entier"
       }
     }
   ],
-  "synthese": "La nuit confirme la montée du risque dans le Golfe. L'Iran a frappé au moins huit pétroliers jeudi, jusqu'aux terminaux irakiens de Bassora, et le Brent finit la semaine près de 90 dollars avec 5 % de hausse. Le trafic à Ormuz n'est pas coupé, mais la prime de risque s'installe. En Afrique, le JNIM revendique une attaque de drones contre la base de Gao, Ebola dépasse 13 300 cas confirmés en RDC et les violences politiques s'accélèrent au Nigeria à un mois de la présidentielle. La CEDEAO choisit de coopérer avec l'AES sans attendre son retour. À Abidjan, le Conseil national de sécurité affiche un indice en baisse et lance l'opération Mirador pour les fêtes. Sur le plan politique, la réforme du Code électoral confie le recensement des votes à des magistrats, pendant que le PDCI s'enfonce dans une crise judiciaire. Le cacao rebondit sur la sécheresse. Pour la Côte d'Ivoire, le coût du carburant et la tenue du débat électoral sont les deux points à suivre.",
+  "synthese": "La matinée confirme la tension dans le Golfe. L'Iran revendique des pétroliers touchés par des mines près d'Ormuz et parle d'une nouvelle phase de contrôle du détroit. Washington dit que les routes restent sûres. Le Brent se tient à 89 dollars, en hausse de 5,5 % sur la semaine. Au Sahel, le JNIM tient depuis trois semaines le blocus de Tonka et le sud du Mali, près de la Guinée, a connu l'enlèvement de dix-huit Chinois, libérés contre rançon selon plusieurs sources. Le Niger expulse près de 15 000 Mahamid. Ebola reste hors de contrôle dans l'est de la RDC. À Abidjan, les motifs de l'annulation de la réélection de Tidjane Thiam pèsent lourd : la nationalité revient au centre du jeu. L'exposition des banques à la dette sénégalaise et le prix de l'anacarde complètent le tableau. Pour la Côte d'Ivoire, la facture énergétique et la frontière nord restent les deux priorités.",
   "analyse_strategique": [
-    "Énergie et Golfe. Les frappes iraniennes changent de géographie. Après Ormuz, ce sont les points de chargement irakiens qui sont visés, avec six pétroliers de brut touchés sur huit en une journée. Le marché réagit sans paniquer, car le trafic passe encore. Mais une prime qui dure coûte plus cher qu'un pic. Pour Abidjan, importateur de produits raffinés, le risque budgétaire grossit chaque semaine où le Brent reste au-dessus de 85 dollars, d'autant que le raffinage russe tourne à moitié de sa capacité.",
-    "Sahel et façade côtière. L'attaque revendiquée à Gao, si les pertes d'aéronefs se confirment, montre un JNIM capable de viser l'aviation militaire, cœur du dispositif malien et russe. Dans le même temps, la CEDEAO renonce à faire revenir l'AES et mise sur une coopération pratique. C'est réaliste. Pour la Côte d'Ivoire, la priorité reste le nord, où l'orpaillage illégal, 891 sites fermés selon le CNS, offre aux réseaux armés une économie de transit et de recrutement.",
-    "Scène politique ivoirienne. En une semaine, la CEI a été dissoute, une commission de recensement des votes confiée aux magistrats est annoncée et la direction du PDCI a été annulée en justice. Le pouvoir avance sur la réforme pendant que la principale opposition se bat devant les tribunaux. Le texte ne touche pas à l'éligibilité, mais la confiance dépendra des nominations. Une opposition fragilisée peut aussi se radicaliser dans la rue si elle se sent exclue du jeu."
+    "Énergie et Golfe. Le risque a changé de forme. Après les drones sur les terminaux irakiens, Téhéran parle de mines et impose sa coordination aux navires. Même sans fermeture du détroit, ce discours suffit à installer une prime durable sur le fret et l'assurance. Le Brent ne flambe pas, mais il ne redescend pas non plus. Pour Abidjan, le coût est diffus et s'étale dans le temps : carburant, transport, puis prix de détail. La subvention à la pompe sera le premier poste sous pression.",
+    "Sahel et façade nord. Le JNIM combine deux méthodes. Au nord du Mali, il asphyxie des villes comme Tonka. Au sud, l'enlèvement de dix-huit Chinois sur des sites aurifères près de la Guinée montre que l'économie de l'otage s'approche du triangle Mali, Guinée, Côte d'Ivoire. Si la rançon est avérée, elle finance la suite. Les expulsions de Mahamid par Niamey ajoutent une crise humanitaire et un argument de recrutement. La vigilance doit monter sur l'axe Odienné, Minignan.",
+    "Politique intérieure ivoirienne. Le jugement contre Tidjane Thiam ne se limite pas au PDCI. En retenant un certificat de nationalité frauduleux, le tribunal ramène dans le débat la question qui a structuré les crises ivoiriennes passées. L'opposition se retrouve sans tête claire et dépendante d'une procédure d'appel. Pour le pouvoir, la voie est dégagée à court terme. Le risque est ailleurs : une partie de l'électorat peut y lire une exclusion, et la frustration se déplacer hors du cadre partisan."
   ],
   "signaux_faibles": [
     {
-      "titre": "Les terminaux de chargement deviennent des cibles",
-      "description": "Les drones sur des pétroliers près de Bassora étendent la menace au-delà d'Ormuz. Si les ports de chargement sont touchés, l'assurance renchérit sur toute la chaîne et pas seulement au passage du détroit.",
+      "titre": "Ormuz passe du drone à la mine",
+      "description": "L'annonce de mines et l'exigence de coordination avec les forces iraniennes changent la nature du risque. Une zone minée, même partiellement, ne se rouvre pas en quelques jours.",
       "intensite": 4,
       "horizon": "Quelques semaines",
       "zone": "International"
     },
     {
-      "titre": "Drones du JNIM contre l'aviation militaire",
-      "description": "L'attaque de Gao, revendiquée avec drones et projectiles, suggère un savoir-faire en progression. Une telle capacité réduirait l'avantage aérien des armées sahéliennes et pourrait être transposée près des frontières côtières.",
+      "titre": "Rapts sur l'orpaillage du sud malien",
+      "description": "L'enlèvement de Yanfolila, près de la Guinée, montre que les groupes armés ciblent désormais les sites miniers du sud. La zone touche les flux transfrontaliers vers le nord-ouest ivoirien.",
       "intensite": 3,
-      "horizon": "Trois à six mois",
+      "horizon": "1 à 3 mois",
       "zone": "Afrique"
     },
     {
-      "titre": "Ebola, la crainte d'une extension vers Kinshasa",
-      "description": "Six décès sur dix surviennent hors des centres de traitement et les attaques contre les soignants se poursuivent. Une diffusion vers la capitale congolaise changerait l'échelle du risque régional.",
-      "intensite": 3,
-      "horizon": "Un à trois mois",
+      "titre": "Expulsions ethniques au Niger",
+      "description": "Le départ forcé des Mahamid crée des poches de déplacés au Nigeria et au Tchad, et un précédent de punition collective dans l'espace AES.",
+      "intensite": 2,
+      "horizon": "3 à 6 mois",
       "zone": "Afrique"
     },
     {
-      "titre": "Crise de direction au PDCI",
-      "description": "La désignation d'un président intérimaire pendant l'appel peut ouvrir une lutte interne. Le parti risque d'aborder la refonte électorale sans direction stable.",
+      "titre": "Retour de la nationalité dans le débat politique",
+      "description": "Le motif retenu contre Tidjane Thiam réactive un sujet qui a nourri les crises ivoiriennes. L'appel et la désignation d'un intérimaire seront deux moments à surveiller.",
       "intensite": 3,
-      "horizon": "Premier trimestre 2027",
+      "horizon": "1 à 3 mois",
       "zone": "Côte d'Ivoire"
     },
     {
-      "titre": "Orpaillage clandestin, un front sécuritaire",
-      "description": "Le volume de sites fermés et d'interpellations annoncé par le CNS indique un phénomène massif. Ces sites peuvent servir de relais financiers et logistiques aux groupes armés du nord.",
+      "titre": "Bilans bancaires exposés à Dakar",
+      "description": "Avec 42 % de la dette sénégalaise régionale dans leurs livres, les banques ivoiriennes seraient les premières touchées par une décote. Un resserrement du crédit pourrait suivre.",
       "intensite": 3,
-      "horizon": "Six mois",
+      "horizon": "3 à 12 mois",
       "zone": "Côte d'Ivoire"
     }
   ],
   "risques": [
     {
-      "intitule": "Prime durable sur le fret et l'assurance des produits pétroliers",
+      "intitule": "Prime durable sur le carburant importé",
       "probabilite": 4,
       "impact": 4,
       "zone": "International"
     },
     {
-      "intitule": "Brent durablement au-dessus de 90 dollars",
+      "intitule": "Descente de l'insécurité vers la frontière nord-ouest",
       "probabilite": 3,
-      "impact": 4,
-      "zone": "International"
-    },
-    {
-      "intitule": "Scrutin nigérian contesté et violences post-électorales",
-      "probabilite": 3,
-      "impact": 4,
-      "zone": "Afrique"
-    },
-    {
-      "intitule": "Montée en gamme des attaques du JNIM près des frontières côtières",
-      "probabilite": 3,
-      "impact": 4,
-      "zone": "Afrique"
-    },
-    {
-      "intitule": "Cas importé d'Ebola dans un pays d'Afrique de l'Ouest",
-      "probabilite": 2,
       "impact": 5,
       "zone": "Afrique"
     },
     {
-      "intitule": "Contestation de la réforme électorale par l'opposition",
+      "intitule": "Crispation politique autour de la nationalité",
       "probabilite": 3,
       "impact": 3,
       "zone": "Côte d'Ivoire"
     },
     {
-      "intitule": "Récolte principale de cacao inférieure aux attentes",
+      "intitule": "Décote sur la dette sénégalaise détenue par les banques ivoiriennes",
       "probabilite": 3,
       "impact": 3,
       "zone": "Côte d'Ivoire"
+    },
+    {
+      "intitule": "Extension d'Ebola hors de l'est de la RDC",
+      "probabilite": 2,
+      "impact": 4,
+      "zone": "Afrique"
+    },
+    {
+      "intitule": "Violences électorales au Nigeria et effets régionaux",
+      "probabilite": 4,
+      "impact": 3,
+      "zone": "Afrique"
     }
   ],
   "opportunites": [
     {
-      "intitule": "Libre circulation maintenue avec l'AES",
-      "description": "Le choix de la CEDEAO protège les corridors routiers entre Abidjan et le Sahel. Les transporteurs et exportateurs ivoiriens gardent leur accès aux marchés malien et burkinabè.",
-      "horizon": "Immédiat"
+      "intitule": "Valoriser la transformation de l'anacarde",
+      "description": "Avec des prix proches des records et 55 % des noix transformées sur place, la filière peut négocier des contrats d'amandes à meilleure marge, notamment vers la Chine.",
+      "horizon": "Campagne 2027"
     },
     {
-      "intitule": "Nouveaux bailleurs asiatiques",
-      "description": "Le prêt de l'AIIB ouvre une source de financement supplémentaire. Les réformes exigées sur le foncier et le climat des affaires peuvent servir d'argument auprès des investisseurs privés.",
-      "horizon": "2027"
+      "intitule": "Déplacements facilités dans la CEDEAO",
+      "description": "La carte biométrique sans passeport à partir du 1er janvier fluidifie les voyages d'affaires et le tourisme régional vers Abidjan.",
+      "horizon": "Janvier 2027"
     },
     {
-      "intitule": "Pôle régional de maintenance aéronautique",
-      "description": "Le centre prévu à Abidjan peut capter la demande des compagnies d'Afrique de l'Ouest et du Centre et créer des emplois techniques qualifiés.",
-      "horizon": "Deux à trois ans"
+      "intitule": "Marchés du PND 2026-2030",
+      "description": "Plus de 80 milliards de dollars promis par les bailleurs et un pilotage à la vice-présidence : les entreprises ont intérêt à se positionner tôt sur les appels d'offres.",
+      "horizon": "12 à 36 mois"
     },
     {
-      "intitule": "Monétisation des créateurs numériques",
-      "description": "Un accord avec Meta donnerait un revenu direct à une partie de l'économie numérique ivoirienne et une meilleure visibilité sur ce secteur.",
-      "horizon": "Début 2027"
+      "intitule": "Partenariat sécuritaire turc",
+      "description": "La ratification ouvre la voie à des formations et à des équipements à coût maîtrisé, en complément des partenaires traditionnels.",
+      "horizon": "6 à 18 mois"
     }
   ],
   "recommandations": [
-    "Tester dès cette semaine les budgets d'importation de produits pétroliers sur une hypothèse de Brent à 95 dollars pendant tout le premier trimestre 2027.",
-    "Suivre au jour le jour la campagne nigériane et préparer un plan de continuité pour les flux commerciaux et logistiques passant par le Nigeria autour du 16 janvier.",
-    "Demander aux autorités sanitaires un point sur le contrôle aux points d'entrée pour les voyageurs venant de RDC, et le diffuser aux entreprises concernées.",
-    "Pour les acteurs implantés dans le nord, vérifier l'exposition des sites et des sous-traitants aux zones d'orpaillage clandestin.",
-    "Suivre les nominations à la future Commission de recensement des votes et la suite de l'appel au PDCI, deux indicateurs du climat politique de 2027."
+    "Garder l'hypothèse d'un Brent entre 90 et 95 dollars pour le premier trimestre 2027 dans les budgets d'importation et de transport.",
+    "Relever le niveau d'alerte des sites miniers et des expatriés dans les zones d'Odienné et de Minignan, en lien avec les services de sécurité.",
+    "Suivre la procédure d'appel au PDCI et préparer des éléments de langage neutres pour les partenaires étrangers qui interrogeront sur la stabilité politique.",
+    "Demander aux banques partenaires leur exposition exacte à la dette sénégalaise et leurs scénarios de décote.",
+    "Préparer les équipes commerciales à l'entrée en vigueur de la carte biométrique CEDEAO au 1er janvier."
   ],
   "angles_morts": [
-    "Les pertes d'aéronefs à Gao ne sont pas confirmées. La source principale est un site régional qui rapporte des témoignages locaux, et l'armée malienne a revendiqué ailleurs avoir neutralisé une attaque de drones.",
-    "Les chiffres sur les missiles russes viennent de l'état-major ukrainien et ne sont pas vérifiés de façon indépendante.",
-    "Le nombre de pétroliers frappés provient de sources de sécurité maritime citées par Reuters. L'Iran et les États-Unis donnent des versions différentes de plusieurs incidents.",
-    "Les données Ebola de l'OMS s'arrêtent au 14 décembre. D'autres décomptes publiés depuis donnent un nombre de décès légèrement supérieur."
+    "Les mines annoncées par l'Iran ne sont pas vérifiées de façon indépendante. Washington affirme que les routes restent sûres, et la source lue rapporte la version iranienne.",
+    "Le versement d'une rançon pour les otages chinois au Mali repose sur des sources non nommées citées par RFI. L'armée malienne parle d'une opération militaire.",
+    "L'accord ivoiro-turc est rapporté par un site malien d'agrégation. Le communiqué officiel n'a pas été consulté, et le montant du PND cité par KOACI n'a pas été recoupé.",
+    "Les chiffres Ebola cités viennent des données du gouvernement congolais via AP. Ils diffèrent légèrement du dernier décompte OMS des cas confirmés repris dans l'édition précédente."
   ],
   "indicateurs": [
     {
       "libelle": "Brent",
-      "valeur": "89,54",
-      "unite": "$/baril vendredi matin (WTI 81,37)",
+      "valeur": "89,08",
+      "unite": "$/baril vendredi midi (WTI 81,03)",
       "variation": "hausse",
-      "source": "Reuters via Economic Times, 18 déc."
+      "source": "The National, 18 déc."
     },
     {
       "libelle": "Cacao ICE New York, échéance mars",
       "valeur": "+3,91",
-      "unite": "% sur la séance (Londres : +3,91 %)",
+      "unite": "% à la clôture de jeudi (Londres : +3,91 %)",
       "variation": "hausse",
       "source": "Barchart, 17 déc."
     },
     {
-      "libelle": "Indice général de sécurité, Côte d'Ivoire",
-      "valeur": "1,3",
-      "unite": "en novembre (1,6 en septembre)",
-      "variation": "baisse",
-      "source": "CNS via Abidjan.net, 17 déc."
+      "libelle": "Anacarde, noix brutes",
+      "valeur": "1 700 à 1 800",
+      "unite": "$/tonne (amandes vers 7 000)",
+      "variation": "hausse",
+      "source": "RFI, 18 déc."
     },
     {
-      "libelle": "Ebola en RDC, cas confirmés",
-      "valeur": "13 346",
-      "unite": "cas, dont 6 678 décès",
+      "libelle": "Mahamid ayant fui le Niger",
+      "valeur": "14 759",
+      "unite": "personnes vers le Nigeria et le Tchad",
       "variation": "hausse",
-      "source": "OMS, 17 déc."
+      "source": "HCR via Africa Radio, 17 déc."
     }
   ],
   "historique": [
@@ -458,7 +452,32 @@
     {"date": "2026-12-17", "creneau": "6h00", "indice": 66},
     {"date": "2026-12-17", "creneau": "12h00", "indice": 67},
     {"date": "2026-12-17", "creneau": "18h00", "indice": 68},
-    {"date": "2026-12-18", "creneau": "6h00", "indice": 64}
+    {"date": "2026-12-18", "creneau": "6h00", "indice": 64},
+    {"date": "2026-12-18", "creneau": "12h00", "indice": 63}
   ],
-  "sources_balayees": ["Reuters", "The Economic Times", "Al Jazeera", "The Guardian", "The Kyiv Independent", "BBC", "Bloomberg", "ABC News", "Financial Times", "Anadolu Agency", "Deutsche Welle", "Horn Observer", "OMS", "The New York Times", "AllAfrica", "Gavi", "Vanguard", "The Guardian Nigeria", "GNA", "AIP", "Abidjan.net", "KOACI", "Jeune Afrique", "TV5Monde", "France 24", "Ouestaf", "Financial Afrik", "Africa News Agency", "Agence Ecofin", "Barchart", "RFI"]
+  "sources_balayees": [
+    "The National",
+    "Arise News",
+    "CNBC",
+    "Reuters",
+    "The Guardian",
+    "EA WorldView",
+    "Automotive News",
+    "Bloomberg",
+    "Institute for the Study of War",
+    "RFI",
+    "Africa Radio",
+    "AP via US News",
+    "BNE IntelliNews",
+    "Pulse Nigeria",
+    "Le360 Afrique",
+    "Jeune Afrique",
+    "KOACI",
+    "Mali Actu",
+    "Agence Ecofin",
+    "Abidjan.net",
+    "AIP",
+    "TV5Monde",
+    "Barchart"
+  ]
 }
