@@ -2,10 +2,10 @@
   "version": 1,
   "edition": {
     "date": "2026-12-21",
-    "creneau": "12h00",
-    "genere_le": "2026-12-21T11:48:28Z",
-    "prochaine": "18h00",
-    "numero": "STG-VEILLE-2026-12-21-12"
+    "creneau": "18h00",
+    "genere_le": "2026-12-21T17:49:42Z",
+    "prochaine": "6h00",
+    "numero": "STG-VEILLE-2026-12-21-18"
   },
   "evenements": [
     {
@@ -17,7 +17,7 @@
       "tendance": "hausse",
       "date": "2026-12-21",
       "resume": "Un pétrolier et un vraquier ont été frappés par des projectiles dans le détroit d'Ormuz dimanche, selon UKMTO, qui ne signale ni victime ni pollution. Les Gardiens de la révolution revendiquent quatre navires touchés samedi et au moins huit jeudi, le plus haut niveau depuis le début de la guerre. Le CENTCOM dit avoir dérouté 174 navires et neutralisé sept bâtiments qui tentaient de forcer le blocus.",
-      "analyse": "Aucun signe de désescalade : Araghchi affirme que l'Iran ne pliera pas. Le surcoût du fret et de l'assurance va peser sur les importations pétrolières ivoiriennes de janvier.",
+      "analyse": "Aucune désescalade en vue à la clôture de cette édition. Le surcoût du fret et de l'assurance pèsera sur les cargaisons pétrolières attendues à Abidjan en janvier.",
       "source": {
         "nom": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
@@ -46,33 +46,33 @@
       "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-21",
-      "resume": "Le Brent de février gagnait 0,53 % lundi matin à 90,50 dollars le baril, le WTI 0,62 % à 81,19 dollars. Le Brent avait pris 6 % la semaine dernière, sa première hausse hebdomadaire en trois semaines. Il s'agit de cours d'ouverture, pas de clôture.",
-      "analyse": "Les incidents du week-end n'ont pas provoqué de flambée, le marché intègre déjà le risque. Un Brent durablement au-dessus de 90 dollars rend difficile le maintien des prix à la pompe en janvier à Abidjan.",
+      "resume": "Le Brent a ouvert la semaine à 90,50 dollars le baril, en hausse de 0,53 %, et le WTI à 81,19 dollars. C'est la quatrième séance au-dessus de 90 dollars. Le cours avait touché 84,77 dollars le 11 décembre, son plus bas depuis août.",
+      "analyse": "En dix jours, le baril a repris près de 7 %. Le prix à la pompe gelé en décembre à Abidjan devient plus difficile à tenir sans subvention en janvier.",
       "source": {
-        "nom": "House of Saud",
+        "nom": "House of Saud (Reuters)",
         "url": "https://houseofsaud.com/brent-90-50-oil-futures-supply-risk-december-21-2026/"
       }
     },
     {
       "id": "i4",
-      "titre": "Ukraine : nouvelle attaque massive sur le pont de Crimée, trafic suspendu",
+      "titre": "Ukraine et Russie intensifient leurs frappes malgré la trêve de Noël annoncée",
       "zone": "International",
-      "domaine": "Défense",
+      "domaine": "Sécurité",
       "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-20",
-      "resume": "Le gouverneur installé par Moscou, Sergueï Aksionov, parle de plus de 200 drones et missiles lancés contre le pont de Kertch, déjà endommagé en novembre. L'armée ukrainienne dit avoir touché l'arche, une pile et un joint de structure. À Sloviansk, le maire demande aux familles avec enfants de partir avant la trêve du 24 au 26 décembre.",
-      "analyse": "Kyiv frappe fort avant les trêves de fin d'année pour peser sur la négociation. La trêve sera courte et ne règle rien sur le fond.",
+      "date": "2026-12-21",
+      "resume": "Kiev a de nouveau visé le pont de Kertch, avec des frappes les 16 et 18 décembre sur ses éléments porteurs, pour couper la logistique ferroviaire russe vers la Crimée. Moscou a frappé les installations énergétiques ukrainiennes plus de 180 fois. La trêve de Noël et du Nouvel An annoncée par la Russie n'a pas ralenti les opérations.",
+      "analyse": "Les négociations restent bloquées sur le territoire et les garanties de sécurité. Pour l'Afrique de l'Ouest, l'effet passe surtout par le blé, les engrais et l'attention diplomatique européenne, captée à l'Est.",
       "source": {
-        "nom": "ABC News (AFP)",
-        "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+        "nom": "Semafor",
+        "url": "https://www.semafor.com/article/12/21/2026/russia-and-ukraine-continue-attacks-despite-christmas-ceasefire-agreement"
       }
     },
     {
       "id": "i5",
       "titre": "Liban : manifestation géante du Hezbollah, Macron attendu auprès des Casques bleus",
       "zone": "International",
-      "domaine": "Politique",
+      "domaine": "Relations internationales",
       "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-21",
@@ -85,17 +85,17 @@
     },
     {
       "id": "i6",
-      "titre": "Gaza : Barrot à Kerem Shalom, sept morts dans des frappes israéliennes",
+      "titre": "Cuba : Washington resserre l'étau, l'économie pourrait reculer de 12 %",
       "zone": "International",
       "domaine": "Relations internationales",
       "criticite": 2,
-      "tendance": "stable",
+      "tendance": "hausse",
       "date": "2026-12-21",
-      "resume": "Le ministre français des Affaires étrangères Jean-Noël Barrot s'est rendu au point de passage de Kerem Shalom, d'où sont partis sept camions de tentes achetées par la France. Des frappes israéliennes ont tué au moins sept personnes dans la bande de Gaza, dont une femme et un enfant à Gaza-ville. Le Premier ministre israélien Eisenkot doit rencontrer Donald Trump mardi.",
-      "analyse": "Paris cherche une place dans le dossier, mais tout se jouera à Mar-a-Lago mardi. Peu d'effet direct pour la Côte d'Ivoire à court terme.",
+      "resume": "Les États-Unis ont durci sanctions et blocus pétrolier pour pousser au départ des dirigeants cubains. L'économie de l'île pourrait se contracter de 12 %. Le pouvoir tient, mais l'espérance de vie recule et l'exode s'accélère.",
+      "analyse": "Washington assume une politique de pression maximale sur plusieurs fronts à la fois, Iran et Cuba en tête. Les partenaires africains doivent s'attendre à des demandes d'alignement plus insistantes.",
       "source": {
-        "nom": "WSLS (AP)",
-        "url": "https://www.wsls.com/news/world/2026/12/21/frances-foreign-minister-visits-gaza-crossing-as-israeli-strikes-kill-7-and-other-mideast-news/"
+        "nom": "Semafor",
+        "url": "https://www.semafor.com/article/12/21/2026/us-pressure-on-cuba-mounts-amid-deepening-humanitarian-crisis"
       }
     },
     {
@@ -115,32 +115,32 @@
     },
     {
       "id": "a1",
-      "titre": "Ebola en RDC : 13 566 cas confirmés, Tedros réclame six mois de trêve",
+      "titre": "Ebola en RDC : nouveau site d'essai vaccinal en Ituri, plus de 13 500 cas",
       "zone": "Afrique",
       "domaine": "Santé",
       "criticite": 4,
       "tendance": "hausse",
-      "date": "2026-12-20",
-      "resume": "Au 18 décembre, la RDC comptait 13 566 cas confirmés d'Ebola et 6 800 décès, selon l'OMS. Le directeur général a ouvert en Ituri un cinquième site d'essai vaccinal et demandé au Conseil de sécurité des trêves humanitaires d'au moins six mois dans l'Est. Six décès sur dix surviennent hors des centres de traitement, et 138 attaques contre les soins ont été recensées depuis mai.",
-      "analyse": "Sans arrêt des combats, l'épidémie ne se maîtrise pas. Les flux des fêtes justifient un contrôle sanitaire renforcé aux points d'entrée ivoiriens.",
+      "date": "2026-12-21",
+      "resume": "L'OMS a ouvert près de Bunia un site de l'étude Tumaini, qui teste des vaccins contre la souche Bundibugyo. Plus de 755 personnes sont inscrites sur cinq sites. L'épidémie dépasse 13 500 cas confirmés et 6 800 décès depuis mi-mai ; à Mabalako, les cas ont doublé et les décès triplé depuis les attaques armées de novembre.",
+      "analyse": "Il n'existe toujours pas de vaccin homologué contre cette souche. La fuite de cas et de contacts liée aux violences rend plausible une extension régionale, ce qui justifie de maintenir la vigilance aux points d'entrée ivoiriens.",
       "source": {
-        "nom": "OMS",
-        "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
+        "nom": "Operativ (Anadolu)",
+        "url": "https://operativmm.az/en/post/who-opens-ebola-vaccination-site-in-eastern-dr-congo/93320"
       }
     },
     {
       "id": "a2",
-      "titre": "AES : les ministres réunis à Ouagadougou avant le sommet du 23",
+      "titre": "AES : Goïta attendu à Ouagadougou pour le sommet du 23 décembre",
       "zone": "Afrique",
       "domaine": "Politique",
       "criticite": 3,
       "tendance": "stable",
-      "date": "2026-12-20",
-      "resume": "Le Conseil des ministres de l'AES s'est ouvert dimanche à Ouagadougou pour deux jours, sous la présidence du Premier ministre burkinabè Rimtalba Jean Emmanuel Ouédraogo. Il dresse le bilan de la deuxième année de la feuille de route. Le sommet du 23 décembre doit transmettre la présidence tournante du capitaine Traoré au général Tiani.",
-      "analyse": "Niamey prend la main au moment où l'Iran courtise la confédération. Le ton du communiqué final sur la CEDEAO et les pays côtiers sera à lire de près.",
+      "date": "2026-12-21",
+      "resume": "Assimi Goïta se rendra à Ouagadougou le 23 décembre pour la troisième session du Collège des chefs d'État de la Confédération AES. L'ambassade du Mali appelle la communauté malienne à un accueil massif. Les ministres, réunis à Ouagadougou, préparent le passage de la présidence au Niger.",
+      "analyse": "Le sommet dira jusqu'où la Confédération entend aller dans son intégration. Toute décision sur les corridors et les échanges concerne directement le port d'Abidjan.",
       "source": {
-        "nom": "Afreeque",
-        "url": "https://afreeque.com/fr/news/l-aes-prepare-a-ouagadougou-le-passage-de-la-presidence-au-niger"
+        "nom": "Malijet",
+        "url": "https://malijet.com/a_la_une_du_mali/313374-ouagadougou-les-maliens-du-burkina-invites-a-accueillir-as.html"
       }
     },
     {
@@ -169,7 +169,7 @@
       "resume": "Le JNIM revendique l'attaque du 16 au 17 décembre contre le camp de Gao, où stationne l'Africa Corps russe. Les pertes évoquées par des médias régionaux ne sont pas confirmées. La DIRPA annonce 366 frappes aériennes et 42 otages libérés entre le 1er novembre et le 14 décembre, dont 18 ressortissants chinois à Yanfolila.",
       "analyse": "Le bilan officiel est invérifiable mais montre un effort aérien soutenu. Yanfolila, proche de la frontière guinéenne, rappelle que le sud malien n'est plus épargné.",
       "source": {
-        "nom": "Mali 24",
+        "nom": "Mali24",
         "url": "https://mali24.info/mali-la-dirpa-dresse-un-bilan-de-366-frappes-aeriennes-et-42-otages-liberes-entre-novembre-et-mi-decembre/"
       }
     },
@@ -190,47 +190,62 @@
     },
     {
       "id": "a6",
-      "titre": "Washington autorise l'expulsion de plus de 4 400 réfugiés somaliens",
+      "titre": "Sénégal : les créanciers soutiennent un prêt FMI de 2,2 milliards de dollars",
       "zone": "Afrique",
-      "domaine": "Relations internationales",
+      "domaine": "Économie",
       "criticite": 2,
-      "tendance": "hausse",
+      "tendance": "baisse",
       "date": "2026-12-21",
-      "resume": "Le département d'État a validé l'expulsion de plus de 4 400 réfugiés somaliens. Marco Rubio invoque de graves conséquences négatives pour la politique étrangère américaine. La Somalie compte déjà environ 1,5 million de personnes en situation alimentaire d'urgence selon l'ONU.",
-      "analyse": "La politique migratoire américaine se durcit envers l'Afrique. Les diasporas ouest-africaines aux États-Unis peuvent être les prochaines concernées.",
+      "resume": "Le groupe de vingt pays créanciers, emmené par la Chine et la France, s'engage à renégocier la dette du Sénégal. C'est la condition posée par le FMI pour un nouveau prêt de 2,2 milliards de dollars, après la découverte d'emprunts cachés sous l'ancienne administration. Le budget reste bloqué par l'impasse politique à Dakar.",
+      "analyse": "Une restructuration au sein de l'UEMOA rend les investisseurs plus regardants sur toute la zone. La Côte d'Ivoire peut s'en démarquer, à condition de soigner la transparence de sa propre dette.",
       "source": {
-        "nom": "allAfrica",
-        "url": "https://allafrica.com/stories/202612210176.html"
+        "nom": "Semafor",
+        "url": "https://www.semafor.com/article/12/21/2026/senegal-wins-creditor-backing-for-22-billion-imf-loan"
       }
     },
     {
       "id": "a7",
-      "titre": "Guinée : Doumbouya resserre ses liens avec Lomé et Cotonou",
+      "titre": "Burkina Faso : carburant importé via les corridors ivoirien et togolais",
       "zone": "Afrique",
-      "domaine": "Relations internationales",
+      "domaine": "Économie",
       "criticite": 2,
       "tendance": "hausse",
-      "date": "2026-12-18",
-      "resume": "Mamadi Doumbouya a reçu Faure Gnassingbé le 15 décembre puis le président béninois Romuald Wadagni le 17. Conakry et Cotonou ont convenu d'ouvrir des ambassades réciproques. Avec le Togo, un cadre de consultation permanent et une grande commission mixte sont relancés.",
-      "analyse": "Conakry diversifie ses corridors pour Simandou. Abidjan doit veiller à ne pas perdre du terrain dans la desserte guinéenne.",
+      "date": "2026-12-21",
+      "resume": "La SITFC a approuvé une facilité de 130 millions d'euros pour financer les achats de produits raffinés du Burkina Faso, en partie auprès de pays de l'OCI. La SONABHY acheminera ces volumes par la Côte d'Ivoire et le Togo. L'opération s'inscrit dans un accord-cadre d'un milliard de dollars sur 2026-2030.",
+      "analyse": "Ouagadougou garde le corridor ivoirien malgré la brouille politique. C'est un levier commercial pour Abidjan, mais il met en concurrence directe le port de Lomé.",
       "source": {
-        "nom": "Financial Afrik",
-        "url": "https://www.financialafrik.com/2026/12/18/simandou-2040-la-guinee-verrouille-ses-corridors-vers-lome-et-cotonou/"
+        "nom": "Bénin Web TV",
+        "url": "https://beninwebtv.com/en/burkina-faso-the-ivorian-and-togolese-corridors-considered-for-fuel-imports/"
+      }
+    },
+    {
+      "id": "a8",
+      "titre": "Le Tchad renoue avec la France, les juntes sahéliennes jouent la carte pragmatique",
+      "zone": "Afrique",
+      "domaine": "Défense",
+      "criticite": 2,
+      "tendance": "stable",
+      "date": "2026-12-21",
+      "resume": "N'Djamena revient sur la rupture de 2024 et relance sa coopération militaire avec Paris, exercices conjoints à l'appui. Mahamat Déby mise sur la stabilité du pouvoir et sur la diversité des partenaires étrangers. Les autres régimes militaires du Sahel adoptent la même logique transactionnelle.",
+      "analyse": "Le Sahel n'est plus fermé à Paris par principe. Cela ouvre de l'espace à une diplomatie ivoirienne de médiation entre l'AES et les partenaires occidentaux.",
+      "source": {
+        "nom": "Responsible Statecraft",
+        "url": "https://responsiblestatecraft.org/chad-france-military/"
       }
     },
     {
       "id": "c1",
-      "titre": "Cacao : l'ultimatum des producteurs au gouvernement expire ce lundi",
+      "titre": "Cacao : un comité de crise pour les stocks résiduels non payés",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-17",
-      "resume": "La FOPCC et le SYNAVICI estiment à environ 28 000 tonnes le cacao de la campagne 2025-2026 encore non enlevé, soit 44,8 milliards FCFA à 1 600 FCFA le kilo. Ils contestent la répartition des quotas d'enlèvement entre coopératives. Sans réponse satisfaisante le 21 décembre, ils menacent de manifester dans 13 délégations régionales et de saisir la justice.",
-      "analyse": "L'échéance tombe aujourd'hui. Des sit-in en pleine période des fêtes compliqueraient la commercialisation de la campagne en cours.",
+      "date": "2026-12-21",
+      "resume": "Les producteurs ont installé un comité de crise de la filière café-cacao, présidé par Soro Penatirgué. Il dénonce des dysfonctionnements dans l'enlèvement et le paiement de 100 000 tonnes de stocks résiduels, financés à hauteur de 291 milliards de FCFA : des coopératives aux stocks vérifiés n'ont été ni enlevées ni payées. L'ultimatum lancé au gouvernement expirait ce lundi.",
+      "analyse": "La contestation se structure au lieu de retomber. Faute de geste rapide sur les coopératives oubliées, sit-in et blocages de livraisons deviennent probables en pleine campagne principale.",
       "source": {
-        "nom": "Bénin Web TV",
-        "url": "https://beninwebtv.com/cote-divoire-les-producteurs-de-cacao-donnent-jusquau-21-decembre-au-gouvernement/"
+        "nom": "KOACI",
+        "url": "https://www.koaci.com/article/2026/12/21/cote-divoire/economie/cote-divoire-un-comite-de-crise-de-la-filiere-cafe-cacao-mis-en-place-pour-cinq-missions-principales_203881.html"
       }
     },
     {
@@ -250,36 +265,6 @@
     },
     {
       "id": "c3",
-      "titre": "Sécurité : l'indice général recule à 1,3, opération Mirador lancée",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Sécurité",
-      "criticite": 2,
-      "tendance": "baisse",
-      "date": "2026-12-17",
-      "resume": "Le Conseil national de sécurité indique que l'indice général de sécurité est passé de 1,6 en septembre à 1,3 en novembre. L'opération Mirador mobilise 7 220 éléments des forces de défense et de sécurité du 18 décembre au 4 janvier. Contre l'orpaillage illégal, 891 sites ont été démantelés et 1 468 étrangers incarcérés depuis le début des opérations.",
-      "analyse": "Le climat sécuritaire intérieur s'améliore selon les chiffres officiels. Le volet orpaillage, avec un fort nombre d'étrangers détenus, peut créer des frictions avec les pays voisins.",
-      "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/17/cote-divoire/politique/cote-divoire-communique-du-conseil-national-de-securite-du-17-decembre-2026_203789.html"
-      }
-    },
-    {
-      "id": "c4",
-      "titre": "Le commandant Abdoulaye Fofana, ex-aide de camp de Soro, jugé en appel",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Politique",
-      "criticite": 2,
-      "tendance": "stable",
-      "date": "2026-12-20",
-      "resume": "Le commandant Abdoulaye Fofana, ancien aide de camp de Guillaume Soro, comparaît en appel ce lundi 21 décembre à Abidjan. L'article ne précise ni les chefs d'accusation ni la peine prononcée en première instance.",
-      "analyse": "Le dossier Soro reste sensible. Le verdict sera lu comme un signal sur l'ouverture ou non du jeu politique avant les prochaines échéances.",
-      "source": {
-        "nom": "Connection Ivoirienne",
-        "url": "https://connectionivoirienne.net/2026/12/20/justice-ivoirienne-le-commandant-abdoulaye-fofana-juge-en-appel-ce-lundi-a-abidjan/"
-      }
-    },
-    {
-      "id": "c5",
       "titre": "Code électoral : des magistrats à la tête du décompte des voix",
       "zone": "Côte d'Ivoire",
       "domaine": "Politique",
@@ -294,58 +279,80 @@
       }
     },
     {
-      "id": "c6",
-      "titre": "Carburant : prix inchangés en décembre, le super à 905 FCFA",
+      "id": "c4",
+      "titre": "Aboisso-Noé : un camion sur un minicar, au moins 13 morts",
       "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
+      "domaine": "Sécurité",
+      "criticite": 2,
+      "tendance": "hausse",
+      "date": "2026-12-20",
+      "resume": "Samedi 19 décembre, à Sanhouman, un camion a perdu le contrôle dans une pente et s'est renversé sur un minicar Massa et un autre véhicule. L'AIP compte 13 morts, dont un enfant, et cinq blessés graves évacués vers l'hôpital d'Aboisso ; la presse ghanéenne parle de 14 morts. C'est le deuxième accident grave de la semaine, après un autre qui a fait 20 morts.",
+      "analyse": "L'axe vers Elubo, l'un des cinq plus dangereux du pays, porte une bonne part du trafic avec le Ghana. Les départs des fêtes vont accroître le risque si les contrôles ne sont pas renforcés.",
+      "source": {
+        "nom": "AIP",
+        "url": "https://www.aip.ci/cote-divoire-aip-un-accident-de-la-circulation-fait-13-morts-et-cinq-blesses-graves-sur-laxe-aboisso-noe/"
+      }
+    },
+    {
+      "id": "c5",
+      "titre": "Sécurité : l'indice général recule à 1,3, opération Mirador lancée",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Sécurité",
+      "criticite": 2,
+      "tendance": "baisse",
+      "date": "2026-12-17",
+      "resume": "Le Conseil national de sécurité indique que l'indice général de sécurité est passé de 1,6 en septembre à 1,3 en novembre. L'opération Mirador mobilise 7 220 éléments des forces de défense et de sécurité du 18 décembre au 4 janvier. Contre l'orpaillage illégal, 891 sites ont été démantelés et 1 468 étrangers incarcérés depuis le début des opérations.",
+      "analyse": "Le climat sécuritaire intérieur s'améliore selon les chiffres officiels. Le volet orpaillage, avec un fort nombre d'étrangers détenus, peut créer des frictions avec les pays voisins.",
+      "source": {
+        "nom": "KOACI",
+        "url": "https://www.koaci.com/article/2026/12/17/cote-divoire/politique/cote-divoire-communique-du-conseil-national-de-securite-du-17-decembre-2026_203789.html"
+      }
+    },
+    {
+      "id": "c6",
+      "titre": "Le commandant Abdoulaye Fofana, ex-aide de camp de Soro, jugé en appel",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Politique",
       "criticite": 2,
       "tendance": "stable",
-      "date": "2026-12-01",
-      "resume": "Le barème de la DGH maintient pour décembre le super sans plomb à 905 FCFA le litre, le gasoil à 725 FCFA et le pétrole lampant à 780 FCFA. La bouteille de gaz de 12,5 kg reste à 5 200 FCFA. La dernière hausse remonte à août.",
-      "analyse": "Avec un Brent revenu au-dessus de 90 dollars, le barème de janvier, attendu fin décembre, est le prochain test pour le budget de l'État et le pouvoir d'achat.",
+      "date": "2026-12-20",
+      "resume": "Le commandant Abdoulaye Fofana, ancien aide de camp de Guillaume Soro, comparaît en appel ce lundi 21 décembre à Abidjan. L'article ne précise ni les chefs d'accusation ni la peine prononcée en première instance.",
+      "analyse": "Le dossier Soro reste sensible. Le verdict sera lu comme un signal sur l'ouverture ou non du jeu politique avant les prochaines échéances.",
       "source": {
-        "nom": "Bénin Web TV",
-        "url": "https://beninwebtv.bj/cote-divoire-prix-carburant-gaz-decembre-2026/"
+        "nom": "Connection Ivoirienne",
+        "url": "https://connectionivoirienne.net/2026/12/20/justice-ivoirienne-le-commandant-abdoulaye-fofana-juge-en-appel-ce-lundi-a-abidjan/"
       }
     },
     {
       "id": "c7",
-      "titre": "PND 2026-2030 : premier conseil présidentiel de suivi",
+      "titre": "Itinérance gratuite entre la Côte d'Ivoire et le Sénégal",
       "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
+      "domaine": "Relations internationales",
       "criticite": 1,
       "tendance": "stable",
-      "date": "2026-12-18",
-      "resume": "Le vice-président Tiémoko Meyliet Koné a présidé jeudi la première session du Conseil présidentiel d'orientation et de suivi du PND 2026-2030. Le programme d'investissement est estimé à environ 114 838 milliards FCFA. L'objectif affiché reste le statut de pays à revenu intermédiaire de la tranche supérieure.",
-      "analyse": "Le montant suppose un fort apport privé et extérieur. La hausse des coûts énergétiques et du crédit pourrait en ralentir l'exécution.",
+      "date": "2026-12-21",
+      "resume": "Les deux pays ont lancé l'itinérance communautaire prévue par un protocole signé en octobre 2025. Les abonnés des opérateurs participants gardent leur numéro, reçoivent leurs appels gratuitement pendant 30 jours et paient les appels, SMS et données au tarif local.",
+      "analyse": "Mesure modeste mais concrète d'intégration. Elle sert l'image d'Abidjan comme partenaire régional fiable au moment où l'UEMOA traverse une passe difficile.",
       "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/18/cote-divoire/economie/cote-divoire-pnd-2026-2030-tiemoko-meyliet-kone-a-preside-la-1ere-session-du-conseil-presidentiel-dorientation-et-de-suivi_203800.html"
-      }
-    },
-    {
-      "id": "c8",
-      "titre": "Port d'Abidjan : les transitaires alertent sur la fluidité et les frais",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 1,
-      "tendance": "stable",
-      "date": "2026-12-16",
-      "resume": "Les transitaires ont rencontré le 15 décembre la direction du Port autonome d'Abidjan, conduite par le directeur général Kassoum Traoré. Les échanges ont porté sur la fluidité, la dématérialisation, la facturation et les redevances. Le directeur général a demandé des propositions écrites.",
-      "analyse": "Le port doit rester compétitif face aux corridors de Lomé et Cotonou que la Guinée et le Sahel courtisent.",
-      "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/16/cote-divoire/economie/cote-divoire-les-transitaires-exposent-leurs-preoccupations-a-la-direction-du-port-dabidjan_203731.html"
+        "nom": "Telecompaper",
+        "url": "https://www.telecompaper.com/news/senegal-and-cote-divoire-launch-free-roaming--1592564"
       }
     }
   ],
-  "synthese": "Le week-end n'a pas fait baisser la tension dans le Golfe. Deux navires de plus ont été touchés à Ormuz, les Houthis ont visé la raffinerie saoudienne de Jazan et Téhéran jure de ne pas plier. Le Brent ouvre la semaine à 90,50 dollars, sans flambée, mais la mer Rouge et Ormuz sont désormais sous pression en même temps. En Ukraine, Kyiv a de nouveau frappé le pont de Crimée avant les trêves de fin d'année. En Afrique, Ebola dépasse 13 500 cas confirmés en RDC et l'OMS réclame des trêves de six mois. Les ministres de l'AES préparent à Ouagadougou le sommet du 23. Pour la Côte d'Ivoire, la journée est d'abord celle du cacao : l'ultimatum des producteurs sur les stocks non enlevés expire aujourd'hui. Le barème carburant de janvier sera le prochain test, avec un pétrole qui reste au-dessus de 90 dollars.",
+  "synthese": "La journée confirme deux tendances lourdes. À l'extérieur, la guerre dans le Golfe ne faiblit pas : Ormuz reste sous le feu, les Houthis visent Jazan et le Brent tient au-dessus de 90 dollars. À l'Est européen, la trêve de Noël n'est qu'un mot. Sur le continent, Ebola progresse en RDC sans vaccin homologué, et l'AES se réunit le 23 à Ouagadougou avec un partenaire iranien en embuscade. Pour la Côte d'Ivoire, le sujet du jour est intérieur. Les producteurs de cacao montent un comité de crise au lendemain de l'ultimatum, en accusant l'opération d'enlèvement des 100 000 tonnes de stocks résiduels d'avoir oublié des coopératives. Le rebond des cours à 5 575 dollars rend ces retards plus difficiles à justifier. Dans le même temps, le carburant importé coûte plus cher et le Burkina confirme son usage du corridor ivoirien. Abidjan a des cartes, mais la grogne paysanne est le risque le plus immédiat.",
   "analyse_strategique": [
-    "Énergie et routes maritimes. Ormuz et la mer Rouge sont touchés en même temps, ce qui n'était pas le cas la semaine dernière. Le marché reste calme à 90 dollars, mais il suffit d'un incident sur un grand terminal pour changer la donne. Pour Abidjan, le sujet est le prix rendu des produits raffinés et la décision sur le barème de janvier. Maintenir les prix coûtera en subventions, les relever pèsera sur le climat social des fêtes.",
-    "Sahel et façade côtière. L'AES passe sous présidence nigérienne avec l'Iran comme nouveau partenaire déclaré. Au même moment, la Guinée ouvre ses corridors vers Lomé et Cotonou et le port d'Abidjan doit répondre aux plaintes de ses transitaires. La concurrence entre ports côtiers pour l'hinterland s'intensifie. Le communiqué du sommet du 23 dira si la confédération ouvre ou ferme la porte aux voisins côtiers.",
-    "Filière cacao et front intérieur. L'ultimatum des producteurs arrive à échéance alors que les cours mondiaux remontent. Le décalage entre un marché qui monte et des planteurs qui attendent l'enlèvement de leurs stocks nourrit la colère. Le gouvernement a peu de temps pour proposer un calendrier d'évacuation. Ailleurs, l'indice de sécurité s'améliore et le procès en appel du commandant Fofana remet le dossier Soro dans l'actualité."
+    "Filière cacao. La création d'un comité de crise marque un changement de nature : la contestation s'organise, se dote d'un porte-parole et d'un mandat juridique. L'État a mobilisé 291 milliards de FCFA, mais les coopératives laissées de côté forment un noyau mobilisable en pleine campagne. Un traitement rapide et vérifiable des dossiers en souffrance coûte moins cher qu'un blocage des livraisons au port, au moment où les cours remontent.",
+    "Énergie et corridors. Avec Ormuz et la mer Rouge touchés en même temps, le risque sur les produits raffinés est réel pour janvier. Le gel des prix à la pompe tiendra difficilement sans coût budgétaire. En face, le financement islamique de 130 millions d'euros pour le carburant burkinabè confirme que le corridor ivoirien reste utile à l'AES, même brouillée avec Abidjan. Ce lien économique mérite d'être protégé.",
+    "Sahel et partenaires extérieurs. Le sommet AES du 23 décembre se tient alors que l'Iran propose formation et renseignement, que le Tchad renoue avec Paris et que l'Europe débat du cas Bazoum. Les juntes jouent la diversification des partenaires. Pour Abidjan, la ligne utile est la vigilance au nord et la disponibilité au dialogue, sans s'enfermer dans le camp d'aucun parrain extérieur."
   ],
   "signaux_faibles": [
+    {
+      "titre": "La grogne cacao se dote d'une structure",
+      "description": "Le comité de crise prévoit une assistance juridique aux responsables de coopératives et la réclamation de gains indus. C'est le signe d'une mobilisation durable, pas d'un coup de colère.",
+      "intensite": 4,
+      "horizon": "Semaines",
+      "zone": "Côte d'Ivoire"
+    },
     {
       "titre": "Ouverture d'un second front en mer Rouge",
       "description": "Les attaques houthies sur Jazan s'ajoutent aux frappes à Ormuz. Si elles se répètent, les deux routes d'approvisionnement en produits raffinés seraient touchées en même temps.",
@@ -354,35 +361,41 @@
       "zone": "International"
     },
     {
-      "titre": "Mobilisation des planteurs dans 13 délégations",
-      "description": "La FOPCC et le SYNAVICI menacent de manifester si aucune solution n'est trouvée sur les 28 000 tonnes non enlevées. Le mouvement pourrait s'étendre à d'autres organisations déjà en rupture avec l'OIA.",
-      "intensite": 3,
-      "horizon": "Jours",
-      "zone": "Côte d'Ivoire"
-    },
-    {
-      "titre": "Rue libanaise sous tension",
-      "description": "Environ 200 000 personnes à l'appel du Hezbollah et un mort. Un embrasement au Liban toucherait directement la communauté libanaise de Côte d'Ivoire.",
-      "intensite": 3,
-      "horizon": "Semaines",
-      "zone": "International"
-    },
-    {
-      "titre": "Extension du conflit congolais vers le Burundi",
-      "description": "Bujumbura dément l'usage de son aéroport par des drones congolais. Une implication burundaise compliquerait encore la riposte à Ebola.",
+      "titre": "L'Iran prend pied dans l'appareil sécuritaire de l'AES",
+      "description": "Formation militaire et renseignement proposés au Mali, au Burkina et au Niger. Une présence iranienne au nord de la Côte d'Ivoire pourrait attirer des contre-mesures américaines dans la région.",
       "intensite": 3,
       "horizon": "Mois",
       "zone": "Afrique"
     },
     {
-      "titre": "Concurrence des corridors côtiers pour l'hinterland",
-      "description": "La Guinée se tourne vers Lomé et Cotonou, et les transitaires d'Abidjan signalent des problèmes de fluidité et de coûts.",
+      "titre": "Bazoum redevient une monnaie d'échange",
+      "description": "L'Allemagne et l'Italie veulent renouer avec Niamey, ses avocats exigent que sa libération soit un préalable. Une libération négociée changerait le rapport entre l'AES et l'Europe.",
       "intensite": 2,
-      "horizon": "2027",
+      "horizon": "Mois",
+      "zone": "Afrique"
+    },
+    {
+      "titre": "Ebola profite des violences pour échapper au traçage",
+      "description": "Cinq malades confirmés et environ 1 000 contacts à haut risque ont fui Mabalako après les attaques. Le suivi des contacts est gravement compromis.",
+      "intensite": 4,
+      "horizon": "Semaines",
+      "zone": "Afrique"
+    },
+    {
+      "titre": "Restructuration de dette dans l'UEMOA",
+      "description": "Le Sénégal entre dans un processus de renégociation avec ses créanciers bilatéraux. Les marchés pourraient appliquer une prime de risque à toute la zone, y compris aux émissions ivoiriennes.",
+      "intensite": 3,
+      "horizon": "Mois",
       "zone": "Afrique"
     }
   ],
   "risques": [
+    {
+      "intitule": "Blocage des livraisons de cacao par les coopératives non payées",
+      "probabilite": 3,
+      "impact": 4,
+      "zone": "Côte d'Ivoire"
+    },
     {
       "intitule": "Hausse durable du coût du carburant, du fret et de l'assurance importés",
       "probabilite": 4,
@@ -390,31 +403,31 @@
       "zone": "International"
     },
     {
-      "intitule": "Accrochage direct entre marines américaine et iranienne à Ormuz",
+      "intitule": "Extension d'Ebola hors de la RDC",
       "probabilite": 2,
-      "impact": 5,
-      "zone": "International"
-    },
-    {
-      "intitule": "Manifestations de planteurs et blocage de la commercialisation du cacao",
-      "probabilite": 3,
-      "impact": 3,
-      "zone": "Côte d'Ivoire"
-    },
-    {
-      "intitule": "Révision à la hausse du barème carburant en janvier",
-      "probabilite": 3,
-      "impact": 3,
-      "zone": "Côte d'Ivoire"
-    },
-    {
-      "intitule": "Cas importé d'Ebola lié aux déplacements des fêtes",
-      "probabilite": 1,
       "impact": 5,
       "zone": "Afrique"
     },
     {
-      "intitule": "Sanctions secondaires américaines touchant des partenaires de l'AES",
+      "intitule": "Débordement djihadiste vers le nord ivoirien",
+      "probabilite": 3,
+      "impact": 4,
+      "zone": "Afrique"
+    },
+    {
+      "intitule": "Contestation de la réforme du décompte électoral",
+      "probabilite": 3,
+      "impact": 3,
+      "zone": "Côte d'Ivoire"
+    },
+    {
+      "intitule": "Hausse de la mortalité routière pendant les fêtes",
+      "probabilite": 4,
+      "impact": 2,
+      "zone": "Côte d'Ivoire"
+    },
+    {
+      "intitule": "Prime de risque accrue sur la dette souveraine de l'UEMOA",
       "probabilite": 3,
       "impact": 3,
       "zone": "Afrique"
@@ -422,38 +435,38 @@
   ],
   "opportunites": [
     {
-      "intitule": "Abidjan comme hub logistique de repli",
-      "description": "Les détours et surcoûts maritimes valorisent un port et des capacités de stockage fiables pour servir l'hinterland, à condition de régler les problèmes de fluidité soulevés par les transitaires.",
+      "intitule": "Abidjan comme corridor d'approvisionnement du Burkina",
+      "description": "Le financement de la SITFC pour le carburant burkinabè passe en partie par la Côte d'Ivoire. Fluidifier le transit et les frais portuaires permettrait de garder ces volumes face à Lomé.",
       "horizon": "2027"
     },
     {
-      "intitule": "Recettes cacao en hausse pour l'État",
-      "description": "La remontée des cours à 5 575 dollars améliore les marges à l'export et donne de la marge pour régler la question des stocks non enlevés.",
-      "horizon": "Campagne 2026-2027"
+      "intitule": "Profiter du rebond des cours du cacao",
+      "description": "À 5 575 dollars la tonne, les ventes à terme de la prochaine récolte peuvent être mieux valorisées, ce qui donnerait des marges pour solder les stocks en souffrance.",
+      "horizon": "Semaines"
     },
     {
-      "intitule": "Minerais critiques et diversification européenne",
-      "description": "La fin de la trêve sino-européenne sur les terres rares le 10 janvier peut relancer l'intérêt européen pour les projets miniers ouest-africains.",
-      "horizon": "2027"
-    },
-    {
-      "intitule": "Position de médiateur entre côtiers et AES",
-      "description": "Le changement de présidence de l'AES ouvre une fenêtre pour un canal de dialogue régional, que Lomé occupe déjà mais où Abidjan peut peser.",
+      "intitule": "Se démarquer au sein de l'UEMOA par la transparence budgétaire",
+      "description": "Face aux difficultés de Dakar, une communication soignée sur la dette ivoirienne peut réduire le coût des prochaines émissions.",
       "horizon": "Mois"
+    },
+    {
+      "intitule": "Médiation entre l'AES et les partenaires occidentaux",
+      "description": "Le retour du Tchad vers Paris et le débat européen sur le Niger montrent que les lignes bougent. Abidjan peut offrir un canal discret.",
+      "horizon": "2027"
     }
   ],
   "recommandations": [
-    "Suivre dès cet après-midi la réponse du gouvernement aux producteurs de cacao et préparer un scénario de perturbation dans les délégations régionales.",
-    "Pour les clients importateurs, sécuriser les volumes de carburant et de produits raffinés de janvier avant la publication du nouveau barème.",
-    "Lire le communiqué final du sommet de l'AES du 23 décembre sous l'angle des relations avec la CEDEAO, l'Iran et les pays côtiers.",
-    "Vérifier les clauses de sanctions dans les contrats des entreprises ivoiriennes opérant au Mali, au Burkina Faso et au Niger.",
-    "Maintenir une veille sanitaire sur les voyageurs venant d'Afrique centrale pendant les fêtes."
+    "Demander au Conseil du café-cacao la liste vérifiée des coopératives non enlevées et fixer publiquement un calendrier de paiement avant la fin du mois.",
+    "Préparer dès maintenant l'arbitrage de janvier sur le prix à la pompe, en chiffrant le coût d'un gel prolongé avec un Brent à 90 dollars.",
+    "Suivre les conclusions du sommet AES du 23 décembre sur la force unifiée, les corridors et la coopération avec l'Iran.",
+    "Renforcer les contrôles routiers sur les axes Abidjan-Aboisso-Noé et vers le nord pendant les départs des fêtes.",
+    "Maintenir le dispositif de surveillance Ebola aux aéroports et aux postes frontaliers, en lien avec l'OMS et Africa CDC."
   ],
   "angles_morts": [
-    "Les cours du Brent cités sont des prix d'ouverture lundi matin, pas des clôtures. Aucun nouveau cours du cacao pour la séance du 21 décembre n'était disponible au moment de la rédaction.",
-    "La réponse du gouvernement à l'ultimatum des producteurs de cacao n'était pas connue au moment de l'édition. Les volumes non enlevés sont ceux annoncés par les organisations de producteurs.",
-    "Le renouvellement du mandat de la MONUSCO, arrivé à échéance le 20 décembre, n'a pas été confirmé par une source lue. Le bilan de l'attaque de Gao reste invérifiable.",
-    "Les chiffres sur le Hezbollah et la visite de Macron au Liban reposent sur des estimations et des sources anonymes relayées par la presse."
+    "Le cours du Brent retenu est celui de l'ouverture du 21 décembre ; la clôture de lundi n'était pas disponible au moment de la rédaction.",
+    "La réaction du gouvernement à l'expiration de l'ultimatum des producteurs de cacao n'a pas été trouvée en sources ouvertes ce soir.",
+    "Le bilan de l'accident d'Aboisso-Noé diffère selon les sources : 13 morts pour l'AIP, 14 pour la presse ghanéenne.",
+    "La progression rebelle vers Uvira, dans l'Est de la RDC, est signalée par la presse mais n'a pas pu être recoupée par une page lue."
   ],
   "indicateurs": [
     {
@@ -471,18 +484,18 @@
       "source": "Antigua News, 19 déc."
     },
     {
-      "libelle": "Ebola en RDC, cas confirmés",
-      "valeur": "13 566",
-      "unite": "cas, 6 800 décès au 18 décembre",
-      "variation": "hausse",
-      "source": "OMS, 20 déc."
+      "libelle": "Stocks résiduels de cacao à enlever",
+      "valeur": "100 000",
+      "unite": "tonnes, financées 291 Md FCFA",
+      "variation": "stable",
+      "source": "KOACI, 21 déc."
     },
     {
-      "libelle": "Super sans plomb à Abidjan",
-      "valeur": "905",
-      "unite": "FCFA/litre, inchangé en décembre",
-      "variation": "stable",
-      "source": "DGH via Bénin Web TV, 1er déc."
+      "libelle": "Ebola en RDC, cas confirmés",
+      "valeur": "13 500",
+      "unite": "cas et plus, 6 800 décès",
+      "variation": "hausse",
+      "source": "OMS via Anadolu, 21 déc."
     }
   ],
   "historique": [
@@ -670,26 +683,38 @@
       "date": "2026-12-21",
       "creneau": "12h00",
       "indice": 52
+    },
+    {
+      "date": "2026-12-21",
+      "creneau": "18h00",
+      "indice": 52
     }
   ],
   "sources_balayees": [
     "Al Jazeera",
+    "Semafor",
+    "KOACI",
+    "AIP",
+    "3News",
+    "Bénin Web TV",
+    "Malijet",
+    "Nigerdiaspora",
+    "Responsible Statecraft",
+    "Operativ (Anadolu)",
+    "Telecompaper",
+    "Seatrade Maritime",
+    "ISW",
+    "The New Arab",
+    "FinanceFeeds",
     "Iran International",
     "House of Saud",
-    "ABC News (AFP)",
-    "EMPR",
     "The Times of Israel",
-    "AP (WSLS)",
     "Euronews",
-    "OMS",
-    "Afreeque",
+    "Ahram Online",
+    "Mali24",
     "allAfrica",
-    "Security Council Report",
-    "Financial Afrik",
-    "Bénin Web TV",
-    "KOACI",
-    "Connection Ivoirienne",
-    "Medi1 News",
-    "Rio Times"
+    "Antigua News",
+    "Ecofin Agency",
+    "Connection Ivoirienne"
   ]
 }
