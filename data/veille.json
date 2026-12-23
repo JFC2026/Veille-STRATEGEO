@@ -2,52 +2,52 @@
   "version": 1,
   "edition": {
     "date": "2026-12-23",
-    "creneau": "6h00",
-    "genere_le": "2026-12-23T05:48:30Z",
-    "prochaine": "12h00",
-    "numero": "STG-VEILLE-2026-12-23-06"
+    "creneau": "12h00",
+    "genere_le": "2026-12-23T11:55:21Z",
+    "prochaine": "18h00",
+    "numero": "STG-VEILLE-2026-12-23-12"
   },
   "evenements": [
     {
       "id": "i1",
-      "titre": "Trump après Eisenkot : pas de nouvelle frappe immédiate sur l'Iran",
+      "titre": "Le Brent repasse sous 92 dollars après les propos de Trump sur l'Iran",
       "zone": "International",
-      "domaine": "Relations internationales",
+      "domaine": "Économie",
       "criticite": 3,
       "tendance": "baisse",
       "date": "2026-12-23",
-      "resume": "À l'issue de sa première rencontre avec Gadi Eisenkot à Mar-a-Lago, Donald Trump a déclaré n'avoir aucun projet immédiat d'action militaire contre l'Iran. Eisenkot veut empêcher Téhéran d'obtenir l'arme nucléaire mais ne parle pas de changement de régime. Trump laisse à Israël la décision sur le désarmement du Hamas et juge une normalisation avec Riyad « proche ».",
-      "analyse": "Le signal est à l'apaisement côté américain, au moment même où l'Iran et les Houthis frappent dans le Golfe. La prime de risque sur le pétrole ne baissera que si le terrain suit.",
+      "resume": "Le Brent est passé sous 92 dollars le baril ce matin, et le WTI recule vers 82 dollars. Le mouvement met fin à cinq séances de hausse qui avaient fait gagner 13 % au Brent. Donald Trump a indiqué n'avoir aucun projet immédiat de frappe sur l'Iran après sa rencontre avec Gadi Eisenkot.",
+      "analyse": "Le repli reste fragile : les attaques contre les navires dans le Golfe se poursuivent. Pour Abidjan, l'hypothèse d'un baril au-dessus de 90 dollars au premier trimestre reste la bonne base de calcul.",
       "source": {
-        "nom": "BBC News",
-        "url": "https://www.bbc.com/news/articles/cj3vvk1e9wd4o"
+        "nom": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"
       }
     },
     {
       "id": "i2",
-      "titre": "Le CGRI frappe une base au Koweït après la mort d'Iraniens en Irak",
+      "titre": "Frappes russes sur Kyiv et Zaporizhzhia à la veille de la trêve",
       "zone": "International",
-      "domaine": "Sécurité",
-      "criticite": 4,
+      "domaine": "Défense",
+      "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "Une frappe de drone en Irak a tué au moins trois Iraniens liés aux Gardiens de la révolution. Le CGRI affirme avoir riposté contre la base aérienne d'Ali al-Salem, au Koweït, en visant un système de défense antimissile Patriot américain. Le responsable iranien Mohsen Rezaei promet une « vengeance douloureuse ».",
-      "analyse": "Le conflit s'étend aux pays du Golfe qui accueillent des forces américaines. Chaque nouveau théâtre renchérit le fret et l'assurance des cargaisons vers l'Afrique de l'Ouest.",
+      "date": "2026-12-23",
+      "resume": "Des missiles balistiques ont frappé Kyiv dans la nuit de mardi, faisant au moins un mort et coupant électricité, chauffage et eau sur la rive gauche. Six personnes ont été tuées à Zaporizhzhia et trois dans la région de Dnipropetrovsk. Moscou parle d'une « frappe massive » sur des cibles militaires et énergétiques, à moins de deux jours de la trêve du 24 au 26 décembre.",
+      "analyse": "Moscou frappe fort avant de s'arrêter, ce qui augure mal de la tenue des trois pauses prévues. Le dossier ukrainien continuera de capter l'attention et les budgets européens en 2027.",
       "source": {
-        "nom": "The New Arab",
-        "url": "https://www.newarab.com/news/iran-hits-kuwaiti-air-base-iranians-killed-iraq-strike"
+        "nom": "DW",
+        "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545"
       }
     },
     {
       "id": "i3",
-      "titre": "Les Houthis revendiquent des frappes sur des sites énergétiques saoudiens",
+      "titre": "Le CGRI frappe une base au Koweït après la mort d'Iraniens en Irak",
       "zone": "International",
       "domaine": "Sécurité",
       "criticite": 4,
-      "tendance": "hausse",
+      "tendance": "stable",
       "date": "2026-12-22",
-      "resume": "Les Houthis disent avoir visé le port de Jazan, l'usine de gaz d'Uthmaniyah dans l'est du royaume et des installations d'Aramco à Riyad. La coalition menée par l'Arabie saoudite affirme avoir intercepté un drone tiré vers l'ouest du pays. Les Houthis accusent en retour une frappe saoudienne près de Sanaa d'avoir tué 13 personnes.",
-      "analyse": "Après Ormuz, c'est l'infrastructure saoudienne qui devient une cible. Le marché pétrolier perd sa principale capacité de réserve si ces attaques se répètent.",
+      "resume": "Une frappe de drone en Irak a tué au moins trois Iraniens liés aux Gardiens de la révolution. Le CGRI dit avoir riposté contre la base aérienne d'Ali al-Salem, au Koweït, en visant un système Patriot américain. Le responsable iranien Mohsen Rezaei promet une « vengeance douloureuse ».",
+      "analyse": "Aucun fait nouveau ce matin, mais le risque d'extension aux pays du Golfe reste entier malgré le ton plus calme de Washington. Le fret et l'assurance vers l'Afrique de l'Ouest en dépendent.",
       "source": {
         "nom": "The New Arab",
         "url": "https://www.newarab.com/news/iran-hits-kuwaiti-air-base-iranians-killed-iraq-strike"
@@ -55,194 +55,164 @@
     },
     {
       "id": "i4",
-      "titre": "Le Brent clôture à 93,90 dollars, plus 3,6 % en une séance",
+      "titre": "Les Houthis revendiquent des frappes sur des sites énergétiques saoudiens",
       "zone": "International",
-      "domaine": "Économie",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-23",
-      "resume": "Le Brent a gagné 3,29 dollars mardi pour clôturer à 93,90 dollars le baril, et le WTI 2,67 dollars à 84,34 dollars. Ce sont les plus hautes clôtures depuis près de trois semaines. Le Brent a pris plus de 11 dollars depuis son plus bas de quatre mois, à 82,61 dollars le 15 décembre.",
-      "analyse": "En une semaine, le marché est passé d'un scénario d'excédent à une prime de guerre. La facture carburant ivoirienne du premier trimestre se calcule désormais au-dessus de 90 dollars.",
-      "source": {
-        "nom": "Nation Thailand (Reuters)",
-        "url": "https://www.nationthailand.com/news/world/40074950"
-      }
-    },
-    {
-      "id": "i5",
-      "titre": "Pékin menace de représailles après le vote américain sur les puces IA",
-      "zone": "International",
-      "domaine": "Relations internationales",
-      "criticite": 2,
-      "tendance": "hausse",
+      "domaine": "Sécurité",
+      "criticite": 4,
+      "tendance": "stable",
       "date": "2026-12-22",
-      "resume": "Le Congrès a adopté un texte qui durcit l'accès de la Chine aux puces avancées, avec une vérification géographique des puces exportées et des sanctions plus lourdes. Le ministère chinois du Commerce dénonce des restrictions « frénétiques » et évoque des contre-mesures. La loi attend la signature de Donald Trump.",
-      "analyse": "La rivalité technologique s'intensifie entre les deux premiers partenaires commerciaux de l'Afrique. Les projets numériques ivoiriens financés par des groupes chinois peuvent en subir le contrecoup.",
+      "resume": "Les Houthis disent avoir visé le port de Jazan, l'usine de gaz d'Uthmaniyah et des installations d'Aramco à Riyad. La coalition menée par l'Arabie saoudite affirme avoir intercepté un drone tiré vers l'ouest du pays. Les Houthis accusent en retour une frappe saoudienne près de Sanaa d'avoir tué 13 personnes.",
+      "analyse": "Si ces frappes se répètent, le marché perd sa principale capacité de réserve. C'est le scénario qui ferait remonter le Brent au-delà des niveaux de mardi.",
       "source": {
-        "nom": "AP",
-        "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e"
-      }
-    },
-    {
-      "id": "i6",
-      "titre": "Ukraine-Russie : trois trêves de 48 heures pendant les fêtes",
-      "zone": "International",
-      "domaine": "Défense",
-      "criticite": 2,
-      "tendance": "baisse",
-      "date": "2026-12-22",
-      "resume": "Moscou et Kiev doivent suspendre les combats du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier, sous médiation américaine. Volodymyr Zelensky annonce un nouvel échange de 700 prisonniers, après 2 000 la semaine dernière. Le Kremlin ne veut pas d'une trêve plus longue et Friedrich Merz craint que Moscou en profite pour regrouper ses forces.",
-      "analyse": "C'est une pause tactique, pas un tournant. Le front européen reste ouvert en 2027 et continuera d'absorber l'attention et les budgets des partenaires occidentaux.",
-      "source": {
-        "nom": "DW",
-        "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193"
+        "nom": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-hits-kuwaiti-air-base-iranians-killed-iraq-strike"
       }
     },
     {
       "id": "a1",
-      "titre": "AES : le sommet s'ouvre à Ouagadougou sur un bilan jugé satisfaisant",
+      "titre": "AES : les trois chefs d'État réunis à Ouagadougou, Tiani prend la présidence",
       "zone": "Afrique",
       "domaine": "Politique",
       "criticite": 3,
       "tendance": "stable",
-      "date": "2026-12-22",
-      "resume": "Le Conseil des ministres de la Confédération AES, réuni les 20 et 21 décembre à Ouagadougou, a jugé globalement satisfaisant le bilan de la deuxième année. Il met en avant la force unifiée et la banque confédérale d'investissement et de développement. La feuille de route de la troisième année doit être prête au 1er janvier 2027, et Abdourahamane Tiani doit recevoir la présidence tournante.",
-      "analyse": "Le bilan vient des ministres eux-mêmes, sans évaluation indépendante. Les décisions attendues sur la force unifiée et la banque toucheront directement les corridors et le commerce ivoiriens.",
+      "date": "2026-12-23",
+      "resume": "Ibrahim Traoré a accueilli ce matin Abdourahamane Tiani puis Assimi Goïta pour la 3e session du Collège des chefs d'État de la Confédération. Le thème retenu : « Consolider la Confédération des États du Sahel pour une souveraineté assumée et un développement solidaire ». Traoré doit passer la présidence tournante à Tiani aujourd'hui.",
+      "analyse": "Avec Tiani à la tête de l'AES, c'est le pays en froid avec ses voisins côtiers et le Nigeria qui donne le ton. Le communiqué final sur la force unifiée et la banque confédérale reste à lire.",
       "source": {
-        "nom": "La Nouvelle Tribune",
-        "url": "https://lanouvelletribune.info/2026/12/aes-le-bilan-de-lan-2-juge-globalement-satisfaisant-les-resultats-devoiles/"
+        "nom": "Sidwaya",
+        "url": "https://www.sidwaya.info/2026/12/23/sommet-des-chefs-detat-de-laes-le-president-tiani-a-ouagadougou/"
       }
     },
     {
       "id": "a2",
+      "titre": "Le Nigeria ferme des passages avec le Niger après 21 000 expulsions",
+      "zone": "Afrique",
+      "domaine": "Sécurité",
+      "criticite": 3,
+      "tendance": "hausse",
+      "date": "2026-12-22",
+      "resume": "Abuja a fermé une partie de ses points de passage avec le Niger après l'arrivée d'environ 21 000 personnes expulsées par la junte de Niamey. La plupart appartiennent à la communauté arabe Mahamid, sommée de quitter le Niger avant le 31 décembre et accusée de liens avec des groupes armés, ce qu'elle dément. Le Nigeria a créé une cellule spéciale et discute avec le Tchad d'une relocalisation de près de 13 000 personnes.",
+      "analyse": "La crise humanitaire se double d'un nouveau contentieux entre un pays de l'AES et le premier État de la CEDEAO, à trois semaines du scrutin nigérian. Le HCR évoque un risque d'apatridie.",
+      "source": {
+        "nom": "BBC News",
+        "url": "https://www.bbc.com/news/articles/cxvgg3pz8zl2o"
+      }
+    },
+    {
+      "id": "a3",
+      "titre": "Sénégal : le FMI approuve un programme de 2,1 milliards de dollars",
+      "zone": "Afrique",
+      "domaine": "Économie",
+      "criticite": 2,
+      "tendance": "hausse",
+      "date": "2026-12-22",
+      "resume": "Le FMI a validé un programme de trois ans de 2,1 milliards de dollars, avec un premier décaissement immédiat de 365,6 millions. Il doit redresser les finances publiques après la découverte de dettes cachées sous l'ancienne administration. Le Fonds prévoit une croissance de 3,5 % en 2026.",
+      "analyse": "L'accord desserre la pression sur le marché régional de la dette UEMOA, où Abidjan et Dakar se disputent les mêmes investisseurs. Il intervient le jour même de la visite de Bassirou Diomaye Faye à Abidjan.",
+      "source": {
+        "nom": "ActuNiger",
+        "url": "https://www.actuniger.com/international/senegal-le-fmi-valide-enfin-laccord-tant-attendu-pour-soutenir-les-reformes.html"
+      }
+    },
+    {
+      "id": "a4",
+      "titre": "Nigeria : la campagne se durcit, Atiku engrange des soutiens religieux",
+      "zone": "Afrique",
+      "domaine": "Politique",
+      "criticite": 3,
+      "tendance": "hausse",
+      "date": "2026-12-22",
+      "resume": "Le United Christian Leaders Eagle Eyes Forum a apporté mardi son soutien à Atiku Abubakar, candidat de l'ADC, contre Bola Tinubu et Peter Obi. Atiku y voit une « responsabilité sacrée ». La présidentielle et les législatives sont fixées au 16 janvier 2027.",
+      "analyse": "Un soutien chrétien à un candidat du Nord brouille les lignes habituelles du vote. Une élection serrée augmente le risque de contestation dans le premier marché de la région.",
+      "source": {
+        "nom": "Legit.ng",
+        "url": "https://www.legit.ng/politics/1748183-tinubu-atiku-peter-obi-christian-group-announces-preferred-candidate-2027-election/"
+      }
+    },
+    {
+      "id": "a5",
       "titre": "Ebola en RDC : 13 566 cas, plus de 1 000 contacts en fuite",
       "zone": "Afrique",
       "domaine": "Santé",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-21",
-      "resume": "L'épidémie déclarée mi-mai compte 13 566 cas et 6 800 décès selon les autorités congolaises. En visite à Mabalako, Tedros Adhanom Ghebreyesus indique que plus de 1 000 contacts à haut risque ont fui après les attaques de novembre. Il note un doublement des cas et un triplement des décès depuis, et demande des trêves humanitaires.",
-      "analyse": "Des chaînes de transmission échappent au suivi dans une zone de conflit. La surveillance des voyageurs venant d'Afrique centrale reste justifiée à l'aéroport d'Abidjan.",
+      "resume": "L'épidémie déclarée mi-mai compte 13 566 cas et 6 800 décès selon les autorités congolaises. Tedros Adhanom Ghebreyesus indique que plus de 1 000 contacts à haut risque ont fui Mabalako après les attaques de novembre. L'OMS demande des trêves humanitaires pour reprendre le suivi.",
+      "analyse": "Pas de nouveau bilan ce matin. Des chaînes de transmission échappent au suivi en zone de conflit, ce qui justifie de garder la surveillance des voyageurs à l'aéroport d'Abidjan.",
       "source": {
         "nom": "TV5Monde",
         "url": "https://information.tv5monde.com/afrique/ebola-en-rd-congo-1000-cas-contacts-en-fuite-depuis-des-attaques-mabalako-en-novembre-loms-sonne-lalerte-2849923"
       }
     },
     {
-      "id": "a3",
-      "titre": "RDC : les rebelles du FRN approchent d'Uvira, Kinshasa accuse Kigali",
-      "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "Le Front pour la refondation de la nation, ex-M23 soutenu par le Rwanda, a pris plusieurs localités et avance vers Uvira, au Sud-Kivu. Le porte-parole de l'armée congolaise, le général Sylvain Ekenge, accuse Kigali d'employer des mercenaires appuyés par des drones et des blindés. Le FRN avait déjà brièvement pris Uvira en décembre 2025.",
-      "analyse": "Un an après l'accord de Washington, la paix ne tient pas dans l'est du Congo. La même zone concentre le conflit et le foyer d'Ebola, ce qui aggrave les deux crises.",
-      "source": {
-        "nom": "Africanews",
-        "url": "https://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/"
-      }
-    },
-    {
-      "id": "a4",
-      "titre": "Nigeria : Bloomberg Economics juge possible une défaite de Tinubu",
-      "zone": "Afrique",
-      "domaine": "Politique",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "Bloomberg Economics retient trois scénarios pour le scrutin du 16 janvier 2027. Atiku Abubakar l'emporterait si la participation atteint 35 %, un second tour opposerait Tinubu à Peter Obi si Atiku est écarté, et Tinubu gagnerait si l'APC mobilise mieux. L'APC rejette l'analyse.",
-      "analyse": "Une élection serrée dans un climat violent augmente le risque de contestation. Le premier marché ouest-africain entre dans trois semaines d'incertitude qui pèseront sur la région.",
-      "source": {
-        "nom": "Modern Ghana",
-        "url": "https://www.modernghana.com/news/1555722/nigerian-president-bola-tinubu-could-lose-the-2027.html"
-      }
-    },
-    {
-      "id": "a5",
-      "titre": "Nigeria : la loi sur les polices d'État entre en vigueur",
-      "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 2,
-      "tendance": "stable",
-      "date": "2026-12-22",
-      "resume": "Bola Tinubu a promulgué ce mois-ci la loi qui autorise les États fédérés à créer leur propre police, la police fédérale gardant les affaires nationales. Le texte intervient après une attaque qui a fait 30 morts à Jos. Ses détracteurs craignent que des gouverneurs s'en servent contre leurs adversaires.",
-      "analyse": "La réforme arrive à quelques semaines du vote, ce qui alimente le soupçon d'usage politique. Ses effets sur la violence ne seront pas visibles avant le scrutin.",
-      "source": {
-        "nom": "Africanews",
-        "url": "https://www.africanews.com/2026/12/22/nigerias-state-police-law-brings-hope-of-crackdown-on-widespread-violence/"
-      }
-    },
-    {
       "id": "a6",
-      "titre": "Togo : l'opposition appelle à manifester dès le 13 janvier",
+      "titre": "Johannesburg coupe l'eau et l'électricité du consulat du Nigeria",
       "zone": "Afrique",
-      "domaine": "Politique",
-      "criticite": 3,
+      "domaine": "Relations internationales",
+      "criticite": 2,
       "tendance": "hausse",
-      "date": "2026-12-21",
-      "resume": "Jean-Pierre Fabre appelle à une mobilisation nationale à partir du 13 janvier pour exiger des explications de Faure Gnassingbé. En cause, le procès à Paris de Vincent Bolloré, accusé d'avoir financé illégalement des campagnes présidentielles au Togo et en Guinée. L'opposant y voit la preuve d'un « détournement de la volonté populaire ».",
-      "analyse": "Un pays côtier voisin entre dans une séquence de contestation au moment où le Nigeria vote. Lomé est aussi un port concurrent et complémentaire d'Abidjan pour l'hinterland sahélien.",
+      "date": "2026-12-23",
+      "resume": "Le maire de Johannesburg, Herman Mashaba, a fait couper l'eau et l'électricité du consulat du Nigeria pour une facture municipale impayée de 8,1 millions de rands. La haute commission nigériane annonce une rencontre entre le consul général et le maire. Les relations sont déjà tendues après des violences contre des Nigérians.",
+      "analyse": "L'incident est mineur, mais il s'ajoute à un contentieux ancien entre les deux poids lourds du continent. Il pèse sur la cohésion africaine dans les enceintes multilatérales.",
       "source": {
-        "nom": "Africanews",
-        "url": "https://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/"
+        "nom": "allAfrica",
+        "url": "https://allafrica.com/stories/202612230110.html"
       }
     },
     {
       "id": "a7",
-      "titre": "Le Tchad renoue avec l'armée française par un exercice conjoint",
+      "titre": "Guinée : Mamadi Doumbouya désigné président de l'OMVS",
       "zone": "Afrique",
-      "domaine": "Défense",
-      "criticite": 2,
+      "domaine": "Relations internationales",
+      "criticite": 1,
       "tendance": "stable",
-      "date": "2026-12-21",
-      "resume": "Des forces françaises et tchadiennes ont mené un exercice d'entraînement commun en décembre 2026. C'est un rapprochement après la sortie du Tchad, en 2024, de l'accord de défense qui le liait à Paris. Selon l'analyste Alex Thurston, les régimes militaires du Sahel choisissent leurs partenaires étrangers avec pragmatisme.",
-      "analyse": "Le bloc sahélien n'est pas homogène face à Paris. N'Djamena montre qu'une coopération sécuritaire reste possible, ce qui peut rouvrir des canaux utiles à Abidjan.",
+      "date": "2026-12-23",
+      "resume": "Le chef de l'État guinéen a été désigné à la présidence de l'Organisation pour la mise en valeur du fleuve Sénégal. L'OMVS regroupe la Guinée, le Mali, la Mauritanie et le Sénégal. Le détail de la décision n'a pas été publié dans la source consultée.",
+      "analyse": "Conakry gagne une fonction régionale qui renforce sa légitimité après la transition. L'OMVS fait aussi le lien entre un membre de l'AES, le Mali, et des pays de la CEDEAO.",
       "source": {
-        "nom": "Responsible Statecraft",
-        "url": "https://responsiblestatecraft.org/chad-france-military/"
+        "nom": "Africa24",
+        "url": "https://africa24tv.com/le-journal-de-lafrique-de-louest-du-mercredi-23-decembre-2026/"
       }
     },
     {
       "id": "c1",
-      "titre": "Cacao : l'interprofession reste fissurée, pas de réponse publique aux planteurs",
+      "titre": "Bassirou Diomaye Faye en visite de travail à Abidjan",
       "zone": "Côte d'Ivoire",
-      "domaine": "Politique",
-      "criticite": 4,
-      "tendance": "stable",
-      "date": "2026-12-21",
-      "resume": "Une quinzaine d'organisations agricoles demandent un audit indépendant du rachat public des stocks invendus de 2025-2026, soit 96 235 tonnes pour 410,8 millions d'euros. Deux groupements d'exportateurs ont suspendu leur participation à l'OIA café-cacao. Le prix garanti est passé de 4,27 à 1,83 euro le kilo.",
-      "analyse": "L'ultimatum des producteurs a expiré le 21 décembre sans réponse publique connue. Le dossier reste le premier risque social du pays, et la remontée des cours le rend plus difficile à défendre.",
+      "domaine": "Relations internationales",
+      "criticite": 2,
+      "tendance": "hausse",
+      "date": "2026-12-23",
+      "resume": "Le président sénégalais a quitté Dakar ce mercredi matin pour une visite de travail en Côte d'Ivoire, annoncée par la présidence sénégalaise. Il doit s'entretenir avec Alassane Ouattara. L'ordre du jour n'a pas été rendu public.",
+      "analyse": "La visite tombe au lendemain de l'accord avec le FMI et de l'ouverture du sommet de l'AES. Abidjan et Dakar ont intérêt à accorder leurs positions sur le marché de la dette régionale et sur le dialogue avec le Sahel.",
       "source": {
-        "nom": "La Tribune Afrique",
-        "url": "https://www.latribune.fr/article/afrique/26440038161687/en-cote-d-ivoire-le-prix-garanti-du-cacao-ne-suffit-pas-a-proteger-les-planteurs"
+        "nom": "Dakaractu via NewsAgent Data",
+        "url": "https://newsagentdata.com/news/a/1472229370-diplomatie-bassirou-diomaye-faye-en-visite-de-travail"
       }
     },
     {
       "id": "c2",
-      "titre": "Cacao : le patron de Cargill West Africa partira mi-2027",
+      "titre": "Opération « Mirador 2026 » : armée, gendarmerie et police déployées jusqu'au 4 janvier",
       "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
+      "domaine": "Sécurité",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-23",
-      "resume": "Lionel Soulard, plus de trente ans dans la filière ivoirienne, doit quitter à la mi-2027 la direction régionale de Cargill et la présidence du Gepex, le groupement des exportateurs. Son successeur est déjà choisi. Le départ intervient en pleine tension entre exportateurs et Conseil café-cacao.",
-      "analyse": "Le Gepex est un acteur clé du bras de fer actuel sur la filière. Un changement à sa tête peut modifier le ton des négociations avec l'État en 2027.",
+      "resume": "Les FACI, la Gendarmerie et la Police nationales mènent depuis le 18 décembre une opération conjointe de sécurisation sur tout le territoire, jusqu'au 4 janvier 2027. Elle prévoit des patrouilles de jour et de nuit dans les villes, sur les axes interurbains, les lieux de culte, les espaces de loisirs et les sites stratégiques. L'armée demande la compréhension de la population.",
+      "analyse": "Le dispositif couvre les fêtes et la période sensible du scrutin nigérian. Les effectifs engagés ne sont pas publiés, ce qui empêche d'en juger la densité au nord.",
       "source": {
-        "nom": "Africa Intelligence",
-        "url": "https://www.africaintelligence.fr/afrique-ouest/2026/12/23/cacao--le-puissant-patron-de-cargill-west-africa-sur-le-depart,111002639-art"
+        "nom": "Abidjan.net",
+        "url": "https://news.abidjan.net/articles/750546/cote-divoire-loperation-mirador-2026-deployee-sur-toute-letendue-du-territoire-jusquau-04-janvier-prochain-pour-securiser-les-fetes-de-fin-dannee"
       }
     },
     {
       "id": "c3",
-      "titre": "Cacao à 5 737 dollars la tonne, l'harmattan soutient les cours",
+      "titre": "Cacao à 5 737 dollars la tonne, l'harmattan entretient la prime",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-23",
-      "resume": "Le cacao cote 5 737,42 dollars la tonne ce matin, en léger repli de 0,25 % sur la journée mais en hausse de 8,27 % sur un mois. La veille, le contrat new-yorkais touchait un plus haut de deux mois, sur fond de temps sec en Côte d'Ivoire et au Ghana. Les stocks certifiés ICE, à 4 075 420 sacs, sont au plus haut depuis deux ans et neuf mois.",
-      "analyse": "La remontée améliore les ventes à terme du CCC. Elle creuse aussi l'écart avec le prix garanti de 1,83 euro le kilo, ce qui nourrit la colère des planteurs.",
+      "resume": "Le cacao cote 5 737,42 dollars la tonne, en repli de 0,25 % sur la journée mais en hausse de 5,99 % sur un mois. Le temps sec de l'harmattan inquiète pour les petites cabosses de la récolte de début 2027 en Côte d'Ivoire et au Ghana. Les stocks certifiés ICE restent au plus haut depuis deux ans et neuf mois, à 4 075 420 sacs.",
+      "analyse": "Les cours tiennent au-dessus de 5 600 dollars, ce qui améliore les ventes à terme du CCC. L'écart avec le prix garanti de 1,83 euro le kilo reste le carburant de la colère paysanne.",
       "source": {
         "nom": "Trading Economics",
         "url": "https://tradingeconomics.com/commodity/cocoa"
@@ -250,133 +220,96 @@
     },
     {
       "id": "c4",
-      "titre": "Riyad : 500 milliards de FCFA mobilisés pour le plan de développement",
+      "titre": "Cacao : l'interprofession reste fissurée, pas de réponse publique aux planteurs",
       "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 2,
-      "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "Le ministre du Plan, Souleymane Diarrassouba, a obtenu à Riyad 500 milliards de FCFA avec la BADEA et le Fonds saoudien de développement. Les fonds visent l'agriculture, la santé, l'emploi et l'autonomisation des femmes dans le cadre du PND 2026-2030. Un portefeuille de projets prioritaires de 120 milliards de FCFA a été soumis pour 2027-2030.",
-      "analyse": "Abidjan élargit ses bailleurs au Golfe au moment où le marché régional se tend avec le dossier sénégalais. Le montant reste un engagement, à suivre jusqu'aux décaissements.",
+      "domaine": "Politique",
+      "criticite": 4,
+      "tendance": "stable",
+      "date": "2026-12-21",
+      "resume": "Une quinzaine d'organisations agricoles demandent un audit indépendant du rachat public des stocks invendus de 2025-2026, soit 96 235 tonnes pour 410,8 millions d'euros. Deux groupements d'exportateurs ont suspendu leur participation à l'OIA café-cacao. Le prix garanti est passé de 4,27 à 1,83 euro le kilo.",
+      "analyse": "L'ultimatum des producteurs a expiré le 21 décembre sans réponse publique connue à la mi-journée. Le dossier reste le premier risque social du pays.",
       "source": {
-        "nom": "Africa24",
-        "url": "https://africa24tv.com/cote-divoire-500-milliards-de-fcfa-de-financement-pour-le-secteur-prive/"
+        "nom": "La Tribune Afrique",
+        "url": "https://www.latribune.fr/article/afrique/26440038161687/en-cote-d-ivoire-le-prix-garanti-du-cacao-ne-suffit-pas-a-proteger-les-planteurs"
       }
     },
     {
       "id": "c5",
-      "titre": "BOAD : 53 millions d'euros pour un centre de maintenance d'Air Côte d'Ivoire",
+      "titre": "PND 2026-2030 : cadre de financement de 1,42 milliard de dollars avec la BADEA",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
-      "criticite": 1,
+      "criticite": 2,
       "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "La Côte d'Ivoire a ratifié un prêt de 53 millions d'euros de la BOAD pour créer à Abidjan un centre de maintenance aéronautique pour Air Côte d'Ivoire. La compagnie veut faire elle-même son entretien et vendre ce service à des tiers. Aucune date d'ouverture n'est annoncée.",
-      "analyse": "Le projet sert l'ambition de hub aérien d'Abidjan et peut rapporter des devises. Sa rentabilité dépendra de la capacité à attirer d'autres compagnies de la région.",
+      "date": "2026-12-23",
+      "resume": "La Côte d'Ivoire et la Banque arabe pour le développement économique en Afrique ont fixé un cadre de financement de 1,42 milliard de dollars pour le PND 2026-2030. L'annonce suit la mission du ministre du Plan à Riyad, où 500 milliards de FCFA avaient été mobilisés avec la BADEA et le Fonds saoudien. Le détail des projets n'a pas été lu.",
+      "analyse": "Le Golfe devient un bailleur de premier plan pour Abidjan. Il faudra suivre les conventions signées et les décaissements, pas seulement les enveloppes annoncées.",
       "source": {
-        "nom": "Aviation Week",
-        "url": "https://aviationweek.com/air-transport/maintenance-training/eu53-million-loan-help-finance-air-cote-divoire-mro-center"
+        "nom": "Abidjan.net",
+        "url": "https://www.abidjan.net/"
       }
     },
     {
       "id": "c6",
-      "titre": "Affi N'Guessan appelle Gbagbo à rassembler toute l'opposition",
+      "titre": "Le Sénat adopte le budget 2027 de l'État",
       "zone": "Côte d'Ivoire",
       "domaine": "Politique",
       "criticite": 2,
-      "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "Le président du FPI, Pascal Affi N'Guessan, estime que Laurent Gbagbo a « une responsabilité particulière » pour favoriser le rassemblement de l'opposition. Il fixe trois chantiers : la résistance, l'alternance démocratique et la refondation du pays. Il vise un changement politique d'ici 2030 et dénonce un régime qu'il qualifie d'autocratique.",
-      "analyse": "L'appel s'ajoute au rejet commun de la réforme du Code électoral. Une opposition qui se regroupe donnerait plus de poids à la contestation, surtout si elle s'appuie sur la crise du cacao.",
-      "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/22/cote-divoire/politique/cote-divoire-affi-nguessan-laurent-gbagbo-a-une-responsabilite-particuliere-pour-favoriser-ce-rassemblement-de-toute-lopposition_203916.html"
-      }
-    },
-    {
-      "id": "c7",
-      "titre": "Roaming communautaire lancé entre la Côte d'Ivoire et le Sénégal",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Relations internationales",
-      "criticite": 1,
-      "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "Depuis le 17 décembre, les abonnés mobiles ivoiriens et sénégalais bénéficient de tarifs préférentiels en itinérance entre les deux pays. La réception des appels est gratuite pendant les 30 premiers jours, et appels, SMS et données sont moins chers. L'ARTCI et l'ARTP ont signé un accord de coopération.",
-      "analyse": "C'est une mesure concrète d'intégration qui sert les commerçants et la diaspora. Elle peut servir de modèle avec d'autres partenaires de la CEDEAO.",
-      "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/22/cote-divoire/technologie/cote-divoiresenegal-roaming-communautaire-les-abonnes-mobiles-passent-a-lere-des-tarifs-preferentiels_203926.html"
-      }
-    },
-    {
-      "id": "c8",
-      "titre": "Fêtes : le MIRAH renforce les contrôles sanitaires des denrées animales",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Santé",
-      "criticite": 1,
       "tendance": "stable",
-      "date": "2026-12-22",
-      "resume": "Les services vétérinaires du ministère des Ressources animales ont inspecté à Abidjan la SIVAC et un centre commercial de Yopougon pour prévenir les toxi-infections alimentaires. Le directeur des services vétérinaires, Dr Vessaly Kallo, juge les conditions satisfaisantes. Il demande de poursuivre les contrôles pendant les fêtes et de se méfier des produits douteux.",
-      "analyse": "La période des fêtes concentre les risques alimentaires. Les contrôles restent limités à quelques sites d'Abidjan, alors que l'abattage informel échappe largement à la surveillance.",
+      "date": "2026-12-23",
+      "resume": "Le Sénat a adopté le projet de loi de finances 2027, arrêté à 18 466 milliards de FCFA selon le bandeau d'information d'Abidjan.net. Le texte achève son parcours parlementaire avant la fin de l'année. Le détail des arbitrages, notamment sur la subvention carburant, n'est pas connu.",
+      "analyse": "Le budget a été bâti avant la poussée du Brent de la semaine dernière. Une loi de finances rectificative n'est pas à exclure si le baril reste au-dessus de 90 dollars.",
       "source": {
-        "nom": "AIP",
-        "url": "https://www.aip.ci/cote-divoire-aip-le-mirah-intensifie-les-controles-sanitaires-des-denrees-animales-avant-les-fetes/"
+        "nom": "Abidjan.net",
+        "url": "https://www.abidjan.net/"
       }
     }
   ],
-  "synthese": "La nuit a apporté un message contradictoire. À Mar-a-Lago, Donald Trump dit n'avoir aucun projet immédiat de frappe sur l'Iran après sa rencontre avec Gadi Eisenkot. Sur le terrain, le conflit s'étend : le CGRI revendique une attaque contre une base américaine au Koweït et les Houthis visent des sites énergétiques saoudiens. Le Brent a clôturé à 93,90 dollars. En Afrique, le sommet de l'AES s'ouvre aujourd'hui à Ouagadougou. Le Nigeria entre dans les trois dernières semaines avant un scrutin que Bloomberg Economics juge ouvert, et l'opposition togolaise appelle à manifester dès le 13 janvier. En RDC, Ebola dépasse 13 500 cas pendant que les rebelles du FRN avancent vers Uvira. En Côte d'Ivoire, l'opposition cherche à se regrouper, la crise du cacao reste sans issue et les cours remontent à 5 737 dollars. Pour Abidjan, deux sujets dominent : le coût de l'énergie au premier trimestre et la convergence possible des fronts politique et agricole.",
+  "synthese": "La mi-journée apporte un peu de détente sur le pétrole. Le Brent repasse sous 92 dollars après que Donald Trump a écarté une frappe immédiate sur l'Iran, mais les revendications du CGRI au Koweït et des Houthis en Arabie saoudite n'ont pas été démenties. En Ukraine, Moscou a frappé Kyiv et Zaporizhzhia à moins de deux jours de la trêve. En Afrique, les trois chefs d'État de l'AES sont réunis à Ouagadougou et Abdourahamane Tiani prend la présidence de la Confédération. Le Nigeria ferme des passages frontaliers avec le Niger après l'arrivée de 21 000 expulsés. Le FMI accorde 2,1 milliards de dollars au Sénégal. À Abidjan, Bassirou Diomaye Faye est attendu chez Alassane Ouattara, l'opération « Mirador 2026 » quadrille le pays et le cacao tient à 5 737 dollars. Pour la Côte d'Ivoire, deux points dominent : la relation avec un Sahel présidé par Niamey et la facture énergétique du premier trimestre.",
   "analyse_strategique": [
-    "Énergie et Golfe. Washington temporise, mais l'Iran et ses alliés élargissent la carte des cibles : pétroliers à Ormuz, base au Koweït, gaz et pétrole saoudiens. C'est la capacité de réserve du marché qui est visée. Tant que ces attaques durent, le Brent garde une prime de guerre que les déclarations de Mar-a-Lago ne suffiront pas à effacer. Pour la Côte d'Ivoire, la subvention carburant et les marges de la SIR doivent être chiffrées sur une hypothèse haute.",
-    "Afrique de l'Ouest en période électorale. Le Nigeria vote le 16 janvier dans un climat de violence, avec un résultat jugé incertain. Le Togo prévoit des manifestations à partir du 13 janvier. Le sommet de l'AES doit préciser la force unifiée et la banque confédérale. La façade côtière entre donc dans un mois sensible, sur ses deux flancs. Abidjan a intérêt à suivre de près ses corridors, ses ports concurrents et les flux de population au nord.",
-    "Politique intérieure et cacao. L'appel d'Affi N'Guessan à rassembler l'opposition autour de Laurent Gbagbo vient après le rejet commun de la réforme électorale. Côté filière, l'ultimatum des planteurs a expiré sans réponse publique et le patron du Gepex annonce son départ. La remontée des cours donne au CCC un peu de marge financière. Elle rend aussi plus visible l'écart avec le prix garanti, ce qui peut servir de levier à l'opposition dans les zones de production."
+    "Sahel et façade côtière. Le passage de la présidence de l'AES à Abdourahamane Tiani coïncide avec l'expulsion des Mahamid et la fermeture de passages par le Nigeria. Niamey entre dans son mandat en conflit ouvert avec le principal pays de la CEDEAO. Pour Abidjan, la question est de savoir si le communiqué final ouvre ou ferme la porte à un dialogue sur les corridors et la sécurité frontalière. La visite de Diomaye Faye offre un canal pour coordonner une réponse côtière.",
+    "Énergie et finances publiques. Le repli du Brent sous 92 dollars tient à une déclaration, pas à un changement sur le terrain. Les navires restent visés dans le Golfe et les sites saoudiens sont menacés. Le budget 2027 voté par le Sénat a été construit avant cette poussée. La subvention carburant et la trésorerie de la SIR doivent être recalculées sur un baril entre 90 et 100 dollars, avec une marge pour une remontée brutale.",
+    "Marché régional et cacao. L'accord du FMI avec le Sénégal rassure les investisseurs du marché UEMOA et allège la concurrence pour les émissions d'Abidjan. Les financements de la BADEA élargissent encore la palette des bailleurs. Côté cacao, les cours restent fermes et la saison sèche peut les pousser plus haut. Cela donne au CCC de quoi régler une partie des arriérés, à condition d'annoncer vite un calendrier avant que le mécontentement paysan ne se politise."
   ],
   "signaux_faibles": [
     {
-      "titre": "Extension de la guerre aux infrastructures saoudiennes",
-      "description": "Les Houthis revendiquent des frappes sur Jazan, Uthmaniyah et des sites d'Aramco à Riyad. Si elles se confirment et se répètent, le marché perd son amortisseur principal.",
-      "intensite": 4,
+      "titre": "Une présidence nigérienne de l'AES en conflit avec Abuja",
+      "description": "Tiani prend la tête de la Confédération au moment où l'expulsion des Mahamid provoque la fermeture de passages frontaliers par le Nigeria. Le ton de l'AES envers la CEDEAO peut se durcir.",
+      "intensite": 3,
+      "horizon": "Semaines",
+      "zone": "Afrique"
+    },
+    {
+      "titre": "Échéance du 31 décembre pour les Mahamid",
+      "description": "Les expulsions doivent être achevées avant la fin du mois. Un nouvel afflux vers le Nigeria et le Tchad est probable dans les jours qui viennent.",
+      "intensite": 3,
       "horizon": "Jours",
-      "zone": "International"
-    },
-    {
-      "titre": "Décalage entre le discours américain et le terrain",
-      "description": "Trump parle d'apaisement pendant que le CGRI frappe une base au Koweït. Ce décalage rend les prévisions pétrolières plus fragiles que d'habitude.",
-      "intensite": 3,
-      "horizon": "Semaines",
-      "zone": "International"
-    },
-    {
-      "titre": "Calendrier de contestation sur la façade côtière",
-      "description": "Manifestations prévues au Togo dès le 13 janvier, scrutin nigérian le 16 janvier. Deux voisins de la Côte d'Ivoire entrent en zone de tension la même semaine.",
-      "intensite": 3,
-      "horizon": "Semaines",
       "zone": "Afrique"
     },
     {
-      "titre": "Ebola hors de contrôle dans une zone de guerre",
-      "description": "Plus de 1 000 contacts à haut risque ont fui Mabalako. Le conflit avec le FRN dans le Sud-Kivu rend le suivi des cas encore plus difficile.",
-      "intensite": 3,
-      "horizon": "Mois",
-      "zone": "Afrique"
-    },
-    {
-      "titre": "Recomposition de l'opposition ivoirienne",
-      "description": "Affi N'Guessan tend la main à Laurent Gbagbo. Un rapprochement entre les deux branches de l'ancien FPI changerait le rapport de force pour la suite du cycle politique.",
+      "titre": "Rapprochement Abidjan-Dakar",
+      "description": "La visite de Diomaye Faye, au lendemain de l'accord FMI, peut préparer une coordination sur la dette régionale et sur l'attitude à tenir face à l'AES.",
       "intensite": 2,
       "horizon": "Mois",
       "zone": "Côte d'Ivoire"
     },
     {
-      "titre": "Changement de génération chez les exportateurs de cacao",
-      "description": "Le départ annoncé du patron de Cargill West Africa et du Gepex ouvre une transition chez les négociants, en pleine crise de la filière.",
+      "titre": "Trêve ukrainienne précédée d'une escalade",
+      "description": "Les frappes massives de la nuit montrent que Moscou veut négocier en position de force. La tenue des trois pauses de fin d'année est incertaine.",
       "intensite": 2,
-      "horizon": "Année",
+      "horizon": "Jours",
+      "zone": "International"
+    },
+    {
+      "titre": "Harmattan sur la récolte de début 2027",
+      "description": "Le temps sec menace les petites cabosses. Un déficit de récolte renforcerait les cours mais aussi la frustration des planteurs payés au prix garanti.",
+      "intensite": 2,
+      "horizon": "Trimestre",
       "zone": "Côte d'Ivoire"
     }
   ],
   "risques": [
     {
-      "intitule": "Brent durablement au-dessus de 95 dollars au premier trimestre",
+      "intitule": "Remontée du Brent au-dessus de 95 dollars si les frappes reprennent dans le Golfe",
       "probabilite": 3,
       "impact": 4,
       "zone": "International"
@@ -388,15 +321,15 @@
       "zone": "International"
     },
     {
-      "intitule": "Contestation post-électorale au Nigeria après le 16 janvier",
+      "intitule": "Escalade diplomatique entre le Niger et le Nigeria après les expulsions",
       "probabilite": 3,
-      "impact": 4,
+      "impact": 3,
       "zone": "Afrique"
     },
     {
-      "intitule": "Manifestations au Togo et perturbation du port de Lomé",
+      "intitule": "Contestation post-électorale au Nigeria après le 16 janvier",
       "probabilite": 3,
-      "impact": 2,
+      "impact": 4,
       "zone": "Afrique"
     },
     {
@@ -412,109 +345,106 @@
       "zone": "Côte d'Ivoire"
     },
     {
-      "intitule": "Convergence de l'opposition sur la réforme électorale et le cacao",
-      "probabilite": 2,
+      "intitule": "Dérapage de la subvention carburant par rapport au budget 2027",
+      "probabilite": 3,
       "impact": 3,
       "zone": "Côte d'Ivoire"
     }
   ],
   "opportunites": [
     {
-      "intitule": "Financements du Golfe pour le PND",
-      "description": "Les 500 milliards de FCFA mobilisés à Riyad diversifient les bailleurs et allègent la dépendance au marché régional, plus tendu depuis le dossier sénégalais.",
+      "intitule": "Coordination avec Dakar",
+      "description": "La visite de Diomaye Faye permet d'aligner les calendriers d'émission sur le marché UEMOA et d'harmoniser le dialogue avec l'AES.",
       "horizon": "Trimestre"
     },
     {
-      "intitule": "Hub aéronautique à Abidjan",
-      "description": "Le centre de maintenance financé par la BOAD peut attirer l'entretien d'autres compagnies de la région et créer des emplois qualifiés.",
+      "intitule": "Financements de la BADEA",
+      "description": "Le cadre de 1,42 milliard de dollars diversifie les bailleurs du PND et réduit la dépendance au marché régional.",
       "horizon": "Année"
     },
     {
-      "intitule": "Recettes cacao à la hausse",
-      "description": "Des cours au plus haut depuis octobre améliorent les ventes à terme du CCC et donnent de quoi solder une partie des arriérés envers les planteurs.",
+      "intitule": "Recettes cacao soutenues",
+      "description": "Des cours au-dessus de 5 600 dollars donnent au CCC de quoi régler une partie des arriérés envers les planteurs.",
       "horizon": "Trimestre"
     },
     {
-      "intitule": "Intégration numérique régionale",
-      "description": "Le roaming avec le Sénégal peut être étendu à d'autres pays de la CEDEAO et renforcer la place d'Abidjan dans les services numériques.",
-      "horizon": "Année"
+      "intitule": "Détente du marché de la dette régionale",
+      "description": "Le programme du FMI au Sénégal rassure les investisseurs et peut faire baisser le coût des prochaines émissions ivoiriennes.",
+      "horizon": "Trimestre"
     }
   ],
   "recommandations": [
-    "Chiffrer dès cette semaine la subvention carburant du premier trimestre sur un Brent à 95 et à 100 dollars, sans tabler sur l'apaisement annoncé à Mar-a-Lago.",
-    "Préparer un dispositif de suivi pour la période du 13 au 20 janvier, qui couvre les manifestations au Togo et le scrutin nigérian.",
-    "Lire le communiqué final du sommet de l'AES dès sa publication, en particulier les décisions sur la force unifiée et la banque confédérale.",
-    "Utiliser la remontée des cours du cacao pour annoncer un calendrier de paiement des arriérés avant que l'opposition ne s'empare du dossier.",
-    "Maintenir le contrôle sanitaire des passagers venant d'Afrique centrale à l'aéroport d'Abidjan."
+    "Lire dès sa parution le communiqué final du sommet de l'AES et repérer toute mesure qui touche les corridors ivoiriens.",
+    "Profiter de la visite de Diomaye Faye pour caler une position commune sur la dette régionale et sur le dialogue avec Niamey.",
+    "Recalculer la subvention carburant du premier trimestre sur un Brent entre 90 et 100 dollars, sans tabler sur le repli de ce matin.",
+    "Annoncer un calendrier de paiement des arriérés aux planteurs tant que les cours du cacao restent fermes.",
+    "Suivre les flux de populations expulsées du Niger, en lien avec les partenaires du Nigeria et du Tchad."
   ],
   "angles_morts": [
-    "Les frappes sur le Koweït et sur les sites saoudiens sont revendiquées par le CGRI et les Houthis. Aucune source lue ne confirme l'ampleur des dégâts.",
-    "Le scénario d'une défaite de Tinubu provient d'une tribune de Modern Ghana qui relaie Bloomberg Economics. La note d'origine n'a pas été lue directement.",
-    "L'article d'Africa Intelligence sur Cargill est réservé aux abonnés. Seul son chapeau a pu être lu, le nom du successeur n'est pas connu.",
-    "L'événement sur la crise de l'interprofession cacao est repris de l'édition précédente. Aucun fait nouveau n'a été trouvé ce matin."
+    "Les frappes sur le Koweït et sur les sites saoudiens restent des revendications du CGRI et des Houthis. Ces deux événements sont repris de l'édition précédente sans fait nouveau.",
+    "Le cadre BADEA et le chiffre du budget 2027 viennent de titres et du bandeau d'Abidjan.net. Les articles complets n'ont pas pu être lus.",
+    "Le niveau du Brent sous 92 dollars est un cours de séance relevé par Bloomberg, pas une clôture. L'article complet est réservé aux abonnés.",
+    "Plusieurs pages, dont Fraternité Matin, AIP et KOACI en détail, n'ont pas pu être ouvertes ce midi. La couverture Sahel sécuritaire est faible faute de dépêche récente lue."
   ],
   "indicateurs": [
     {
       "libelle": "Brent",
-      "valeur": "93,90",
-      "unite": "$/baril à la clôture, plus 3,6 % sur la séance",
-      "variation": "hausse",
-      "source": "Reuters via Nation Thailand, 22 déc."
+      "valeur": "92",
+      "unite": "$/baril, passé sous ce seuil en séance après 93,90 à la clôture de mardi",
+      "variation": "baisse",
+      "source": "Bloomberg, 23 déc."
     },
     {
       "libelle": "Cacao",
       "valeur": "5 737",
-      "unite": "$/t, moins 0,25 % sur la journée, plus 8,27 % sur un mois",
+      "unite": "$/t, moins 0,25 % sur la journée, plus 5,99 % sur un mois",
       "variation": "stable",
       "source": "Trading Economics, 23 déc."
     },
     {
-      "libelle": "Cas d'Ebola en RDC",
-      "valeur": "13 566",
-      "unite": "cas recensés depuis mi-mai, 6 800 décès",
+      "libelle": "Expulsés du Niger arrivés au Nigeria",
+      "valeur": "21 000",
+      "unite": "personnes environ, surtout des Arabes Mahamid",
       "variation": "hausse",
-      "source": "OMS via TV5Monde, 21 déc."
+      "source": "BBC News, 22 déc."
     },
     {
-      "libelle": "Financements mobilisés à Riyad",
-      "valeur": "500",
-      "unite": "milliards de FCFA avec la BADEA et le Fonds saoudien",
+      "libelle": "Programme FMI au Sénégal",
+      "valeur": "2,1",
+      "unite": "milliards de dollars sur trois ans, dont 365,6 millions décaissés",
       "variation": "hausse",
-      "source": "Africa24, 22 déc."
+      "source": "ActuNiger, 22 déc."
     }
   ],
   "sources_balayees": [
-    "BBC News",
-    "The Hill",
-    "Reuters",
-    "Nation Thailand",
     "Bloomberg",
-    "The New Arab",
-    "AP",
-    "CNBC",
-    "New York Times",
+    "Energy Connects",
+    "Wall Street Journal",
     "DW",
-    "China Daily Asia",
-    "Jeune Afrique",
-    "The Africa Report",
-    "La Nouvelle Tribune",
-    "Afriquinfos",
-    "Africanews",
-    "TV5Monde",
-    "RFI",
-    "Modern Ghana",
-    "ThisDay",
-    "Responsible Statecraft",
-    "El País",
-    "KOACI",
-    "AIP",
-    "Africa Intelligence",
+    "New York Times",
+    "The Telegraph",
+    "The Independent",
+    "The New Arab",
+    "Sidwaya",
+    "Malijet",
+    "Niger Diaspora",
+    "Legit.ng",
+    "Leadership",
+    "The Guardian Nigeria",
+    "BBC News",
+    "ActuNiger",
+    "allAfrica",
+    "Afreeque",
     "Africa24",
-    "Aviation Week",
-    "Matin Libre",
-    "Barchart",
+    "TV5Monde",
+    "Abidjan.net",
+    "KOACI",
+    "Dakaractu",
+    "AIP",
+    "Linfodrome",
     "Trading Economics",
-    "gouv.ci"
+    "Barchart",
+    "intellinews"
   ],
   "historique": [
     {
@@ -726,6 +656,11 @@
       "date": "2026-12-23",
       "creneau": "6h00",
       "indice": 58
+    },
+    {
+      "date": "2026-12-23",
+      "creneau": "12h00",
+      "indice": 60
     }
   ]
 }
