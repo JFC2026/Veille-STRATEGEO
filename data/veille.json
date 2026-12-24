@@ -1,307 +1,352 @@
 {
   "version": 1,
   "edition": {
-    "date": "2026-12-23",
-    "creneau": "18h00",
-    "genere_le": "2026-12-23T17:53:19Z",
-    "prochaine": "6h00",
-    "numero": "STG-VEILLE-2026-12-23-18"
+    "date": "2026-12-24",
+    "creneau": "6h00",
+    "genere_le": "2026-12-24T05:49:52Z",
+    "prochaine": "12h00",
+    "numero": "STG-VEILLE-2026-12-24-06"
   },
   "evenements": [
     {
       "id": "i1",
-      "titre": "Trump écarte une frappe immédiate sur l'Iran, les pétroliers restent visés",
+      "titre": "Le Brent perd 3,5 % et clôture à 90,65 dollars",
       "zone": "International",
-      "domaine": "Sécurité",
-      "criticite": 4,
-      "tendance": "stable",
-      "date": "2026-12-23",
-      "resume": "Après sa rencontre avec Gadi Eisenkot en Floride, Donald Trump dit n'avoir aucun projet immédiat de nouvelles frappes sur l'Iran. Il renvoie une décision à janvier, « si l'Iran ne capitule pas, virtuellement ». Au moins quatre pétroliers ont été touchés cette semaine au large de l'Irak et des Émirats, sans auteur identifié selon Reuters.",
-      "analyse": "Le ton baisse à Washington, pas sur l'eau. Tant que les pétroliers sont touchés, le fret et l'assurance vers Abidjan restent chers.",
+      "domaine": "Économie",
+      "criticite": 3,
+      "tendance": "baisse",
+      "date": "2026-12-24",
+      "resume": "Le Brent a clôturé mercredi à 90,65 dollars le baril, en baisse de 3,25 dollars (3,46 %), et le WTI à 81,29 dollars. Donald Trump a dit n'avoir aucun « plan immédiat » contre l'Iran après sa rencontre avec Gadi Eisenkot. Les stocks américains de brut ont progressé de 828 000 barils, alors que le marché attendait une baisse.",
+      "analyse": "Le repli soulage la facture carburant ivoirienne, mais il repose sur une phrase, pas sur un accord. Les deux références restent en route pour leur plus forte hausse annuelle depuis 2021.",
       "source": {
-        "nom": "Gulf News",
-        "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+        "nom": "Business Standard (Reuters)",
+        "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html"
       }
     },
     {
       "id": "i2",
-      "titre": "Irak : sept pétroliers attaqués près de Bassora, Bagdad envoie Hadi al-Amiri à Téhéran",
+      "titre": "Irak : trois pétroliers frappés par des drones devant Bassora en une journée",
       "zone": "International",
-      "domaine": "Relations internationales",
+      "domaine": "Sécurité",
       "criticite": 4,
       "tendance": "hausse",
-      "date": "2026-12-23",
-      "resume": "Au moins sept pétroliers ont été attaqués au large de l'Irak depuis que le Premier ministre Ali al-Zaidi a ordonné la dissolution de trois brigades liées aux Kataëb Hezbollah. Le 22 décembre, deux projectiles ont frappé un tanker au sud-est d'Al Faw et le SHT2 a été touché dans le port de Bassora. Bagdad dépêche à Téhéran Hadi al-Amiri, chef de l'organisation Badr, pour traiter le dossier.",
-      "analyse": "Le pétrole fait environ 93 % des recettes de l'État irakien : la pression vise directement l'offre du Golfe. C'est un nouveau front qui peut faire remonter le Brent sans aucune décision américaine.",
+      "date": "2026-12-24",
+      "resume": "Trois pétroliers ont été touchés mercredi par des drones dans les eaux irakiennes près du port de Bassora, selon des sources portuaires et sécuritaires et le service d'information sécuritaire irakien. Au moins quatre autres avaient été visés plus tôt dans la semaine au large de l'Irak et des Émirats. Le Premier ministre Ali al-Zaidi cherche à réduire l'influence des milices pro-iraniennes.",
+      "analyse": "La série continue alors que Washington baisse le ton. Le risque se loge dans les eaux irakiennes, hors de portée d'une décision américaine, et continue de peser sur le fret et l'assurance vers le golfe de Guinée.",
       "source": {
-        "nom": "The Jerusalem Post",
-        "url": "https://www.jpost.com/middle-east/iran-news/article-919118"
+        "nom": "Business Standard (Reuters)",
+        "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html"
       }
     },
     {
       "id": "i3",
-      "titre": "Arabie saoudite : missile houthi et drones vers Riyad interceptés",
+      "titre": "Houthis : missile intercepté, attaques revendiquées sur Jazan, Uthmaniyah et Riyad",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 4,
       "tendance": "stable",
-      "date": "2026-12-23",
-      "resume": "Les autorités saoudiennes disent avoir intercepté mardi un missile balistique houthi tiré vers l'est du royaume et des drones visant Riyad. Ces tirs suivent plusieurs jours d'attaques revendiquées contre des sites énergétiques, à Jazan et Djeddah notamment. Le bilan matériel n'est pas connu.",
-      "analyse": "L'Arabie saoudite détient l'essentiel de la capacité de réserve du marché. Chaque tir réussi sur ses installations rapproche le scénario d'un baril au-dessus de 95 dollars.",
+      "date": "2026-12-24",
+      "resume": "La coalition menée par l'Arabie saoudite dit avoir intercepté un missile balistique houthi tiré vers l'est du royaume. Les Houthis revendiquent des attaques contre le port de Jazan, l'usine de gaz d'Uthmaniyah et des installations d'Aramco à Riyad. Aucun bilan des dégâts n'a été publié.",
+      "analyse": "Les cibles revendiquées sont des sites énergétiques de premier plan. Une seule frappe réussie suffirait à effacer la baisse du Brent de mercredi.",
       "source": {
-        "nom": "Gulf News",
-        "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+        "nom": "The Express Tribune (Reuters)",
+        "url": "https://tribune.com.pk/story/2647194/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom"
       }
     },
     {
       "id": "i4",
-      "titre": "Ukraine : la trêve de Noël démarre cette nuit après les frappes sur Kyiv",
+      "titre": "Ukraine : la trêve de Noël semble tenir après une journée de frappes meurtrières",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-14",
-      "resume": "Moscou s'est engagé à respecter un cessez-le-feu du 24 décembre à 0h01 au 26 décembre à 0h01, heure de Moscou. Deux autres pauses sont prévues du 31 décembre au 2 janvier et du 6 au 8 janvier. La trêve intervient après les frappes de la nuit de mardi sur Kyiv et Zaporizhzhia.",
-      "analyse": "Les prochaines 48 heures diront si les pauses tiennent. Un échec relancerait l'escalade en janvier et garderait l'Europe concentrée sur son flanc est.",
+      "tendance": "baisse",
+      "date": "2026-12-23",
+      "resume": "Le cessez-le-feu de 48 heures est entré en vigueur mercredi à 23h00, heure de Kyiv, et semblait respecté dans les premières heures selon la BBC. Les frappes russes des 24 heures précédentes ont tué au moins 16 personnes, dont neuf à Zaporizhzhia et six à Kyiv. C'est la première de trois pauses prévues pendant les fêtes.",
+      "analyse": "Si la pause tient jusqu'au 26 décembre, la discussion sur une trêve plus longue reprendra en janvier. Kyiv a déjà proposé de prolonger au-delà du 8 janvier.",
       "source": {
-        "nom": "Reuters via Yahoo News",
-        "url": "https://www.yahoo.com/news/world/articles/russia-says-observe-ukraine-ceasefire-132039567.html"
+        "nom": "BBC News",
+        "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
+      }
+    },
+    {
+      "id": "i5",
+      "titre": "Washington et Pékin prolongent leur trêve commerciale de six mois",
+      "zone": "International",
+      "domaine": "Relations internationales",
+      "criticite": 3,
+      "tendance": "stable",
+      "date": "2026-12-23",
+      "resume": "Les États-Unis et la Chine ont convenu de prolonger jusqu'au 10 juillet leur trêve commerciale, qui plafonne les droits de douane et maintient les livraisons chinoises de minerais critiques. La décision fait suite à des échanges entre Donald Trump et Xi Jinping. La loi américaine sur les puces d'IA reste un point de friction.",
+      "analyse": "Six mois de visibilité pour le commerce mondial, c'est plutôt bon pour la demande de matières premières, cacao compris. La trêve reste fragile tant que le dossier des puces n'est pas réglé.",
+      "source": {
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+      }
+    },
+    {
+      "id": "i6",
+      "titre": "Terres rares : Pékin envisage de nouvelles restrictions, jusqu'à une interdiction",
+      "zone": "International",
+      "domaine": "Économie",
+      "criticite": 3,
+      "tendance": "hausse",
+      "date": "2026-12-23",
+      "resume": "Selon des sources citées par Reuters, la Chine étudie de nouvelles restrictions sur ses exportations de terres rares, y compris une interdiction totale. Ce serait sa réponse à la loi américaine qui limite son accès aux puces d'IA avancées et aux équipements de fabrication. Des responsables européens et japonais s'inquiètent des pressions sur leurs entreprises.",
+      "analyse": "L'information tempère la trêve annoncée le même jour. Pour les pays africains producteurs de minerais, la course aux sources alternatives peut s'accélérer.",
+      "source": {
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
       }
     },
     {
       "id": "a1",
-      "titre": "AES : trois protocoles adoptés et un cadre de négociation avec la CEDEAO",
+      "titre": "Tiani prend la tête de l'AES et accuse la France de « mercenariat »",
       "zone": "Afrique",
-      "domaine": "Politique",
+      "domaine": "Relations internationales",
       "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-23",
-      "resume": "Le sommet de Ouagadougou s'est clos par l'adoption de trois protocoles additionnels : coopération transfrontalière, sécurité intérieure et Banque confédérale pour l'investissement et le développement. Les chefs d'État ont institué un cadre de négociation avec la CEDEAO, dans la suite du processus lancé à Dakar le 17 octobre. Abdourahamane Tiani prend la présidence de la Confédération pour un an.",
-      "analyse": "Le cadre de négociation ouvre une porte, mais c'est Niamey, en froid avec Abuja, qui la tiendra. Le protocole transfrontalier touche directement les corridors ivoiriens vers Bamako et Ouagadougou.",
+      "resume": "Élu président de la Confédération des États du Sahel pour un an, le général Abdourahamane Tiani a accusé mercredi la France de recourir au « mercenariat » pour attiser le terrorisme et déstabiliser les institutions des pays membres. Il demande une session du Conseil de sécurité de l'ONU sur les implications occidentales au Sahel. Le Collège des chefs d'État a salué les progrès dans la sécurisation des corridors logistiques.",
+      "analyse": "Le ton de la nouvelle présidence est donné, et il complique le cadre de négociation avec la CEDEAO créé le même jour. Abidjan, proche de Paris, aura intérêt à tenir le dossier des corridors à l'écart de cette rhétorique.",
       "source": {
-        "nom": "Panorama Papers",
-        "url": "https://panoramapapers.com/%F0%9F%87%A7%F0%9F%87%AB-burkina-faso-sommet-de-laes-a-ouagadougou-trois-protocoles-trois-decisions-et-la-feuille-de-route-de-lan-iii-adoptes-un-cadre-de-negociation-avec-la-cedeao-cree/"
+        "nom": "APS (Algérie)",
+        "url": "https://www.aps.dz/fr/monde/monde/my0fqdwv-le-president-nigerien-accuse-la-france-de-recourir-au-mercenariat-pour-destabiliser-la-region"
       }
     },
     {
       "id": "a2",
-      "titre": "Le Nigeria ferme des passages avec le Niger après 21 000 expulsions",
+      "titre": "AES : banque confédérale et cadre de négociation avec la CEDEAO adoptés",
       "zone": "Afrique",
-      "domaine": "Sécurité",
+      "domaine": "Politique",
       "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "Abuja a fermé une partie de ses points de passage avec le Niger après l'arrivée d'environ 21 000 personnes expulsées par Niamey, pour la plupart des Arabes Mahamid sommés de partir avant le 31 décembre. Le Nigeria a créé une cellule spéciale et discute avec le Tchad d'une relocalisation de près de 13 000 personnes.",
-      "analyse": "Aucun fait nouveau ce soir. Le communiqué de l'AES, tel qu'on a pu le lire, ne dit rien de ces expulsions.",
+      "tendance": "stable",
+      "date": "2026-12-23",
+      "resume": "Le sommet de Ouagadougou a adopté trois protocoles, dont la coopération transfrontalière et la création de la Banque confédérale pour l'investissement et le développement (BCID-AES), chargée de financer des projets communs. Les chefs d'État ont créé un cadre de négociation avec la CEDEAO. Tiani succède à Ibrahim Traoré à la présidence.",
+      "analyse": "La banque commune donne à l'AES un outil de financement propre. Le cadre de négociation n'a encore ni mandat publié ni calendrier.",
       "source": {
-        "nom": "BBC News",
-        "url": "https://www.bbc.com/news/articles/cxvgg3pz8zl2o"
+        "nom": "La Nouvelle Tribune",
+        "url": "https://lanouvelletribune.info/2026/12/sommet-de-laes-cedeao-banque-commune-securite-les-decisions-prises-a-ouagadougou/"
       }
     },
     {
       "id": "a3",
-      "titre": "Nigeria : l'INEC exclut tout report, Tinubu se dit sûr de gagner",
+      "titre": "Niger : HRW et Kisal dénoncent l'expulsion collective des Mahamid",
       "zone": "Afrique",
-      "domaine": "Politique",
+      "domaine": "Sécurité",
       "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-22",
-      "resume": "Au meeting d'Abuja lundi soir, Bola Tinubu a lancé : « Nous gagnerons cette élection ». L'INEC indique que 97 % du matériel non sensible est livré et que les logos des 18 partis sont imprimés. L'ADC dénonce des retards sur le fichier électoral et le recrutement des agents.",
-      "analyse": "À trois semaines du 16 janvier, la contestation se prépare déjà sur le terrain du calendrier. Un scrutin disputé au Nigeria pèserait sur toute la CEDEAO, Côte d'Ivoire comprise.",
+      "date": "2026-12-23",
+      "resume": "Human Rights Watch et l'Observatoire Kisal jugent illégale l'expulsion des éleveurs arabes Mahamid, sommés de quitter le Niger avant le 31 décembre. Les deux ONG signalent le retrait de services de base comme l'école et la santé. Près de 14 000 personnes auraient déjà fui vers le Tchad et le Nigeria, qui a fermé une partie de sa frontière.",
+      "analyse": "L'échéance du 31 décembre approche et les chiffres divergent selon les sources. Une crise humanitaire à la frontière nigériane tomberait en pleine campagne électorale à Abuja.",
       "source": {
-        "nom": "allAfrica (Vanguard)",
-        "url": "https://allafrica.com/stories/202612220070.html"
+        "nom": "allAfrica",
+        "url": "https://fr.allafrica.com/stories/202612230177.html"
       }
     },
     {
       "id": "a4",
-      "titre": "Ebola en RDC : l'OMS réclame une trêve humanitaire en Ituri",
+      "titre": "Zamfara : 25 villageois tués dans une embuscade de bandits",
       "zone": "Afrique",
-      "domaine": "Santé",
-      "criticite": 4,
+      "domaine": "Sécurité",
+      "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-23",
-      "resume": "L'OMS appelle à une trêve humanitaire en Ituri pour reprendre la riposte contre Ebola. Le dernier bilan lu fait état de 13 566 cas et 6 800 décès depuis mi-mai. Plus de 1 000 contacts à haut risque ont fui Mabalako après les attaques de novembre.",
-      "analyse": "Pas de nouveau chiffre ce soir, mais la demande de trêve confirme que le suivi des contacts est rompu par endroits. La vigilance sanitaire à l'aéroport d'Abidjan reste de mise.",
+      "resume": "La police de l'État de Zamfara confirme la mort de 25 villageois dans une embuscade tendue par des bandits présumés à Kuncin Kalgo, dans la zone de Tsafe. Les victimes étaient parties en forêt chercher du bois. Selon un habitant, la communauté restait exposée malgré des progrès récents de la sécurité.",
+      "analyse": "À trois semaines du scrutin, le Nord-Ouest reste hors de contrôle par endroits. Ce type d'attaque peut peser sur la participation et nourrir la contestation des résultats.",
       "source": {
-        "nom": "Africa24",
-        "url": "https://africa24tv.com/le-journal-de-lafrique-de-louest-du-mercredi-23-decembre-2026/"
+        "nom": "Channels Television",
+        "url": "https://www.channelstv.com/2026/12/23/suspected-bandits-kill-25-villagers-in-zamfara-community/"
       }
     },
     {
       "id": "a5",
-      "titre": "Soudan : la Banque mondiale ajoute 240 millions de dollars",
+      "titre": "Nigeria : l'INEC se dit neutre et maintient le calendrier électoral",
       "zone": "Afrique",
-      "domaine": "Économie",
+      "domaine": "Politique",
       "criticite": 3,
       "tendance": "stable",
       "date": "2026-12-23",
-      "resume": "La Banque mondiale a approuvé le 21 décembre un financement supplémentaire de 240 millions de dollars pour le Soudan. Selon la même source, 21,2 millions de personnes y vivent en insécurité alimentaire aiguë.",
-      "analyse": "La crise soudanaise reste la plus lourde du continent et capte une part croissante de l'aide. Les enveloppes disponibles pour l'Afrique de l'Ouest s'en trouvent réduites.",
+      "resume": "La commission électorale nigériane affirme n'être liée à aucun parti avant les élections de 2027. Le calendrier est confirmé : présidentielle et législatives le 16 janvier, gouverneurs et assemblées d'État le 6 février. L'INEC rappelle aux électeurs que ce sont eux qui choisissent les vainqueurs.",
+      "analyse": "La mise au point répond à une défiance déjà installée. La neutralité de l'INEC sera le premier argument contesté en cas de résultat serré.",
       "source": {
-        "nom": "allAfrica, revue de presse",
-        "url": "https://fr.allafrica.com/stories/202612230171.html"
+        "nom": "Channels Television",
+        "url": "https://www.channelstv.com/2026/12/23/2027-we-dont-belong-to-any-political-party-inec-tells-nigerians/"
       }
     },
     {
       "id": "a6",
-      "titre": "Zambie : le Parlement soutient la levée de la limite de deux mandats",
+      "titre": "Ebola : le Kenya déclare la fin de son épidémie, la RDC reste active",
       "zone": "Afrique",
-      "domaine": "Politique",
-      "criticite": 2,
-      "tendance": "hausse",
+      "domaine": "Santé",
+      "criticite": 3,
+      "tendance": "stable",
       "date": "2026-12-23",
-      "resume": "Les députés zambiens ont soutenu mardi une motion visant à supprimer la limite de deux mandats présidentiels. Le projet de loi ne sera pas présenté avant 2027 et devra réunir une majorité des deux tiers. Hakainde Hichilema a été réélu en août avec environ 60 % des voix.",
-      "analyse": "Un pays jusqu'ici cité en modèle d'alternance ouvre à son tour le débat sur les mandats. Le signal ne passera pas inaperçu dans les capitales ouest-africaines.",
+      "resume": "Le Kenya a déclaré mercredi la fin de son épidémie d'Ebola Bundibugyo après 42 jours sans nouveau cas, pour un bilan de neuf cas confirmés et deux décès. Le virus était arrivé en octobre avec un voyageur venu de RDC par l'Ouganda. La RDC compte plus de 13 000 cas confirmés et plus de 6 000 décès, et l'OMS y juge la transmission toujours élevée.",
+      "analyse": "Le cas kényan montre qu'un seul voyageur suffit à franchir les contrôles. Le Nigeria a été déclaré indemne ce mois-ci, ce qui ne dispense pas Abidjan de maintenir son dispositif aéroportuaire.",
       "source": {
-        "nom": "allAfrica, revue de presse",
-        "url": "https://fr.allafrica.com/stories/202612230171.html"
+        "nom": "CP24 (Reuters)",
+        "url": "https://www.cp24.com/news/world/2026/12/23/kenya-declares-end-of-ebola-outbreak-after-42-day-countdown/"
       }
     },
     {
       "id": "a7",
-      "titre": "Togo : budget 2027 adopté à 2 684 milliards de FCFA",
+      "titre": "Ghana : deux patrouilleurs hauturiers commandés à la France pour 140 millions d'euros",
       "zone": "Afrique",
-      "domaine": "Économie",
-      "criticite": 1,
-      "tendance": "baisse",
+      "domaine": "Défense",
+      "criticite": 2,
+      "tendance": "hausse",
       "date": "2026-12-23",
-      "resume": "Le budget togolais 2027 a été adopté à 2 684 milliards de FCFA, en baisse de 2,2 % par rapport à 2026. Le détail des postes n'a pas été lu.",
-      "analyse": "Lomé resserre ses dépenses alors que la pression sécuritaire au nord ne faiblit pas. À suivre pour la part consacrée à la défense.",
+      "resume": "Le Parlement ghanéen a validé le 16 décembre un contrat de 140 millions d'euros avec le chantier français OCEA pour deux patrouilleurs de 72 mètres. La marine ne compte aujourd'hui que huit navires opérationnels. Le Trésor français couvrira 85 % du coût, avec des livraisons prévues à 30 et 38 mois.",
+      "analyse": "Accra renforce sa présence en mer contre la piraterie et pour protéger ses installations pétrolières. Voisine directe sur la façade maritime, la Côte d'Ivoire a intérêt à préparer la coordination des patrouilles.",
       "source": {
-        "nom": "Africa24",
-        "url": "https://africa24tv.com/le-journal-de-lafrique-de-louest-du-mercredi-23-decembre-2026/"
+        "nom": "La Nouvelle Tribune",
+        "url": "https://lanouvelletribune.info/2026/12/golfe-de-guinee-le-ghana-commande-deux-navires-militaires-a-la-france/"
+      }
+    },
+    {
+      "id": "a8",
+      "titre": "Mali : l'armée frappe deux bases du JNIM dans la région de Ségou",
+      "zone": "Afrique",
+      "domaine": "Sécurité",
+      "criticite": 3,
+      "tendance": "stable",
+      "date": "2026-12-22",
+      "resume": "L'armée malienne annonce des frappes aériennes sur deux bases du JNIM dans la région de Ségou, dans le cadre de l'opération Dougoukoloko, avec destruction de matériel. Le JNIM l'accuse d'avoir fait des victimes civiles. Aucun bilan indépendant n'est disponible.",
+      "analyse": "Les frappes n'empêchent pas le JNIM de poursuivre ses attaques ailleurs dans le pays. Le risque reste entier sur les axes routiers qui descendent vers la Côte d'Ivoire.",
+      "source": {
+        "nom": "BBC News Pidgin",
+        "url": "https://www.bbc.com/pidgin/articles/cw777x8zn52jo"
       }
     },
     {
       "id": "c1",
-      "titre": "Ouattara et Diomaye Faye parlent CEDEAO, UEMOA et FMI à Abidjan",
+      "titre": "Cacao : deux groupements d'exportateurs claquent la porte de l'OIA",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 4,
+      "tendance": "hausse",
+      "date": "2026-12-23",
+      "resume": "Le Groupement des négociants ivoiriens (GNI) et le C.UCOOPEXCI ont suspendu le 23 décembre leur participation à l'OIA Café-Cacao, en invoquant une crise de gouvernance liée à la gestion du stock de la campagne 2025-2026. Le GEPEX, qui réunit les multinationales exportatrices, pourrait suivre. Des organisations de planteurs contestent l'attribution de quotas portant sur plus de 63 000 tonnes, en deux tranches de 40 000 et 23 000 tonnes.",
+      "analyse": "La crise touche désormais les exportateurs et vide l'interprofession de sa substance. Le gouvernement devra trancher sur la gouvernance de l'OIA, pas seulement sur le paiement du stock.",
+      "source": {
+        "nom": "Abidjan.net (Reuters)",
+        "url": "https://news.abidjan.net/articles/750558/cote-divoire-des-exportateurs-de-cacao-suspendent-leur-participation-a-linterprofession-en-raison-dun-differend-sur-la-gestion-des-stocks"
+      }
+    },
+    {
+      "id": "c2",
+      "titre": "Cacao : Londres au plus haut depuis trois mois et demi, arrivées ivoiriennes en baisse",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 3,
+      "tendance": "hausse",
+      "date": "2026-12-23",
+      "resume": "Le cacao de Londres a gagné 0,86 % mercredi et touché un plus haut de trois mois et demi, tandis que New York cédait 0,38 %. Barchart signale des arrivées de cacao dans les ports ivoiriens en baisse de 38 % sur un an, et des craintes liées à l'harmattan. Les exportations nigérianes de fèves progressent de 27 %.",
+      "analyse": "Des arrivées en net recul confirment une récolte tendue et soutiennent les prix. C'est un argument pour solder vite le stock bloqué, tant que le marché paie.",
+      "source": {
+        "nom": "Nasdaq (Barchart)",
+        "url": "https://www.nasdaq.com/articles/cocoa-prices-mixed-weather-risks-and-higher-nigerian-cocoa-exports"
+      }
+    },
+    {
+      "id": "c3",
+      "titre": "Diomaye Faye remercie Ouattara pour l'appui d'Abidjan au programme FMI",
       "zone": "Côte d'Ivoire",
       "domaine": "Relations internationales",
       "criticite": 2,
       "tendance": "hausse",
       "date": "2026-12-23",
-      "resume": "Le président sénégalais, président en exercice de la CEDEAO selon l'AIP, a été reçu par Alassane Ouattara. Les deux chefs d'État ont évoqué la coopération bilatérale et les défis de l'espace CEDEAO et de la zone UEMOA. Ouattara a félicité son hôte pour le nouveau programme avec le FMI.",
-      "analyse": "La rencontre tombe le jour où l'AES crée son cadre de négociation avec la CEDEAO. Un média sénégalais évoque l'AES et la brigade antiterroriste régionale au menu, sans source nommée.",
+      "resume": "Le FMI a approuvé le 21 décembre un programme de 36 mois d'environ 2 milliards de dollars pour le Sénégal, avec un décaissement immédiat de 365,6 millions, soit 224,5 milliards de FCFA. Bassirou Diomaye Faye est venu à Abidjan remercier Alassane Ouattara pour son soutien. Ouattara y voit une bonne nouvelle pour l'UEMOA, qui dispose de près de 10 mois de réserves de change.",
+      "analyse": "Abidjan se pose en garant de la stabilité de l'union monétaire. Le crédit politique gagné à Dakar peut servir dans la négociation avec l'AES.",
       "source": {
-        "nom": "APS",
-        "url": "https://aps.sn/le-renforcement-de-la-cooperation-au-menu-des-echanges-entre-les-president-faye-et-ouattara-a-abidjan/"
-      }
-    },
-    {
-      "id": "c2",
-      "titre": "Cacao : ultimatum expiré, 28 000 tonnes toujours en stock",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Politique",
-      "criticite": 4,
-      "tendance": "hausse",
-      "date": "2026-12-21",
-      "resume": "Le SYNAVICI et la FOPCC menaçaient de « prendre la rue » si le gouvernement ne réglait pas leurs demandes avant le 21 décembre. Ils réclament l'enlèvement de 28 000 tonnes encore stockées, valorisées à 44,8 milliards de FCFA, le paiement des planteurs et la suspension des dirigeants de l'OIA café-cacao. Ahoua Don Mello soutient leur mobilisation.",
-      "analyse": "Aucune réponse publique ni manifestation n'a été rapportée dans les sources lues ce soir. L'entrée d'un opposant dans le dossier lui donne une couleur politique qu'il n'avait pas.",
-      "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/21/cote-divoire/politique/cote-divoire-crise-dans-la-filiere-cacao-don-mello-apporte-son-soutien-aux-producteurs-pour-leur-mobilisation-pacifique_203906.html"
-      }
-    },
-    {
-      "id": "c3",
-      "titre": "Le cacao se maintient autour de 5 730 dollars la tonne",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-23",
-      "resume": "Le cacao cote 5 730,98 dollars la tonne, en repli de 0,37 % sur la journée et en hausse de 5,87 % sur un mois. Il avait touché 5 761 dollars le 21 décembre, son plus haut depuis octobre. StoneX prévoit un déficit mondial de 64 000 tonnes en 2026-2027.",
-      "analyse": "Des cours fermes donnent au CCC une marge pour solder le stock invendu. C'est l'argument le plus simple à opposer aux planteurs, encore faut-il un calendrier.",
-      "source": {
-        "nom": "Trading Economics",
-        "url": "https://tradingeconomics.com/commodity/cocoa"
+        "nom": "Linfodrome",
+        "url": "https://www.linfodrome.com/politique/129167-programme-fmi-senegal-diomaye-faye-remercie-ouattara-pour-le-coup-de-pouce-d-abidjan"
       }
     },
     {
       "id": "c4",
+      "titre": "Un député RHDP dépose une proposition de loi criminalisant l'homosexualité",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Politique",
+      "criticite": 2,
+      "tendance": "hausse",
+      "date": "2026-12-23",
+      "resume": "Le député RHDP Tiboué Tchin Michel a déposé le 22 décembre à l'Assemblée nationale une proposition de loi pour criminaliser l'homosexualité et sa promotion. Le texte arrive une semaine après la déclaration du porte-parole du gouvernement, Amadou Coulibaly, selon laquelle l'homosexualité n'est pas pénalisée en Côte d'Ivoire. Les peines envisagées ne sont pas connues.",
+      "analyse": "Le texte vient du parti au pouvoir et met le gouvernement en porte-à-faux. Son examen exposerait le pays à des réactions de partenaires occidentaux et de bailleurs.",
+      "source": {
+        "nom": "Afrique sur 7",
+        "url": "https://www.afrique-sur7.fr/criminalisation-homosexualite-cote-divoire-tiboue-tchin-michel"
+      }
+    },
+    {
+      "id": "c5",
+      "titre": "La BAD lance en Côte d'Ivoire son premier projet d'adaptation certifiée dans le cacao",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 1,
+      "tendance": "hausse",
+      "date": "2026-12-24",
+      "resume": "Selon un communiqué de la BAD du 21 décembre, le « Cocoa Livelihood Resilience project » est la première activité enregistrée au titre de son Mécanisme des bénéfices de l'adaptation. Piloté par le FIRCA, il cible les zones de Soubré et Vavoua. Aucun montant n'a été communiqué.",
+      "analyse": "Le mécanisme doit attirer des fonds publics et privés vers les petits planteurs. Utile à terme, il ne règle pas la crise de trésorerie actuelle de la filière.",
+      "source": {
+        "nom": "Africa News Agency",
+        "url": "https://africa-news-agency.com/cote-divoire-la-bad-lance-son-premier-projet-dadaptation-certifiee-dans-le-cacao/"
+      }
+    },
+    {
+      "id": "c6",
       "titre": "Opération « Mirador 2026 » : forces déployées jusqu'au 4 janvier",
       "zone": "Côte d'Ivoire",
       "domaine": "Sécurité",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-23",
-      "resume": "Les FACI, la Gendarmerie et la Police nationales mènent depuis le 18 décembre une opération conjointe de sécurisation sur tout le territoire, jusqu'au 4 janvier 2027. Patrouilles de jour et de nuit dans les villes, sur les axes interurbains, les lieux de culte et les sites stratégiques.",
-      "analyse": "Le dispositif couvre les fêtes et une éventuelle mobilisation de planteurs. Les effectifs engagés ne sont pas publiés.",
+      "resume": "Les FACI, la Gendarmerie et la Police nationales mènent depuis le 18 décembre une opération conjointe de sécurisation sur tout le territoire, jusqu'au 4 janvier 2027. Le dispositif couvre les villes, les axes interurbains, les lieux de culte et les sites stratégiques, de jour comme de nuit.",
+      "analyse": "Le dispositif est en place pour le réveillon. Aucun bilan d'étape n'a été publié et les effectifs engagés restent inconnus.",
       "source": {
         "nom": "Abidjan.net",
         "url": "https://news.abidjan.net/articles/750546/cote-divoire-loperation-mirador-2026-deployee-sur-toute-letendue-du-territoire-jusquau-04-janvier-prochain-pour-securiser-les-fetes-de-fin-dannee"
       }
-    },
-    {
-      "id": "c5",
-      "titre": "Budget 2027 de 18 466 milliards : le stock cacao en pèse 0,24 %",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 2,
-      "tendance": "stable",
-      "date": "2026-12-21",
-      "resume": "Le budget 2027, adopté par le Sénat, est arrêté à 18 466 milliards de FCFA. Les organisations de planteurs font valoir que le rachat du stock restant, 44,8 milliards, représente moins d'un quart de 1 % de cette enveloppe. Le détail des arbitrages, notamment sur la subvention carburant, n'est pas connu.",
-      "analyse": "L'argument est habile et sera repris. Le budget a par ailleurs été construit avant la poussée du Brent de décembre.",
-      "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/21/cote-divoire/politique/cote-divoire-crise-dans-la-filiere-cacao-don-mello-apporte-son-soutien-aux-producteurs-pour-leur-mobilisation-pacifique_203906.html"
-      }
-    },
-    {
-      "id": "c6",
-      "titre": "Électricité : 7 869 MW de capacité visés d'ici 2030",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 1,
-      "tendance": "hausse",
-      "date": "2026-12-23",
-      "resume": "La Côte d'Ivoire vise une capacité de production électrique de 7 869 MW à l'horizon 2030. L'information figure dans les titres du journal ouest-africain d'Africa24. Le plan détaillé n'a pas été lu.",
-      "analyse": "L'objectif conforte le rôle d'exportateur régional d'électricité. Sa réalisation dépend du gaz domestique et des financements, deux points sensibles en 2027.",
-      "source": {
-        "nom": "Africa24",
-        "url": "https://africa24tv.com/le-journal-de-lafrique-de-louest-du-mercredi-23-decembre-2026/"
-      }
     }
   ],
-  "synthese": "La journée se termine sur deux décisions qui comptent pour Abidjan. À Ouagadougou, l'AES a adopté trois protocoles, dont un sur la coopération transfrontalière, et créé un cadre de négociation avec la CEDEAO. Abdourahamane Tiani en prend la présidence pour un an. Le même jour, Alassane Ouattara recevait Bassirou Diomaye Faye, président en exercice de la CEDEAO, pour parler de l'organisation régionale et de l'UEMOA. Dans le Golfe, Donald Trump écarte une frappe immédiate sur l'Iran, mais sept pétroliers ont été attaqués au large de l'Irak et des tirs houthis ont visé Riyad. Le Brent reste autour de 93 dollars. En Ukraine, la trêve de Noël commence cette nuit. Au Nigeria, l'INEC exclut tout report du scrutin du 16 janvier. En Côte d'Ivoire, l'ultimatum des planteurs a expiré sans réponse publique connue, alors que le cacao tient à 5 730 dollars. Pour le pays, la séquence ouvre une fenêtre de dialogue avec le Sahel et laisse ouverte la question sociale du cacao.",
+  "synthese": "La nuit a apporté un peu de calme, sans rien régler. La trêve de Noël semble tenir en Ukraine après une journée de frappes qui a fait au moins 16 morts. Le Brent a perdu 3,5 % et clôturé à 90,65 dollars, Donald Trump n'envisageant pas d'action immédiate contre l'Iran. Le répit reste fragile : trois pétroliers ont été frappés devant Bassora et les Houthis revendiquent des attaques sur Jazan, Uthmaniyah et Riyad. Washington et Pékin prolongent leur trêve commerciale, mais la Chine étudie de nouvelles restrictions sur les terres rares. Au Sahel, Abdourahamane Tiani prend la présidence de l'AES en accusant la France de « mercenariat ». En Côte d'Ivoire, la crise du cacao franchit un cap : deux groupements d'exportateurs quittent l'OIA, alors que les arrivées aux ports reculent de 38 % sur un an et que Londres touche un plus haut de trois mois et demi. L'enjeu immédiat pour le pays est la gouvernance de la filière.",
   "analyse_strategique": [
-    "Sahel et CEDEAO. L'AES ne parle plus seulement de rupture : elle institue un cadre de négociation et un protocole transfrontalier. C'est une ouverture, mais sous une présidence nigérienne en conflit avec Abuja sur les expulsions. La visite de Diomaye Faye à Abidjan, le même jour, permet de caler une ligne commune avant les premières discussions. La Côte d'Ivoire a intérêt à faire inscrire les corridors routiers et le transit des marchandises en tête de l'agenda.",
-    "Énergie et finances publiques. Le discours américain se calme, la mer non. Sept pétroliers touchés au large de l'Irak et des tirs sur Riyad suffisent à maintenir le Brent au-dessus de 90 dollars. Le budget 2027 de 18 466 milliards a été bâti avant cette poussée. La subvention carburant du premier trimestre doit être recalculée sur une fourchette de 90 à 100 dollars, avec un scénario de rupture si les installations saoudiennes sont touchées.",
-    "Cacao et climat social. Les cours restent fermes et donnent au CCC les moyens d'écouler les 28 000 tonnes encore stockées. Les planteurs ont trouvé un argument simple : 44,8 milliards, c'est 0,24 % du budget. Le soutien d'Ahoua Don Mello politise le dossier. Sans annonce rapide d'un calendrier de paiement, une mobilisation pendant les fêtes reste possible, même avec le dispositif Mirador en place."
+    "Cacao et gouvernance. Le départ du GNI et du C.UCOOPEXCI change la nature de la crise. Elle n'oppose plus seulement des planteurs à l'administration : les exportateurs eux-mêmes contestent la gestion du stock 2025-2026 et l'attribution des quotas. Si le GEPEX suit, l'OIA ne représentera plus grand monde. Le marché offre pourtant une fenêtre, avec des arrivées en baisse et Londres au plus haut depuis trois mois et demi. Il faut d'abord une décision sur la gouvernance, puis un calendrier de paiement.",
+    "Sahel et diplomatie régionale. La présidence nigérienne de l'AES démarre sur une charge contre Paris et une demande de session au Conseil de sécurité. Le cadre de négociation avec la CEDEAO existe, mais sans mandat publié, et l'expulsion des Mahamid tend les relations avec Abuja. Abidjan sort renforcée de la visite de Diomaye Faye et du programme FMI sénégalais. Ce crédit peut servir à ramener la discussion sur les corridors et le transit, le terrain concret où les intérêts se rejoignent.",
+    "Énergie et commerce mondial. La baisse du Brent à 90,65 dollars tient à une déclaration de Donald Trump. Sur l'eau, rien n'a changé : trois pétroliers touchés devant Bassora et des cibles énergétiques saoudiennes revendiquées par les Houthis. La prolongation de la trêve sino-américaine soutient la demande de matières premières, mais le dossier des terres rares peut la remettre en cause. Pour la subvention carburant, la fourchette de 90 à 100 dollars reste la bonne base de travail."
   ],
   "signaux_faibles": [
     {
-      "titre": "Un canal de négociation AES-CEDEAO",
-      "description": "Le cadre institué à Ouagadougou prolonge le processus de Dakar. Son mandat et sa composition ne sont pas encore publiés.",
+      "titre": "Les exportateurs quittent l'interprofession cacao",
+      "description": "Un retrait du GEPEX après le GNI et le C.UCOOPEXCI laisserait l'OIA sans ses principaux acteurs commerciaux.",
+      "intensite": 4,
+      "horizon": "Semaines",
+      "zone": "Côte d'Ivoire"
+    },
+    {
+      "titre": "Rhétorique anti-française de la présidence AES",
+      "description": "Tiani demande une session du Conseil de sécurité sur le rôle de la France au Sahel. Le ton peut durcir les discussions avec la CEDEAO.",
       "intensite": 3,
       "horizon": "Mois",
       "zone": "Afrique"
     },
     {
-      "titre": "Irak, nouveau front maritime",
-      "description": "Les attaques de pétroliers près de Bassora suivent la dissolution de brigades des Kataëb Hezbollah. Bagdad négocie directement avec Téhéran via Hadi al-Amiri.",
+      "titre": "Les terres rares comme arme commerciale",
+      "description": "Pékin étudie une interdiction totale d'exportation en réponse à la loi américaine sur les puces.",
       "intensite": 3,
-      "horizon": "Semaines",
+      "horizon": "Mois",
       "zone": "International"
     },
     {
-      "titre": "Politisation de la crise du cacao",
-      "description": "L'appui public d'Ahoua Don Mello aux planteurs déplace le conflit du terrain technique vers le terrain politique.",
-      "intensite": 3,
-      "horizon": "Semaines",
+      "titre": "Débat pénal sur l'homosexualité",
+      "description": "Une proposition de loi venue du parti au pouvoir contredit la ligne du porte-parole du gouvernement.",
+      "intensite": 2,
+      "horizon": "Mois",
       "zone": "Côte d'Ivoire"
     },
     {
-      "titre": "Débat sur les mandats en Zambie",
-      "description": "Un pays d'alternance ouvre la porte à un troisième mandat. Le précédent peut nourrir des débats similaires ailleurs.",
-      "intensite": 2,
-      "horizon": "Année",
-      "zone": "Afrique"
-    },
-    {
-      "titre": "Contestation du calendrier électoral nigérian",
-      "description": "L'ADC dénonce les retards de l'INEC sur le fichier et le recrutement. Le terrain d'une contestation post-électorale se prépare.",
+      "titre": "Échéance du 31 décembre pour les Mahamid",
+      "description": "Les chiffres de départs vont de 14 000 à 21 000 selon les sources. Une vague d'arrivées tardives reste possible au Nigeria et au Tchad.",
       "intensite": 3,
       "horizon": "Semaines",
       "zone": "Afrique"
@@ -309,361 +354,190 @@
   ],
   "risques": [
     {
-      "intitule": "Brent au-dessus de 95 dollars si les attaques sur les pétroliers et les sites saoudiens se poursuivent",
+      "intitule": "Frappes réussies sur des sites énergétiques saoudiens et rebond du Brent au-dessus de 95 dollars",
       "probabilite": 3,
       "impact": 4,
       "zone": "International"
     },
     {
-      "intitule": "Rupture de la trêve de Noël et nouvelle vague de frappes en Ukraine",
+      "intitule": "Violations de la trêve de Noël et reprise des frappes massives en Ukraine",
       "probabilite": 3,
       "impact": 2,
       "zone": "International"
     },
     {
-      "intitule": "Blocage du cadre AES-CEDEAO par le différend Niger-Nigeria",
-      "probabilite": 3,
+      "intitule": "Escalade sino-américaine sur les terres rares",
+      "probabilite": 2,
       "impact": 3,
-      "zone": "Afrique"
+      "zone": "International"
     },
     {
-      "intitule": "Contestation post-électorale au Nigeria après le 16 janvier",
+      "intitule": "Violences électorales dans le Nord-Ouest nigérian avant le 16 janvier",
       "probabilite": 3,
       "impact": 4,
       "zone": "Afrique"
     },
     {
-      "intitule": "Extension régionale d'Ebola depuis l'est de la RDC",
+      "intitule": "Durcissement AES-France qui gèle le cadre de négociation avec la CEDEAO",
+      "probabilite": 3,
+      "impact": 3,
+      "zone": "Afrique"
+    },
+    {
+      "intitule": "Extension régionale d'Ebola par un voyageur venu de RDC",
       "probabilite": 2,
       "impact": 4,
       "zone": "Afrique"
     },
     {
-      "intitule": "Mobilisation de planteurs de cacao pendant les fêtes",
+      "intitule": "Paralysie de l'OIA Café-Cacao et blocage de la commercialisation",
       "probabilite": 3,
       "impact": 4,
-      "zone": "Côte d'Ivoire"
-    },
-    {
-      "intitule": "Dérapage de la subvention carburant par rapport au budget 2027",
-      "probabilite": 3,
-      "impact": 3,
       "zone": "Côte d'Ivoire"
     }
   ],
   "opportunites": [
     {
-      "intitule": "Peser sur l'agenda AES-CEDEAO",
-      "description": "Faire inscrire les corridors, le transit et la sécurité frontalière parmi les premiers points du nouveau cadre de négociation.",
+      "intitule": "Refonder la gouvernance de l'OIA",
+      "description": "Le départ des exportateurs donne l'occasion de revoir les règles d'attribution des quotas et la représentation des acteurs.",
       "horizon": "Trimestre"
     },
     {
-      "intitule": "Axe Abidjan-Dakar",
-      "description": "La présidence sénégalaise de la CEDEAO et l'accord avec le FMI offrent un partenaire stable pour coordonner les positions régionales.",
+      "intitule": "Capital politique auprès de Dakar",
+      "description": "Le soutien au programme FMI sénégalais place Abidjan en position de médiateur au sein de l'UEMOA.",
       "horizon": "Trimestre"
     },
     {
-      "intitule": "Recettes cacao soutenues",
-      "description": "Des cours au-dessus de 5 700 dollars donnent de quoi écouler le stock invendu et régler une partie des arriérés.",
-      "horizon": "Trimestre"
+      "intitule": "Coordination maritime avec Accra",
+      "description": "L'arrivée de deux patrouilleurs ghanéens d'ici 30 à 38 mois ouvre la voie à des patrouilles conjointes dans le golfe de Guinée.",
+      "horizon": "Année"
     },
     {
-      "intitule": "Exportations d'électricité",
-      "description": "L'objectif de 7 869 MW en 2030 renforce la position ivoirienne sur le marché régional de l'électricité, y compris vers le Sahel.",
+      "intitule": "Financement climat pour les planteurs",
+      "description": "Le mécanisme de la BAD lancé à Soubré et Vavoua peut être étendu à d'autres bassins de production.",
       "horizon": "Année"
     }
   ],
   "recommandations": [
-    "Obtenir le texte intégral du communiqué de l'AES et analyser le protocole transfrontalier, article par article, sous l'angle des corridors ivoiriens.",
-    "Proposer à Dakar une position commune sur le mandat du cadre de négociation AES-CEDEAO avant sa première réunion.",
-    "Annoncer avant le 31 décembre un calendrier d'enlèvement des 28 000 tonnes et de paiement des planteurs.",
-    "Recalculer la subvention carburant du premier trimestre sur un Brent de 90 à 100 dollars, avec un scénario de rupture saoudienne.",
-    "Maintenir le contrôle sanitaire des voyageurs en provenance de l'est de la RDC pendant les fêtes."
+    "Réunir avant le 31 décembre l'OIA, le GNI, le C.UCOOPEXCI et le GEPEX, et publier les critères d'attribution des quotas.",
+    "Profiter des cours de Londres pour écouler en priorité le stock 2025-2026 encore bloqué.",
+    "Répondre aux propos de Tiani avec mesure, en ramenant l'échange sur les corridors et le transit.",
+    "Garder la subvention carburant du premier trimestre calée sur un Brent de 90 à 100 dollars, sans la réviser après la seule séance du 23 décembre.",
+    "Suivre chaque semaine les arrivées de cacao aux ports pour ajuster les prévisions de recettes de la campagne."
   ],
   "angles_morts": [
-    "Le communiqué final de l'AES n'a pas pu être lu en entier : le PDF publié est un scan illisible. Le contenu des protocoles vient de résumés de presse.",
-    "Le Brent à 92,92 dollars provient d'un bandeau de cours non daté sur OilPrice.com, relevé ce 23 décembre. Aucune clôture n'a pu être vérifiée.",
-    "Aucune source lue ne rapporte ce qui s'est passé sur le terrain après l'ultimatum des planteurs du 21 décembre. L'absence de mobilisation n'est pas confirmée.",
-    "Le bilan Ebola date du 21 décembre. Les éléments sur l'AES et la brigade antiterroriste dans l'entretien Ouattara-Faye ne viennent que d'une source sénégalaise sans attribution."
+    "Le recul de 38 % des arrivées ivoiriennes vient d'un article Barchart lu en résumé. La période de référence n'est pas précisée et le chiffre n'a pas été recoupé avec les données des exportateurs.",
+    "Les attaques houthies sur Jazan, Uthmaniyah et Riyad sont des revendications. Aucun bilan indépendant des dégâts n'a été lu.",
+    "Le bilan des frappes russes avant la trêve varie : au moins 16 morts selon la BBC, au moins 20 selon le titre d'une dépêche Reuters qui n'a pas pu être lue en entier.",
+    "Le nombre de Mahamid partis du Niger diffère : près de 14 000 vers le Tchad et le Nigeria selon allAfrica, environ 21 000 arrivés au Nigeria selon la BBC le 22 décembre."
   ],
   "indicateurs": [
     {
       "libelle": "Brent",
-      "valeur": "92,92",
-      "unite": "$/baril, moins 1,04 % en séance, cours indicatif",
+      "valeur": "90,65",
+      "unite": "$/baril, moins 3,46 % à la clôture",
       "variation": "baisse",
-      "source": "OilPrice.com, 23 déc."
+      "source": "Reuters via Business Standard, 23 déc."
     },
     {
       "libelle": "Cacao",
-      "valeur": "5 730,98",
-      "unite": "$/t, moins 0,37 % sur la journée, plus 5,87 % sur un mois",
-      "variation": "stable",
-      "source": "Trading Economics, 23 déc."
-    },
-    {
-      "libelle": "Pétroliers attaqués au large de l'Irak",
-      "valeur": "7",
-      "unite": "navires au moins, tous des pétroliers",
+      "valeur": "5 743,56",
+      "unite": "$/t, plus 0,24 % sur la journée, plus 6,11 % sur un mois",
       "variation": "hausse",
-      "source": "The Jerusalem Post, 23 déc."
+      "source": "Trading Economics, 24 déc."
     },
     {
-      "libelle": "Stock de cacao invendu",
-      "valeur": "28 000",
-      "unite": "tonnes, valorisées à 44,8 milliards de FCFA",
-      "variation": "stable",
-      "source": "KOACI, 21 déc."
+      "libelle": "Arrivées de cacao aux ports ivoiriens",
+      "valeur": "-38",
+      "unite": "% sur un an, période non précisée",
+      "variation": "baisse",
+      "source": "Barchart via Nasdaq, 23 déc."
+    },
+    {
+      "libelle": "Pétroliers frappés devant Bassora",
+      "valeur": "3",
+      "unite": "navires en une journée, sans victime",
+      "variation": "hausse",
+      "source": "Reuters via Business Standard, 23 déc."
     }
   ],
   "sources_balayees": [
-    "Gulf News",
-    "The Jerusalem Post",
-    "OilPrice.com",
-    "Energy Connects",
-    "Reuters via Yahoo News",
-    "Minute.bf",
-    "Linfodrome",
-    "Panorama Papers",
-    "Burkina24",
-    "APS",
-    "PressAfrik",
-    "Afreeque",
-    "Dakarposte",
-    "Dakaractu",
-    "Leadership",
-    "allAfrica",
-    "Vanguard",
-    "Africa24",
-    "Radio Okapi",
-    "TV5Monde",
-    "KOACI",
-    "Bénin Web TV",
-    "Zonebourse",
+    "Business Standard (Reuters)",
+    "Bloomberg",
+    "Reuters",
+    "BBC News",
+    "BBC News Pidgin",
+    "Kyiv Independent",
+    "Newsweek",
+    "CBC",
+    "PBS NewsHour",
+    "The Express Tribune",
+    "The Arab Weekly",
+    "US Muslims",
+    "Atlantic Council",
     "Abidjan.net",
-    "Trading Economics",
-    "BBC News"
+    "Linfodrome",
+    "KOACI",
+    "RFI",
+    "PressAfrik",
+    "Afrik.com",
+    "Afrique sur 7",
+    "Africa News Agency",
+    "APS (Algérie)",
+    "La Nouvelle Tribune",
+    "allAfrica",
+    "DW",
+    "Channels Television",
+    "Leadership",
+    "CP24",
+    "Nasdaq (Barchart)",
+    "Trading Economics"
   ],
   "historique": [
-    {
-      "date": "2026-12-09",
-      "creneau": "12h00",
-      "indice": 66
-    },
-    {
-      "date": "2026-12-09",
-      "creneau": "18h00",
-      "indice": 69
-    },
-    {
-      "date": "2026-12-10",
-      "creneau": "6h00",
-      "indice": 63
-    },
-    {
-      "date": "2026-12-10",
-      "creneau": "12h00",
-      "indice": 68
-    },
-    {
-      "date": "2026-12-10",
-      "creneau": "18h00",
-      "indice": 65
-    },
-    {
-      "date": "2026-12-11",
-      "creneau": "6h00",
-      "indice": 64
-    },
-    {
-      "date": "2026-12-11",
-      "creneau": "12h00",
-      "indice": 65
-    },
-    {
-      "date": "2026-12-11",
-      "creneau": "18h00",
-      "indice": 61
-    },
-    {
-      "date": "2026-12-12",
-      "creneau": "6h00",
-      "indice": 66
-    },
-    {
-      "date": "2026-12-12",
-      "creneau": "12h00",
-      "indice": 52
-    },
-    {
-      "date": "2026-12-12",
-      "creneau": "18h00",
-      "indice": 54
-    },
-    {
-      "date": "2026-12-13",
-      "creneau": "6h00",
-      "indice": 52
-    },
-    {
-      "date": "2026-12-13",
-      "creneau": "12h00",
-      "indice": 61
-    },
-    {
-      "date": "2026-12-13",
-      "creneau": "18h00",
-      "indice": 64
-    },
-    {
-      "date": "2026-12-14",
-      "creneau": "6h00",
-      "indice": 64
-    },
-    {
-      "date": "2026-12-14",
-      "creneau": "12h00",
-      "indice": 63
-    },
-    {
-      "date": "2026-12-14",
-      "creneau": "18h00",
-      "indice": 61
-    },
-    {
-      "date": "2026-12-15",
-      "creneau": "6h00",
-      "indice": 64
-    },
-    {
-      "date": "2026-12-15",
-      "creneau": "12h00",
-      "indice": 64
-    },
-    {
-      "date": "2026-12-15",
-      "creneau": "18h00",
-      "indice": 64
-    },
-    {
-      "date": "2026-12-16",
-      "creneau": "6h00",
-      "indice": 61
-    },
-    {
-      "date": "2026-12-16",
-      "creneau": "12h00",
-      "indice": 68
-    },
-    {
-      "date": "2026-12-16",
-      "creneau": "18h00",
-      "indice": 70
-    },
-    {
-      "date": "2026-12-17",
-      "creneau": "6h00",
-      "indice": 66
-    },
-    {
-      "date": "2026-12-17",
-      "creneau": "12h00",
-      "indice": 67
-    },
-    {
-      "date": "2026-12-17",
-      "creneau": "18h00",
-      "indice": 68
-    },
-    {
-      "date": "2026-12-18",
-      "creneau": "6h00",
-      "indice": 64
-    },
-    {
-      "date": "2026-12-18",
-      "creneau": "12h00",
-      "indice": 63
-    },
-    {
-      "date": "2026-12-18",
-      "creneau": "18h00",
-      "indice": 66
-    },
-    {
-      "date": "2026-12-19",
-      "creneau": "6h00",
-      "indice": 59
-    },
-    {
-      "date": "2026-12-19",
-      "creneau": "12h00",
-      "indice": 61
-    },
-    {
-      "date": "2026-12-19",
-      "creneau": "18h00",
-      "indice": 61
-    },
-    {
-      "date": "2026-12-20",
-      "creneau": "6h00",
-      "indice": 52
-    },
-    {
-      "date": "2026-12-20",
-      "creneau": "12h00",
-      "indice": 53
-    },
-    {
-      "date": "2026-12-20",
-      "creneau": "18h00",
-      "indice": 54
-    },
-    {
-      "date": "2026-12-21",
-      "creneau": "6h00",
-      "indice": 54
-    },
-    {
-      "date": "2026-12-21",
-      "creneau": "12h00",
-      "indice": 52
-    },
-    {
-      "date": "2026-12-21",
-      "creneau": "18h00",
-      "indice": 52
-    },
-    {
-      "date": "2026-12-22",
-      "creneau": "6h00",
-      "indice": 52
-    },
-    {
-      "date": "2026-12-22",
-      "creneau": "12h00",
-      "indice": 56
-    },
-    {
-      "date": "2026-12-22",
-      "creneau": "18h00",
-      "indice": 56
-    },
-    {
-      "date": "2026-12-23",
-      "creneau": "6h00",
-      "indice": 58
-    },
-    {
-      "date": "2026-12-23",
-      "creneau": "12h00",
-      "indice": 60
-    },
-    {
-      "date": "2026-12-23",
-      "creneau": "18h00",
-      "indice": 63
-    }
+    {"date": "2026-12-09", "creneau": "12h00", "indice": 66},
+    {"date": "2026-12-09", "creneau": "18h00", "indice": 69},
+    {"date": "2026-12-10", "creneau": "6h00", "indice": 63},
+    {"date": "2026-12-10", "creneau": "12h00", "indice": 68},
+    {"date": "2026-12-10", "creneau": "18h00", "indice": 65},
+    {"date": "2026-12-11", "creneau": "6h00", "indice": 64},
+    {"date": "2026-12-11", "creneau": "12h00", "indice": 65},
+    {"date": "2026-12-11", "creneau": "18h00", "indice": 61},
+    {"date": "2026-12-12", "creneau": "6h00", "indice": 66},
+    {"date": "2026-12-12", "creneau": "12h00", "indice": 52},
+    {"date": "2026-12-12", "creneau": "18h00", "indice": 54},
+    {"date": "2026-12-13", "creneau": "6h00", "indice": 52},
+    {"date": "2026-12-13", "creneau": "12h00", "indice": 61},
+    {"date": "2026-12-13", "creneau": "18h00", "indice": 64},
+    {"date": "2026-12-14", "creneau": "6h00", "indice": 64},
+    {"date": "2026-12-14", "creneau": "12h00", "indice": 63},
+    {"date": "2026-12-14", "creneau": "18h00", "indice": 61},
+    {"date": "2026-12-15", "creneau": "6h00", "indice": 64},
+    {"date": "2026-12-15", "creneau": "12h00", "indice": 64},
+    {"date": "2026-12-15", "creneau": "18h00", "indice": 64},
+    {"date": "2026-12-16", "creneau": "6h00", "indice": 61},
+    {"date": "2026-12-16", "creneau": "12h00", "indice": 68},
+    {"date": "2026-12-16", "creneau": "18h00", "indice": 70},
+    {"date": "2026-12-17", "creneau": "6h00", "indice": 66},
+    {"date": "2026-12-17", "creneau": "12h00", "indice": 67},
+    {"date": "2026-12-17", "creneau": "18h00", "indice": 68},
+    {"date": "2026-12-18", "creneau": "6h00", "indice": 64},
+    {"date": "2026-12-18", "creneau": "12h00", "indice": 63},
+    {"date": "2026-12-18", "creneau": "18h00", "indice": 66},
+    {"date": "2026-12-19", "creneau": "6h00", "indice": 59},
+    {"date": "2026-12-19", "creneau": "12h00", "indice": 61},
+    {"date": "2026-12-19", "creneau": "18h00", "indice": 61},
+    {"date": "2026-12-20", "creneau": "6h00", "indice": 52},
+    {"date": "2026-12-20", "creneau": "12h00", "indice": 53},
+    {"date": "2026-12-20", "creneau": "18h00", "indice": 54},
+    {"date": "2026-12-21", "creneau": "6h00", "indice": 54},
+    {"date": "2026-12-21", "creneau": "12h00", "indice": 52},
+    {"date": "2026-12-21", "creneau": "18h00", "indice": 52},
+    {"date": "2026-12-22", "creneau": "6h00", "indice": 52},
+    {"date": "2026-12-22", "creneau": "12h00", "indice": 56},
+    {"date": "2026-12-22", "creneau": "18h00", "indice": 56},
+    {"date": "2026-12-23", "creneau": "6h00", "indice": 58},
+    {"date": "2026-12-23", "creneau": "12h00", "indice": 60},
+    {"date": "2026-12-23", "creneau": "18h00", "indice": 63},
+    {"date": "2026-12-24", "creneau": "6h00", "indice": 58}
   ]
 }
