@@ -2,361 +2,331 @@
   "version": 1,
   "edition": {
     "date": "2026-12-26",
-    "creneau": "12h00",
-    "genere_le": "2026-12-26T11:50:20Z",
-    "prochaine": "18h00",
-    "numero": "STG-VEILLE-2026-12-26-12"
+    "creneau": "18h00",
+    "genere_le": "2026-12-26T17:48:59Z",
+    "prochaine": "6h00",
+    "numero": "STG-VEILLE-2026-12-26-18"
   },
   "evenements": [
     {
       "id": "i1",
-      "titre": "Ormuz : l'armée iranienne annonce un nouveau pétrolier miné à l'est du détroit",
+      "titre": "Ormuz : l'Iran revendique trois pétroliers minés depuis vendredi soir",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-26",
-      "resume": "La marine de l'armée iranienne affirme qu'un troisième pétrolier a pris feu samedi après avoir heurté une mine à l'est du détroit d'Ormuz. Elle accuse le navire d'avoir ignoré les avertissements et pénétré une zone interdite. Aucun détail n'est donné sur le navire ni sur l'équipage. La veille, les Gardiens de la révolution revendiquaient déjà quatre pétroliers minés, ce que Washington avait démenti.",
-      "analyse": "Les annonces iraniennes se succèdent au rythme de plusieurs par jour, sans vérification indépendante. Pour les armateurs, cela suffit à maintenir des primes de risque élevées sur les cargaisons vers l'Afrique de l'Ouest.",
+      "resume": "La marine iranienne affirme qu'un pétrolier a pris feu samedi après avoir heurté une mine à l'est du détroit d'Ormuz. C'est, selon elle, le troisième navire touché depuis vendredi soir. Elle dit que le bâtiment était entré dans une zone interdite, sans donner son nom ni le sort de l'équipage.",
+      "analyse": "Les annonces se succèdent sans aucune vérification indépendante. Elles suffisent pourtant à garder les primes d'assurance au plus haut sur les cargaisons destinées à l'Afrique de l'Ouest.",
       "source": {
-        "nom": "Shafaq News",
-        "url": "https://shafaq.com/en/World/Third-oil-tanker-hit-by-mine-east-of-Hormuz"
+        "nom": "Anadolu",
+        "url": "https://www.aa.com.tr/en/middle-east/iran-says-another-oil-tanker-catches-fire-after-striking-mine-near-strait-of-hormuz/4171603"
       }
     },
     {
       "id": "i2",
-      "titre": "Kyiv frappée dès la fin de la trêve de Noël : un mort, 13 blessés",
+      "titre": "Ukraine : quatre morts et 25 blessés, l'énergie de Kyiv visée",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-26",
-      "resume": "Peu après l'expiration du cessez-le-feu de 48 heures entamé le 23 décembre, une frappe de missiles balistiques a touché une infrastructure publique de Kyiv. Le bilan est d'au moins un mort et 13 blessés. Des trêves sont encore prévues pour le Nouvel An et le Noël orthodoxe, mais Moscou a écarté toute prolongation.",
-      "analyse": "La trêve n'a pas ouvert de dynamique de négociation. Le conflit continue d'absorber l'attention et les budgets européens, ce qui réduit la marge disponible pour l'Afrique de l'Ouest.",
+      "resume": "Dès la fin de la trêve de Noël, la Russie a lancé des missiles Iskander-M, S-400 et KN-23 et 73 drones Shahed. L'armée de l'air ukrainienne en a abattu 56, mais aucun missile. Le bilan est d'au moins quatre morts et 25 blessés, dont un mort et 13 blessés à Kyiv, où l'énergie était la cible.",
+      "analyse": "Moscou reprend la campagne contre le réseau électrique en plein hiver. Les deux trêves annoncées pour le Nouvel An et le Noël orthodoxe ont peu de chances d'ouvrir une négociation.",
       "source": {
-        "nom": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+        "nom": "The Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
       }
     },
     {
       "id": "i3",
-      "titre": "La Finlande abat un missile de croisière russe chargé d'explosifs",
+      "titre": "Koweït : une milice irakienne pro-iranienne revendique une attaque contre une base américaine",
       "zone": "International",
-      "domaine": "Défense",
+      "domaine": "Sécurité",
       "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-25",
-      "resume": "Le président Alexander Stubb estime « très probable » que l'objet abattu le 23 décembre près de Pihtipudas était un missile russe Kh-101 armé. La violation de l'espace aérien a duré environ 35 minutes. Helsinki a convoqué l'ambassadeur russe et signale une nouvelle violation par un avion militaire vendredi soir. L'OTAN et l'Union européenne condamnent.",
-      "analyse": "C'est le premier missile russe abattu dans la zone nordique et balte depuis 2022. Le risque d'incident entre la Russie et un pays de l'OTAN monte d'un cran, avec un effet possible sur l'énergie et les taux.",
+      "resume": "Kataib Hezbollah affirme avoir frappé jeudi une base américaine au Koweït. Le ministère koweïtien des Affaires étrangères venait d'indiquer que des drones avaient été lancés depuis le territoire irakien. Une frappe américaine aurait tué quatre combattants iraniens dans le sud de l'Irak, et le Premier ministre Ali al-Zaidi peine à faire reculer la milice.",
+      "analyse": "Le conflit s'étend par les milices au-delà du détroit. Chaque nouveau front dans le Golfe pèse sur l'offre de brut et donc sur la facture énergétique ivoirienne.",
       "source": {
-        "nom": "DW",
-        "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962"
+        "nom": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/"
       }
     },
     {
       "id": "i4",
-      "titre": "Tanker touché au large de Jubail, Brent figé à 90,80 dollars",
+      "titre": "Les Gardiens de la révolution menacent les centres de données américains du Golfe",
       "zone": "International",
-      "domaine": "Économie",
+      "domaine": "Défense",
       "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-25",
-      "resume": "Le 25 décembre, un projectile non identifié a touché un pétrolier à 66 milles nautiques au nord-est de Jubail, en Arabie saoudite. L'incendie a été éteint et l'équipage est sain et sauf. Le marché était fermé pour Noël : le Brent reste à 90,80 dollars, sa clôture du 24 décembre. Les cotations reprennent le lundi 28 décembre.",
-      "analyse": "Les incidents de la semaine ne sont pas encore dans les prix. La reprise de lundi dira si le marché les intègre, avec un effet direct sur le coût de la subvention des carburants à Abidjan.",
+      "tendance": "hausse",
+      "date": "2026-12-26",
+      "resume": "Le général Hossein Mohebbi, porte-parole des Gardiens de la révolution, promet de réduire « en cendres » les infrastructures américaines d'intelligence artificielle si Washington reprend ses frappes. Donald Trump dit « y réfléchir », sans urgence. Le CSIS évalue à 2 500 milliards de dollars les investissements technologiques liés aux États-Unis aux Émirats, en Arabie saoudite et au Qatar.",
+      "analyse": "La guerre approche son dixième mois et ses cibles s'élargissent à l'économie numérique. Un Golfe moins sûr peut ralentir les capitaux qui en viennent vers l'Afrique de l'Ouest.",
       "source": {
-        "nom": "Global Oil Shock",
-        "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-jubail-ras-isa-25-december-2026/"
+        "nom": "The Hill",
+        "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/"
       }
     },
     {
       "id": "i5",
-      "titre": "Yémen : frappe sur le port pétrolier de Ras Isa, combats autour de Taïz",
+      "titre": "Puces électroniques : Pékin promet des représailles contre la loi américaine",
       "zone": "International",
-      "domaine": "Sécurité",
+      "domaine": "Économie",
       "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-25",
-      "resume": "Une frappe aérienne a touché un navire qui déchargeait du carburant à Ras Isa. Les médias houthis font état de deux morts et dix blessés et accusent Riyad. La coalition dit avoir répondu à une menace de drones sur la capitale saoudienne. Autour de Taïz, les Houthis revendiquent la prise du Jabal Sabr et plus de 4 000 familles ont fui.",
-      "analyse": "Le front de la mer Rouge se rouvre en parallèle de celui d'Ormuz. Les deux routes du pétrole et du fret vers l'Europe et l'Afrique sont désormais exposées en même temps.",
+      "date": "2026-12-26",
+      "resume": "Le Congrès a adopté une loi qui durcit les licences et le suivi des exportations de puces, et Donald Trump a dit qu'il la signerait. Le ministère chinois du Commerce dénonce une atteinte au commerce mondial et annonce des contre-mesures. L'Union européenne et le Japon s'inquiètent pour leurs entreprises qui vendent à la Chine.",
+      "analyse": "Une escalade commerciale entre Washington et Pékin renchérirait les équipements numériques importés. Elle obligerait aussi les pays africains à arbitrer plus souvent entre leurs deux partenaires.",
       "source": {
-        "nom": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+        "nom": "Capital FM (BBC)",
+        "url": "https://capitalfm.africa/china-warns-of-global-economic-chaos-over-us-chip-law/"
       }
     },
     {
       "id": "i6",
-      "titre": "Taïwan conteste les opérations maritimes chinoises à l'est de l'île",
+      "titre": "Cuba : un navire de guerre américain près des côtes, Washington étudie des options militaires",
       "zone": "International",
       "domaine": "Relations internationales",
       "criticite": 3,
-      "tendance": "stable",
-      "date": "2026-12-25",
-      "resume": "Les garde-côtes taïwanais affirment que la Chine n'a aucun droit sur les eaux à l'est de l'île et qualifient son « opération spéciale de police maritime » de violation du droit international. Ils ont repéré trois navires gouvernementaux partis de Xiamen, accompagnés du garde-côte 2102. C'est la deuxième opération de ce type depuis juin.",
-      "analyse": "Pékin installe une présence administrative plutôt que militaire, ce qui rend la riposte plus difficile. Une crise dans le détroit pèserait sur le fret asiatique dont dépendent les importations ivoiriennes.",
-      "source": {
-        "nom": "Taipei Times",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870062"
-      }
-    },
-    {
-      "id": "i7",
-      "titre": "Israël : le Premier ministre Gadi Eisenkot renoue avec les démocrates américains",
-      "zone": "International",
-      "domaine": "Relations internationales",
-      "criticite": 2,
-      "tendance": "stable",
+      "tendance": "hausse",
       "date": "2026-12-26",
-      "resume": "Le nouveau Premier ministre israélien s'est entretenu le 24 décembre avec Chuck Schumer et Hakeem Jeffries. Les échanges ont porté sur la situation humanitaire à Gaza, le démantèlement du Hamas et les violences de colons en Cisjordanie. Gadi Eisenkot avait rencontré Donald Trump en Floride plus tôt dans la semaine, surtout sur l'Iran.",
-      "analyse": "Israël cherche à sortir d'un soutien américain réduit au seul camp républicain. Le dossier iranien reste au centre, ce qui ne laisse pas entrevoir de détente rapide dans le Golfe.",
+      "resume": "L'USS Hershel « Woody » Williams a été repéré jeudi au large de l'est de Cuba. La Maison-Blanche et le Pentagone examineraient des options militaires, après un blocus pétrolier qui aggrave les pénuries et les coupures d'électricité sur l'île. La Havane dénonce une menace croissante.",
+      "analyse": "Washington pourrait ouvrir un second front pendant que le dossier iranien reste ouvert. Cela disperserait encore l'attention américaine, déjà faible sur l'Afrique de l'Ouest.",
       "source": {
-        "nom": "Benzinga",
-        "url": "https://www.benzinga.com/news/politics/26/12/64441467/gadi-eisenkot-israel-gaza-trump"
+        "nom": "China Daily Asia",
+        "url": "https://www.chinadailyasia.com/article/644832"
       }
     },
     {
       "id": "a1",
-      "titre": "Tchad : 56 soldats tués par Boko Haram dans la région du lac",
+      "titre": "L'AES adopte un cadre de négociation avec la CEDEAO",
       "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 4,
-      "tendance": "hausse",
-      "date": "2026-12-26",
-      "resume": "Le 24 décembre, Boko Haram a attaqué une patrouille tchadienne à la frontière avec le Niger. L'armée annonce 56 morts et 145 blessés, dont trois graves, et affirme avoir tué plus de 200 jihadistes, dont quatre hauts responsables. Emmanuel Macron a condamné l'attaque. Paris et N'Djamena ont relancé leur coopération militaire cet automne.",
-      "analyse": "C'est l'une des attaques les plus lourdes contre l'armée tchadienne depuis 2024. Le bassin du lac Tchad redevient un foyer actif, au moment où le Niger expulse des milliers de personnes vers le Nigeria.",
+      "domaine": "Relations internationales",
+      "criticite": 3,
+      "tendance": "baisse",
+      "date": "2026-12-25",
+      "resume": "Réunis à Ouagadougou, le Mali, le Burkina Faso et le Niger ont adopté un cadre commun pour négocier avec la CEDEAO, après des discussions ouvertes en octobre. Ce n'est pas un retour dans l'organisation. Le sommet a aussi adopté des protocoles sur la coopération transfrontalière, la sécurité intérieure et une banque d'investissement commune.",
+      "analyse": "C'est le premier signal de détente formelle depuis le départ des trois pays. Pour Abidjan, l'enjeu porte sur les corridors commerciaux vers le nord et la coopération aux frontières.",
       "source": {
-        "nom": "Le Monde",
-        "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
+        "nom": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/25/niger-mali-burkina-faso-adopt-framework-for-talks-to-rejoin-ecowas/"
       }
     },
     {
       "id": "a2",
-      "titre": "Soudan : Khartoum accuse l'Éthiopie de « déclaration de guerre » via les FSR",
+      "titre": "Tchad : 56 soldats tués par Boko Haram dans la région du lac",
+      "zone": "Afrique",
+      "domaine": "Sécurité",
+      "criticite": 4,
+      "tendance": "stable",
+      "date": "2026-12-26",
+      "resume": "Le 24 décembre, Boko Haram a attaqué une patrouille de l'armée tchadienne dans la région du lac. L'armée annonce 56 morts et 145 blessés dans ses rangs et affirme avoir tué plus de 200 jihadistes. La Turquie et la France ont condamné l'attaque.",
+      "analyse": "Le bassin du lac Tchad redevient un foyer actif, deux ans après le départ des forces françaises. Les bilans restent ceux de l'armée tchadienne.",
+      "source": {
+        "nom": "Jeune Afrique",
+        "url": "https://www.jeuneafrique.com/1874113/politique/tchad-56-soldats-tues-dans-des-combats-contre-boko-haram/"
+      }
+    },
+    {
+      "id": "a3",
+      "titre": "Soudan : l'Égypte accuse l'Éthiopie de préparer une agression",
       "zone": "Afrique",
       "domaine": "Relations internationales",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-26",
-      "resume": "Le ministre soudanais des Affaires étrangères, Mohieddin Salem, accuse l'Éthiopie d'agresser son pays à travers les Forces de soutien rapide, entrées depuis le territoire éthiopien. Il parle d'une « déclaration de guerre ». Addis-Abeba dément que ces attaques partent de son sol et appelle à un cessez-le-feu.",
-      "analyse": "La guerre soudanaise menace de devenir un conflit entre États dans la Corne. Une telle extension disperserait encore l'attention de l'Union africaine, déjà faible sur le Sahel.",
+      "resume": "Le Caire promet de défendre l'intégrité territoriale du Soudan et accuse Addis-Abeba de préparer une agression contre son voisin. Cette prise de position suit les déclarations de Khartoum, qui parle de « déclaration de guerre » après des incursions des FSR depuis l'Éthiopie. Addis-Abeba dément et appelle à un cessez-le-feu.",
+      "analyse": "La guerre soudanaise se double désormais d'une rivalité ouverte entre l'Égypte et l'Éthiopie, sur fond de Nil. L'Union africaine aura encore moins de moyens à consacrer au Sahel.",
       "source": {
-        "nom": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+        "nom": "Anadolu",
+        "url": "https://aa.com.tr/en/africa/egypt-accuses-ethiopia-of-plotting-aggression-against-sudan/4172000"
       }
     },
     {
-      "id": "a3",
-      "titre": "Ebola en RDC : plus de 7 000 morts, le Nord-Kivu hors de contrôle",
+      "id": "a4",
+      "titre": "Ebola en RDC : 7 021 morts, plus de 130 attaques contre les soignants",
       "zone": "Afrique",
       "domaine": "Santé",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-26",
-      "resume": "Selon les données publiées samedi, l'épidémie a fait 7 021 morts pour près de 14 000 cas dans huit provinces, contre 6 635 morts et 13 278 cas le 15 décembre. Au Nord-Kivu, la létalité dépasse 60 % dans certaines zones comme Beni. Plus de 60 % des décès surviennent hors des centres de traitement. La souche Bundibugyo n'a ni vaccin ni traitement homologué.",
-      "analyse": "Le recul dans quatre provinces ne compense pas la dégradation au Nord-Kivu. Le Kenya vient d'être déclaré indemne, mais les retours de fin d'année gardent le risque d'importation ouvert.",
+      "resume": "L'épidémie a fait 7 021 morts pour 13 946 cas confirmés dans huit provinces. Plus de 130 attaques contre des structures de santé ont été recensées depuis mai dans l'est du pays. Quatre provinces n'ont signalé aucun nouveau cas depuis 42 jours. Le directeur général de l'OMS demande un cessez-le-feu pour laisser travailler les équipes.",
+      "analyse": "Le virus Bundibugyo n'a pas de vaccin homologué et la violence bloque la riposte. Les retours de fin d'année entretiennent le risque d'importation dans la région.",
       "source": {
-        "nom": "DW",
-        "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7000/a-80297642"
-      }
-    },
-    {
-      "id": "a4",
-      "titre": "Burkina Faso : une cinquantaine de civils tués près de Fada N'Gourma",
-      "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 4,
-      "tendance": "hausse",
-      "date": "2026-12-25",
-      "resume": "Le 21 décembre, une cinquantaine de personnes, en majorité des femmes et des enfants, ont été tuées par balle dans deux villages proches de Fada N'Gourma, selon des sources locales citées par RFI. La zone est dominée par le JNIM. Des rescapés disent avoir vu des militaires burkinabè ouvrir le feu.",
-      "analyse": "Si l'implication de l'armée se confirme, la défiance des populations de l'Est burkinabè va grandir, au profit du JNIM. Les départs vers le Togo, le Bénin et le nord ivoirien pourraient s'accélérer.",
-      "source": {
-        "nom": "Le Matin d'Algérie",
-        "url": "https://lematindalgerie.com/burkina-faso-des-dizaines-de-civils-tues-dans-des-villages-du-sud-est-du-pays/"
+        "nom": "PBS News (AP)",
+        "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
       }
     },
     {
       "id": "a5",
-      "titre": "Algérie au Niger : le chef d'état-major Chanegriha reçu à Niamey",
+      "titre": "Nigeria : 20 femmes tuées dans une deuxième bousculade à Bauchi",
       "zone": "Afrique",
-      "domaine": "Défense",
+      "domaine": "Sécurité",
       "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-25",
-      "resume": "Le général Saïd Chanegriha a entamé le 25 décembre une visite officielle au Niger, deux mois après le vote du Parlement algérien autorisant l'envoi d'unités de l'armée sur le sol nigérien. Il est accompagné du ministre des Hydrocarbures. Sonatrach a lancé en août un programme de quatre puits d'exploration sur le périmètre de Kafra.",
-      "analyse": "Alger devient un partenaire de sécurité de Niamey à côté de Moscou. L'AES gagne un soutien régional, ce qui affaiblit encore le levier de la CEDEAO sur la junte.",
+      "date": "2026-12-26",
+      "resume": "Au moins 20 femmes sont mortes samedi lors d'une distribution de vivres au siège du gouvernement de l'État de Bauchi, quand une grille a cédé sous la pression de la foule. C'est la deuxième bousculade de ce type en quelques jours, après celle de Calabar qui a fait 19 morts.",
+      "analyse": "Deux drames en trois jours disent l'ampleur de la crise alimentaire chez le premier voisin économique de la région. Un Nigeria sous tension sociale pèse sur les flux commerciaux et migratoires du golfe de Guinée.",
       "source": {
-        "nom": "Twala",
-        "url": "https://twala.info/fr/fil-actualite/said-chanegriha-niger-visite-anp/"
+        "nom": "AP",
+        "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
       }
     },
     {
       "id": "a6",
-      "titre": "Nigeria : 19 morts dans une bousculade lors d'une distribution de Noël",
+      "titre": "Burkina Faso : tuerie de Madéni, des hommes en tenue militaire mis en cause",
       "zone": "Afrique",
       "domaine": "Sécurité",
-      "criticite": 2,
-      "tendance": "stable",
-      "date": "2026-12-25",
-      "resume": "À Calabar, une foule rassemblée dans l'attente de vivres liés au sénateur Asuquo Ekpenyong a provoqué une bousculade : au moins 19 morts et 12 blessés. Aucune nourriture n'a finalement été distribuée. Amnesty International Nigeria demande une enquête et pointe la hausse de l'insécurité alimentaire.",
-      "analyse": "Le drame dit l'état social du premier marché de la région. Un Nigeria sous tension alimentaire pèse sur les flux commerciaux et migratoires du golfe de Guinée.",
-      "source": {
-        "nom": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
-      }
-    },
-    {
-      "id": "c1",
-      "titre": "PDCI-RDA : l'ordonnance de suspension s'applique malgré l'appel",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Politique",
       "criticite": 4,
       "tendance": "stable",
-      "date": "2026-12-25",
-      "resume": "Le tribunal de première instance d'Abidjan a suspendu le 24 décembre toutes les activités politiques conduites par Tidjane Thiam et sa direction. L'ordonnance est exécutoire immédiatement, même si le parti fait appel. Elle ne dissout pas le PDCI-RDA et ne touche pas aux mandats de ses élus. Les griefs portent sur la nationalité française de Tidjane Thiam et son ancienneté au bureau politique.",
-      "analyse": "Le principal parti d'opposition est gelé pour une durée inconnue. La lecture politique de la décision dépendra surtout de la vitesse de l'appel.",
+      "date": "2026-12-24",
+      "resume": "Au moins 30 civils, dont des femmes et des enfants, ont été tués le 21 décembre à Madéni, près de Fada N'Gourma, selon l'AFP. Les témoins décrivent des assaillants à moto en uniforme militaire. Certains accusent l'armée ou les VDP, d'autres des jihadistes déguisés. Une enquête militaire a été ouverte après des vidéos de mutilations attribuées à l'armée.",
+      "analyse": "Quel que soit l'auteur, l'Est burkinabè continue de se vider. La pression migratoire vers le Togo, le Bénin et le nord ivoirien ne faiblit pas.",
       "source": {
-        "nom": "Afrique sur 7",
-        "url": "https://www.afrique-sur7.fr/tidjane-thiam-pdci-direction-suspendue"
+        "nom": "Libération (AFP)",
+        "url": "https://www.liberation.fr/international/afrique/au-moins-30-personnes-tues-par-des-hommes-armes-non-identifies-dans-lest-du-burkina-faso-20261224_4437QCFNW5BP7JA5LR7ZPDNLII/"
       }
     },
     {
-      "id": "c2",
-      "titre": "Cacao : le Conseil Café-Cacao appelle au calme après les irrégularités",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 4,
-      "tendance": "stable",
-      "date": "2026-12-25",
-      "resume": "Le Conseil du Café-Cacao demande aux producteurs de ne pas perturber la campagne après avoir reconnu des irrégularités dans le rachat de 100 000 tonnes de la campagne 2025-2026. Il en a acheté 35 000, le reste revenant à l'OIA. Les irrégularités avaient été signalées fin mars 2026, mais le gouvernement avait demandé de poursuivre l'opération jusqu'à l'objectif.",
-      "analyse": "L'aveu ne règle ni le montant dû ni le calendrier. Tant qu'il n'y a pas d'échéancier, le risque de mobilisation des coopératives reste entier pour janvier.",
-      "source": {
-        "nom": "Abidjan.net",
-        "url": "https://news.abidjan.net/articles/750588/cote-divoire-le-conseil-du-cafe-cacao-appelle-les-producteurs-au-calme-apres-des-irregularites-dans-le-rachat-de-100000-tonnes"
-      }
-    },
-    {
-      "id": "c3",
-      "titre": "Haïti : 750 militaires ivoiriens déployés à partir du 29 décembre",
-      "zone": "Côte d'Ivoire",
+      "id": "a7",
+      "titre": "Soudan du Sud : un hélicoptère militaire s'écrase, 15 morts",
+      "zone": "Afrique",
       "domaine": "Défense",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-26",
-      "resume": "La Côte d'Ivoire va déployer 750 militaires, forces terrestres et spéciales, au sein de la Force de répression des gangs autorisée par le Conseil de sécurité. C'est le premier engagement des FACI hors d'Afrique. Le mandat de la force court jusqu'au 31 mars 2027.",
-      "analyse": "Le déploiement renforce le crédit d'Abidjan aux Nations unies et à Washington. Il mobilise des unités spéciales au moment où la pression monte sur la frontière nord et dans l'Est burkinabè.",
+      "resume": "Le jour de Noël, un hélicoptère qui évacuait des militaires et des civils blessés depuis Alabek, dans le comté de Tonj North, s'est écrasé. Les 15 personnes à bord ont été tuées. L'appareil avait fait un atterrissage d'urgence pour un problème technique avant d'exploser au redécollage. Une enquête est annoncée.",
+      "analyse": "L'accident révèle des combats récents dans une zone peu couverte. Le Soudan du Sud reste fragile, à la frontière d'un Soudan en guerre.",
       "source": {
-        "nom": "RHINEWS",
-        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-prevoit-le-depart-de-750-militaires-a-partir-du-29-decembre-pour-renforcer-la-force-de-repression-des-gangs/"
+        "nom": "WLNS (AP)",
+        "url": "https://www.wlns.com/news/ap-top-headlines/ap-a-south-sudan-military-helicopter-crashes-on-christmas-day-killing-all-15-aboard/"
+      }
+    },
+    {
+      "id": "c1",
+      "titre": "PDCI-RDA : le PPA-CI soutient la direction suspendue de Tidjane Thiam",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Politique",
+      "criticite": 4,
+      "tendance": "hausse",
+      "date": "2026-12-26",
+      "resume": "Le parti de Laurent Gbagbo dénonce une « justice à géométrie variable » après les deux décisions qui ont annulé l'élection de Tidjane Thiam puis suspendu les activités de sa direction. Il apporte son soutien à cette direction et demande l'impartialité des juges. La suspension vaut jusqu'à une décision définitive sur la direction du parti.",
+      "analyse": "La décision judiciaire rapproche les deux grandes forces d'opposition au lieu de les diviser. Un front commun sur le terrain judiciaire peut se reconstituer bien avant 2030.",
+      "source": {
+        "nom": "KOACI",
+        "url": "https://www.koaci.com/article/2026/12/26/cote-divoire/politique/cote-divoire-destitution-de-tidiane-thiam-de-la-tete-du-pdci-le-ppa-ci-denonce-une-justice-a-geometrie-variable-et-apporte-son-soutien-a-la-direction-du-parti_204117.html"
+      }
+    },
+    {
+      "id": "c2",
+      "titre": "Cacao : un rapport sur les irrégularités remis, sans responsable désigné",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 4,
+      "tendance": "stable",
+      "date": "2026-12-26",
+      "resume": "Le Conseil du Café-Cacao a remis un rapport sur le rachat public de 100 000 tonnes de la campagne 2025-2026. Il en a géré 35 000 et dit avoir signalé des anomalies dès mars 2026. Le document ne précise ni la nature des irrégularités ni les responsables. Les acteurs de la filière, dont l'OIA, sont invités à assumer leur part.",
+      "analyse": "Sans nom ni chiffre, le rapport alimente la défiance des coopératives. Le risque de mobilisation en janvier reste entier tant qu'aucun échéancier de paiement n'est publié.",
+      "source": {
+        "nom": "KOACI",
+        "url": "https://www.koaci.com/article/2026/12/26/cote-divoire/economie/cote-divoire-cacao-le-conseil-signale-des-irregularites-dans-le-rachat-de-100-000-tonnes_204114.html"
+      }
+    },
+    {
+      "id": "c3",
+      "titre": "Kraffy : fuite de brut sur un oléoduc de PETROCI, contenue par le CIAPOL",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 2,
+      "tendance": "stable",
+      "date": "2026-12-26",
+      "resume": "Une fuite de pétrole brut s'est produite samedi sur un pipeline du bloc CI 11 de PETROCI, à Kraffy, dans la zone de Jacqueville. Le Centre ivoirien antipollution a dépêché ses équipes, contenu la fuite et lancé le nettoyage. Selon lui, les hydrocarbures n'ont pas atteint les plans d'eau voisins.",
+      "analyse": "La réaction a été rapide, mais l'incident pose la question de l'état des installations anciennes du littoral. Les causes de la fuite ne sont pas publiées.",
+      "source": {
+        "nom": "KOACI",
+        "url": "https://www.koaci.com/article/2026/12/26/cote-divoire/societe/cote-divoire-fuite-de-petrole-a-kraffy-le-ciapol-deploie-ses-equipes-et-preserve-le-milieu-aquatique_204118.html"
       }
     },
     {
       "id": "c4",
-      "titre": "Diomaye Faye à Abidjan pour remercier Ouattara après l'accord FMI",
+      "titre": "Haïti : le chef d'état-major remet le drapeau aux 750 soldats ivoiriens",
       "zone": "Côte d'Ivoire",
-      "domaine": "Relations internationales",
+      "domaine": "Défense",
       "criticite": 2,
       "tendance": "stable",
-      "date": "2026-12-24",
-      "resume": "Le président sénégalais a été reçu le 23 décembre par Alassane Ouattara, deux jours après l'approbation par le FMI d'un programme de 2 milliards de dollars sur 36 mois pour Dakar. Un premier décaissement de 365,6 millions de dollars, soit 224,5 milliards FCFA, est prévu. Alassane Ouattara a salué un accord qui renforce l'UEMOA, avec près de huit mois de réserves de change.",
-      "analyse": "La visite confirme le rôle d'Abidjan comme appui politique et financier dans l'Union. Elle réduit aussi le risque de contagion d'une crise de la dette sénégalaise sur le marché régional des titres.",
+      "date": "2026-12-25",
+      "resume": "Le général Lassina Doumbia a remis le drapeau national au colonel Koupé Silué, chef du contingent de 750 militaires qui part pour Haïti à partir du 29 décembre. Il a insisté sur le respect du droit international et la protection des civils. Le contingent a suivi neuf mois de préparation, y compris sur la langue et la culture haïtiennes.",
+      "analyse": "Premier déploiement des FACI hors d'Afrique, la mission engage la crédibilité du pays aux Nations unies. Tout incident sur place aurait un coût d'image élevé.",
       "source": {
-        "nom": "Africa24",
-        "url": "https://africa24tv.com/afrique-2-milliards-usd-du-fmi-pour-le-senegal/"
+        "nom": "Abidjan.net (AIP)",
+        "url": "https://news.abidjan.net/articles/750585/mission-en-haiti-le-general-lassina-doumbia-exhorte-les-750-soldats-a-preserver-lhonneur-des-faci-et-limage-de-la-cote-divoire"
       }
     },
     {
       "id": "c5",
-      "titre": "Électricité : la centrale flottante PROMAN POWER I fait route vers Abidjan",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 2,
-      "tendance": "hausse",
-      "date": "2026-12-26",
-      "resume": "Première centrale flottante chinoise à cycle combiné de grande puissance, le navire de 167,5 mètres a quitté la Chine pour Abidjan. Il doit fournir 234,1 mégawatts, soit environ 1,6 milliard de kilowattheures par an. Le projet est estimé à environ 269 millions de dollars.",
-      "analyse": "L'apport renforce la marge de production au moment où le pays vise davantage d'exportations d'électricité. Il reste dépendant du gaz, donc exposé aux prix de l'énergie.",
-      "source": {
-        "nom": "Mjengo Hub",
-        "url": "https://mjengohub.co.ke/articles/africa/chinas-first-heavy-duty-combined-cycle-floating-power-plant-sets-sail-for-cte-divoire"
-      }
-    },
-    {
-      "id": "c6",
-      "titre": "Orpaillage illégal : la dépollution du site de Maféré démarre",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Sécurité",
-      "criticite": 2,
-      "tendance": "baisse",
-      "date": "2026-12-25",
-      "resume": "Le ministre de l'Environnement, Abou Bamba, a lancé le 24 décembre la réhabilitation d'un site de 10 hectares à Maféré, près d'Aboisso. C'est le dernier des sept sites prioritaires d'un programme d'environ 1,9 milliard FCFA mobilisé par le Conseil national de sécurité. Celui-ci indiquait le 17 décembre que les 891 sites illégaux recensés avaient été démantelés.",
-      "analyse": "L'État passe de la répression à la remise en état, ce qui limite le retour des orpailleurs. La surveillance devra suivre, car les filières se déplacent vite vers d'autres zones.",
-      "source": {
-        "nom": "DNE Africa",
-        "url": "https://africa.dailynewsegypt.com/ivory-coast-illegal-gold-mining-clean-up/"
-      }
-    },
-    {
-      "id": "c7",
-      "titre": "Microfinance : 7 milliards FCFA de la CDC-CI pour les femmes et les PME",
+      "titre": "Le franc CFA a 81 ans, l'eco attendu entre 2027 et 2030",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 1,
-      "tendance": "hausse",
-      "date": "2026-12-25",
-      "resume": "La Caisse des dépôts et consignations de Côte d'Ivoire a signé le 23 décembre des conventions de 7 milliards FCFA avec cinq institutions de microfinance, dont Credit Access, Fin'Elle et COFINA. L'enveloppe progresse de 40 % par rapport aux programmes lancés en 2022. Elle cible les femmes entrepreneures, les très petites entreprises et les PME.",
-      "analyse": "Le montant reste modeste mais va vers les publics les plus exposés à la hausse des prix. La répartition entre institutions et les taux appliqués ne sont pas publiés.",
+      "tendance": "stable",
+      "date": "2026-12-26",
+      "resume": "Créé le 26 décembre 1945, le franc CFA reste en usage dans quatorze pays d'Afrique de l'Ouest et du Centre, avec une parité fixe avec l'euro. La réforme d'Abidjan de 2019 a supprimé certaines obligations envers la France. La CEDEAO prévoit l'eco entre 2027 et 2030, d'abord comme unité de compte, sans billets.",
+      "analyse": "Le débat monétaire reviendra avec la négociation CEDEAO-AES. Abidjan, premier poids de l'UEMOA, aura un rôle central dans le calendrier.",
       "source": {
-        "nom": "DNE Africa",
-        "url": "https://africa.dailynewsegypt.com/ivory-coast-microfinance/"
+        "nom": "Afrique sur 7",
+        "url": "https://www.afrique-sur7.fr/franc-cfa-81-ans-eco"
       }
     }
   ],
-  "synthese": "La fin de la trêve de Noël a été suivie de frappes russes sur Kyiv, avec un mort et 13 blessés. La Finlande confirme avoir abattu un missile de croisière russe armé, une première dans la région nordique. Dans le Golfe, l'Iran revendique un nouveau pétrolier miné à l'est d'Ormuz et un projectile a touché un tanker au large de Jubail. Le Brent reste à 90,80 dollars jusqu'à la reprise des cotations lundi. En Afrique, le Tchad perd 56 soldats face à Boko Haram, Khartoum parle de « déclaration de guerre » éthiopienne et Ebola dépasse 7 000 morts en RDC. Au Burkina, une cinquantaine de civils ont été tués près de Fada N'Gourma, et des témoins mettent en cause l'armée. En Côte d'Ivoire, la suspension du PDCI-RDA et le dossier des stocks de cacao restent les deux sujets sensibles. Côté positif, une centrale flottante de 234 mégawatts fait route vers Abidjan et la visite de Bassirou Diomaye Faye confirme le poids ivoirien dans l'UEMOA.",
+  "synthese": "La fin de la trêve de Noël n'a rien changé sur les deux grands fronts. En Ukraine, les frappes russes ont tué au moins quatre personnes et visé l'énergie de Kyiv. Dans le Golfe, l'Iran revendique trois pétroliers minés depuis vendredi soir, une milice irakienne dit avoir frappé une base américaine au Koweït et les Gardiens de la révolution menacent les centres de données américains. Washington regarde aussi vers Cuba et durcit sa loi sur les puces, ce qui irrite Pékin. En Afrique, le signal utile vient de Ouagadougou : l'AES a adopté un cadre de négociation avec la CEDEAO. Le reste est sombre. Ebola dépasse 7 000 morts, l'Égypte entre dans la querelle entre Khartoum et Addis-Abeba, et une deuxième bousculade fait 20 mortes au Nigeria. En Côte d'Ivoire, le PPA-CI se range derrière la direction suspendue du PDCI, le dossier cacao reste sans responsable désigné et une fuite sur un oléoduc de PETROCI a été contenue à Kraffy.",
   "analyse_strategique": [
-    "Sahel et bassin du lac Tchad. L'attaque contre l'armée tchadienne, la tuerie près de Fada N'Gourma et l'arrivée de l'armée algérienne au Niger dessinent un Sahel où les partenaires changent sans que la violence recule. L'Est burkinabè touche le Togo et le Bénin, et la pression finit toujours par se reporter sur les pays côtiers. Si l'implication de militaires burkinabè se confirme, les départs de civils vont augmenter. Abidjan doit préparer l'accueil et le filtrage au nord, sans stigmatiser les communautés peules.",
-    "Espace politique et filière cacao. Deux dossiers internes pèsent sur la fin d'année. L'ordonnance contre la direction du PDCI-RDA s'applique malgré l'appel, ce qui gèle le principal parti d'opposition pour une durée inconnue. Dans le cacao, le Conseil Café-Cacao reconnaît des irrégularités sans dire qui paiera ni quand. Les deux sujets peuvent se croiser dans les zones de production, où le PDCI garde des relais. Un calendrier public sur chacun réduirait le risque de contestation en janvier.",
-    "Énergie et position régionale. Le pétrole reste à la merci d'Ormuz et de la mer Rouge, pendant que la Finlande et Kyiv rappellent que le front européen reste ouvert. Pour Abidjan, la meilleure parade passe par l'offre électrique : la centrale flottante de 234 mégawatts et le compact régional de la MCC vont dans ce sens. La visite du président sénégalais montre qu'Abidjan pèse dans l'UEMOA. Cette influence suppose une discipline budgétaire visible, surtout si le Brent remonte lundi."
+    "AES et CEDEAO. Le cadre adopté à Ouagadougou ne vaut pas retour dans l'organisation, mais il ouvre enfin un canal formel. Pour Abidjan, l'enjeu est concret : circulation des marchandises vers le nord, corridors routiers, coopération aux frontières. La violence, elle, ne recule pas. Le Tchad perd 56 soldats, l'Est burkinabè compte ses morts à Madéni et le Niger expulse des milliers de personnes vers le Tchad. La Côte d'Ivoire a intérêt à pousser un volet sécuritaire dans ces discussions, pas seulement commercial.",
+    "Opposition et justice. Les décisions contre la direction du PDCI-RDA produisent l'effet inverse de celui qu'on pouvait attendre. Le PPA-CI apporte son soutien à Tidjane Thiam et parle de justice à géométrie variable. Un front de l'opposition se reforme sur le terrain judiciaire, à quatre ans de 2030. Dans le même temps, le Conseil du Café-Cacao a remis un rapport sur les irrégularités sans nommer personne. Les deux dossiers touchent les mêmes zones rurales. Ils méritent un suivi serré en janvier.",
+    "Golfe, énergie et technologie. La guerre avec l'Iran approche son dixième mois et change de forme : mines en mer, milices au Koweït, menaces sur les infrastructures numériques. Le Brent reste figé à 90,80 dollars faute de cotations, mais la reprise de lundi dira si le marché intègre ces signaux. La loi américaine sur les puces et la tension autour de Cuba ajoutent du risque sur les chaînes d'approvisionnement. Abidjan doit garder des marges sur la subvention des carburants et suivre le coût du fret asiatique."
   ],
   "signaux_faibles": [
     {
-      "titre": "Les incidents maritimes remontent vers le nord du Golfe",
-      "description": "Le tanker touché au large de Jubail montre que la menace ne se limite plus au détroit d'Ormuz. Les ports saoudiens entrent dans la zone de risque.",
+      "titre": "L'opposition ivoirienne se ressoude autour du PDCI",
+      "description": "Le soutien du PPA-CI à la direction suspendue transforme une affaire interne en dossier commun de l'opposition.",
       "intensite": 3,
-      "horizon": "Semaines",
+      "horizon": "Mois",
+      "zone": "Côte d'Ivoire"
+    },
+    {
+      "titre": "Les infrastructures numériques du Golfe deviennent des cibles déclarées",
+      "description": "Les Gardiens de la révolution visent nommément les actifs américains d'intelligence artificielle, estimés à 2 500 milliards de dollars d'investissements liés.",
+      "intensite": 3,
+      "horizon": "Mois",
       "zone": "International"
     },
     {
-      "titre": "Alger s'installe comme partenaire militaire de Niamey",
-      "description": "La visite du chef d'état-major algérien suit le vote autorisant un déploiement. L'AES diversifie ses soutiens au-delà de la Russie.",
+      "titre": "L'Égypte s'invite dans le conflit soudanais",
+      "description": "Le Caire prend position contre Addis-Abeba. Le dossier du Nil se mêle désormais à la guerre entre l'armée soudanaise et les FSR.",
       "intensite": 3,
+      "horizon": "Semaines",
+      "zone": "Afrique"
+    },
+    {
+      "titre": "Le Niger expulse des populations arabes vers le Tchad",
+      "description": "Environ 10 000 Arabes Mahamid ont été reçus au Tchad, qui les admet au cas par cas et demande une aide internationale.",
+      "intensite": 2,
       "horizon": "Mois",
       "zone": "Afrique"
     },
     {
-      "titre": "Des militaires burkinabè mis en cause dans une tuerie",
-      "description": "Les témoignages recueillis près de Fada N'Gourma, s'ils se confirment, nourriront le recrutement du JNIM dans l'Est.",
-      "intensite": 3,
-      "horizon": "Semaines",
-      "zone": "Afrique"
-    },
-    {
-      "titre": "Ebola tue surtout hors des centres de traitement",
-      "description": "Plus de 60 % des décès surviennent hors des structures de soins, signe d'une surveillance qui décroche au Nord-Kivu.",
+      "titre": "Les soignants deviennent une cible en RDC",
+      "description": "Plus de 130 attaques contre des structures de santé depuis mai freinent la riposte contre Ebola dans l'est du pays.",
       "intensite": 4,
       "horizon": "Semaines",
       "zone": "Afrique"
     },
     {
-      "titre": "Harmattan et récolte intermédiaire de cacao",
-      "description": "Le cacao de New York est remonté à 5 692 dollars la tonne sur des craintes météo en Côte d'Ivoire et au Ghana.",
+      "titre": "Fragilité des installations pétrolières du littoral",
+      "description": "La fuite sur l'oléoduc du bloc CI 11 à Kraffy rappelle l'âge de certaines infrastructures dans la zone de Jacqueville.",
       "intensite": 2,
-      "horizon": "Mois",
+      "horizon": "Semaines",
       "zone": "Côte d'Ivoire"
-    },
-    {
-      "titre": "Retour militaire français au Tchad",
-      "description": "Paris et N'Djamena ont repris leur coopération et mené un exercice conjoint à la mi-décembre, deux ans après le départ des forces françaises.",
-      "intensite": 2,
-      "horizon": "Mois",
-      "zone": "Afrique"
     }
   ],
   "risques": [
@@ -367,13 +337,19 @@
       "zone": "International"
     },
     {
-      "intitule": "Nouvel incident aérien entre la Russie et un pays de l'OTAN",
+      "intitule": "Reprise des frappes américaines sur l'Iran et ripostes dans le Golfe",
       "probabilite": 3,
+      "impact": 5,
+      "zone": "International"
+    },
+    {
+      "intitule": "Intervention militaire américaine à Cuba",
+      "probabilite": 2,
       "impact": 3,
       "zone": "International"
     },
     {
-      "intitule": "Affrontement direct entre le Soudan et l'Éthiopie",
+      "intitule": "Conflit Soudan-Éthiopie élargi à l'Égypte",
       "probabilite": 2,
       "impact": 4,
       "zone": "Afrique"
@@ -385,13 +361,7 @@
       "zone": "Afrique"
     },
     {
-      "intitule": "Hausse des arrivées de déplacés burkinabè au nord ivoirien",
-      "probabilite": 3,
-      "impact": 3,
-      "zone": "Côte d'Ivoire"
-    },
-    {
-      "intitule": "Tensions politiques autour de la suspension du PDCI-RDA",
+      "intitule": "Durcissement politique autour du PDCI-RDA et front commun de l'opposition",
       "probabilite": 3,
       "impact": 4,
       "zone": "Côte d'Ivoire"
@@ -405,38 +375,38 @@
   ],
   "opportunites": [
     {
-      "intitule": "Mettre en service rapidement la centrale flottante",
-      "description": "234 mégawatts et 1,6 milliard de kilowattheures par an : de quoi sécuriser la demande intérieure et soutenir les contrats d'export.",
+      "intitule": "Peser dans la négociation CEDEAO-AES",
+      "description": "Abidjan peut proposer un volet sécurité des frontières et corridors, où ses intérêts sont directs.",
       "horizon": "Mois"
     },
     {
-      "intitule": "Capitaliser sur le rôle d'appui au Sénégal",
-      "description": "Le soutien ivoirien dans la négociation avec le FMI peut servir de base à une coordination plus étroite sur la dette régionale.",
+      "intitule": "Valoriser la mission en Haïti",
+      "description": "Premier déploiement hors d'Afrique : un argument auprès des Nations unies et des partenaires pour les futurs mandats.",
       "horizon": "Mois"
     },
     {
-      "intitule": "Valoriser le bilan contre l'orpaillage illégal",
-      "description": "891 sites démantelés et sept sites dépollués : un dossier présentable aux bailleurs environnementaux et aux acheteurs d'or responsable.",
-      "horizon": "Mois"
-    },
-    {
-      "intitule": "Orienter la microfinance vers les zones cacaoyères",
-      "description": "Les 7 milliards FCFA de la CDC-CI peuvent amortir les tensions de trésorerie des ménages producteurs si une part leur est fléchée.",
+      "intitule": "Publier le rapport sur le rachat du cacao",
+      "description": "Une publication, même partielle, désamorcerait une partie de la défiance des producteurs avant la récolte intermédiaire.",
       "horizon": "Semaines"
+    },
+    {
+      "intitule": "Faire de Kraffy un cas d'école de réponse antipollution",
+      "description": "La rapidité du CIAPOL peut servir de référence pour un plan d'audit des installations pétrolières côtières.",
+      "horizon": "Mois"
     }
   ],
   "recommandations": [
     "Recalculer lundi 28 décembre, à la reprise des cotations, l'effet d'un Brent à 95 dollars sur la subvention des carburants.",
-    "Demander au Conseil du Café-Cacao un échéancier chiffré de paiement des stocks gérés par l'OIA avant la mi-janvier.",
-    "Préparer une note de scénarios sur l'appel du PDCI-RDA, avec les délais possibles et leurs effets sur le climat politique.",
-    "Faire un point avec les services de sécurité sur les mouvements de population venus de l'Est burkinabè vers les pays côtiers.",
-    "Renforcer le contrôle sanitaire Ebola aux points d'entrée pendant les retours de fêtes, en priorité sur les vols venus d'Afrique centrale et de l'Est."
+    "Préparer une position ivoirienne sur le cadre CEDEAO-AES centrée sur les corridors et la sécurité de la frontière nord.",
+    "Obtenir avant la mi-janvier la publication, même partielle, du rapport du Conseil du Café-Cacao et un échéancier de paiement.",
+    "Demander à PETROCI et au CIAPOL un point public sur l'état de l'oléoduc du bloc CI 11 et les causes de la fuite.",
+    "Rédiger une note de scénarios sur le rapprochement PDCI et PPA-CI et ses effets sur le climat politique."
   ],
   "angles_morts": [
-    "Les mines d'Ormuz ne sont connues que par les forces iraniennes. Le total de 14 navires touchés cité par Shafaq News n'est pas vérifié et Washington a démenti les annonces de vendredi.",
-    "Le bilan et les auteurs de la tuerie près de Fada N'Gourma viennent de sources locales reprises par RFI, sans confirmation officielle. Les chiffres tchadiens sont ceux de l'armée.",
-    "Plusieurs informations ivoiriennes viennent de médias étrangers (DNE Africa, Mjengo Hub). Le coût de la centrale flottante et sa date d'arrivée restent à confirmer auprès du ministère.",
-    "Lendemain de Noël : presse ivoirienne peu active et marchés fermés. Le Brent et le cacao datent du 24 décembre."
+    "Les mines d'Ormuz ne sont connues que par les annonces iraniennes, sans nom de navire ni vérification indépendante. Washington a démenti les revendications précédentes.",
+    "Le bilan de Madéni varie de 30 morts (AFP) à une cinquantaine (RFI) et les auteurs ne sont pas établis. Les chiffres du Tchad sont ceux de son armée.",
+    "Le cadre AES-CEDEAO est connu par la presse nigériane. Son texte et son calendrier ne sont pas publiés.",
+    "Lendemain de Noël : marchés fermés, le Brent et le cacao datent du 24 décembre. Un article sur l'entrée de la CDC-CI dans un fonds d'Enko Capital n'a pas pu être lu et n'a pas été retenu."
   ],
   "indicateurs": [
     {
@@ -449,23 +419,23 @@
     {
       "libelle": "Cacao New York",
       "valeur": "5 692",
-      "unite": "$/tonne, craintes liées à l'harmattan",
+      "unite": "$/tonne, dernière cotation avant Noël",
       "variation": "hausse",
       "source": "Startup Fortune, 25 déc."
     },
     {
       "libelle": "Décès Ebola en RDC",
       "valeur": "7 021",
-      "unite": "morts sur près de 14 000 cas",
+      "unite": "morts pour 13 946 cas confirmés",
       "variation": "hausse",
-      "source": "DW, 26 déc."
+      "source": "PBS (AP), 26 déc."
     },
     {
-      "libelle": "Soldats tchadiens tués",
-      "valeur": "56",
-      "unite": "morts et 145 blessés le 24 déc.",
+      "libelle": "Morts dans les bousculades au Nigeria",
+      "valeur": "39",
+      "unite": "Calabar (19) et Bauchi (20)",
       "variation": "hausse",
-      "source": "Le Monde, 26 déc."
+      "source": "AP, 26 déc."
     }
   ],
   "historique": [
@@ -728,50 +698,54 @@
       "date": "2026-12-26",
       "creneau": "12h00",
       "indice": 65
+    },
+    {
+      "date": "2026-12-26",
+      "creneau": "18h00",
+      "indice": 67
     }
   ],
   "sources_balayees": [
-    "Shafaq News",
+    "Al Jazeera",
     "Anadolu",
     "Africanews",
-    "NDTV",
-    "China Daily Asia",
-    "Iran International",
+    "NewsNation",
+    "Shafaq News",
     "The Palestine Chronicle",
-    "Al Jazeera",
-    "BBC",
-    "NBC News",
-    "NPR",
-    "AFP",
-    "The Guardian",
-    "Financial Times",
-    "DW",
+    "Yeni Şafak",
     "Reuters",
-    "The New York Times",
-    "Times of Israel",
-    "Global Oil Shock",
-    "Middle East Eye",
-    "Taipei Times",
-    "Benzinga",
-    "Le Monde",
-    "France 24",
-    "BBC Afrique",
+    "ABC News",
+    "The Guardian",
+    "Meduza",
+    "The Kyiv Independent",
+    "RFE/RL",
+    "The Hill",
+    "Haaretz",
+    "Al-Monitor",
+    "Capital FM",
+    "China Daily Asia",
     "TV5Monde",
-    "Courrier international",
-    "Le Matin d'Algérie",
+    "Jeune Afrique",
+    "AP",
+    "The Washington Post",
+    "ThisDay",
+    "DD News",
+    "PBS News",
+    "France 24",
+    "DW",
+    "Daily Sabah",
+    "Middle East Eye",
+    "WLNS",
     "RFI",
-    "Twala",
-    "APS",
-    "El Moudjahid",
-    "DNE Africa",
-    "Mjengo Hub",
-    "Afrique sur 7",
-    "Abidjan.net",
+    "Libération",
+    "BFMTV",
+    "L'Obs",
+    "Sahel Intelligence",
     "KOACI",
-    "Dakaractu",
-    "Africa24",
-    "Nasdaq",
-    "Barchart",
-    "Startup Fortune"
+    "Abidjan.net",
+    "Afrique sur 7",
+    "RHINEWS",
+    "Ouestaf",
+    "Africa News Agency"
   ]
 }
