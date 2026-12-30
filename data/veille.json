@@ -1,53 +1,53 @@
 {
   "version": 1,
   "edition": {
-    "date": "2026-12-29",
-    "creneau": "18h00",
-    "genere_le": "2026-12-29T17:56:20Z",
-    "prochaine": "6h00",
-    "numero": "STG-VEILLE-2026-12-29-18"
+    "date": "2026-12-30",
+    "creneau": "6h00",
+    "genere_le": "2026-12-30T05:47:24Z",
+    "prochaine": "12h00",
+    "numero": "STG-VEILLE-2026-12-30-06"
   },
   "evenements": [
     {
       "id": "i1",
-      "titre": "Cuba rompt avec Washington, le Conseil de sécurité siège en urgence",
+      "titre": "Cuba : le Conseil de sécurité se sépare sans décision, Trump vante des pourparlers",
       "zone": "International",
       "domaine": "Relations internationales",
       "criticite": 4,
       "tendance": "hausse",
-      "date": "2026-12-29",
-      "resume": "Après les frappes américaines de lundi sur un chantier naval de La Havane, Cuba a rompu ses relations diplomatiques avec les États-Unis et expulsé leurs diplomates. Le Conseil de sécurité s'est réuni mardi en urgence à la demande de La Havane. Le Royaume-Uni et le Mexique ont dit leur inquiétude face au caractère unilatéral de l'opération.",
-      "analyse": "La rupture ferme la porte à une sortie rapide. Abidjan, qui déploie ses soldats dans les Caraïbes, a intérêt à rester sur le terrain du droit international sans commenter davantage.",
+      "date": "2026-12-30",
+      "resume": "La réunion d'urgence du Conseil de sécurité sur la frappe américaine contre un chantier naval de La Havane s'est achevée sans aucune décision. Donald Trump parle désormais de pourparlers « extrêmement bons » avec Cuba, tout en laissant ouverte l'hypothèse de nouvelles frappes et d'un changement de régime. L'ONU appelle Washington à la retenue.",
+      "analyse": "Le Conseil de sécurité ne bloquera rien. Pour Abidjan, qui siège dans les enceintes multilatérales, le précédent d'une frappe unilatérale sans mandat complique la défense d'une ligne fondée sur le droit international.",
       "source": {
-        "nom": "PBS NewsHour",
-        "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+        "nom": "AFP",
+        "url": "https://www.afp.com/en/trump-hails-extremely-good-cuba-talks-world-warns-against-more-strikes"
       }
     },
     {
       "id": "i2",
-      "titre": "À l'ONU, Mike Waltz justifie les frappes par une menace de drones cubains",
+      "titre": "Trump évoque des armes iraniennes livrées à Cuba",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 3,
       "tendance": "hausse",
-      "date": "2026-12-29",
-      "resume": "L'ambassadeur américain Mike Waltz affirme que l'opération visait les capacités offensives de drones et de missiles de Cuba et qu'elle a été conçue pour épargner les civils. Il accuse La Havane de coopérer avec l'Iran et évoque une menace sur les routes commerciales. Le vice-ministre cubain Carlos Fernández répond que la communauté internationale connaît le crédit à accorder à Washington.",
-      "analyse": "Le lien établi entre Cuba et l'Iran élargit le front. Il rend plus probable une nouvelle frappe si Washington estime la menace intacte.",
+      "date": "2026-12-30",
+      "resume": "Après les critiques entendues à l'ONU, Donald Trump avance que l'Iran aurait pu fournir des armes à Cuba pour justifier le bombardement du chantier naval de La Havane. La Russie et la Chine qualifient la frappe d'illégale. Des analystes doutent de la menace réelle que représentent les capacités cubaines.",
+      "analyse": "Relier Cuba à l'Iran rattache la crise caribéenne au conflit du Golfe. C'est un argument qui peut servir à justifier une escalade sur les deux théâtres à la fois.",
       "source": {
-        "nom": "Anadolu",
-        "url": "https://www.aa.com.tr/en/world/us-defends-strikes-on-cuba-at-un-security-council-cites-alleged-military-threat/4174980"
+        "nom": "BBC",
+        "url": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
       }
     },
     {
       "id": "i3",
-      "titre": "Ormuz : deux pétroliers touchés, le Brent reste sous 90 dollars",
+      "titre": "Pétrole : le Brent clôture à 89,37 dollars malgré Ormuz",
       "zone": "International",
       "domaine": "Économie",
-      "criticite": 4,
-      "tendance": "stable",
+      "criticite": 3,
+      "tendance": "baisse",
       "date": "2026-12-29",
-      "resume": "Deux pétroliers ont été touchés près d'Ormuz et un drone naval iranien a été détruit. Le Brent cotait 89,92 dollars à 13h20 GMT, en baisse de 0,3 %, après une hausse de près de 50 % depuis janvier. Téhéran refuse toute négociation sans levée des sanctions, et la réserve stratégique américaine est au plus bas depuis 1982.",
-      "analyse": "Le marché s'habitue aux attaques, mais la prime de risque ne disparaît pas. Pour Abidjan, la facture énergétique reste lourde au premier trimestre.",
+      "resume": "Le Brent a fini la séance de mardi en baisse de 78 cents, à 89,37 dollars le baril, et le WTI à 78,93 dollars. Les stocks américains de brut ont augmenté de 8,5 millions de barils, ce qui a pesé sur les cours. Sur l'année, le Brent prend près de 50 %.",
+      "analyse": "Le marché absorbe pour l'instant les attaques dans le Golfe. Mais un baril proche de 90 dollars reste lourd pour la facture d'importation ivoirienne et pour la tenue des prix à la pompe.",
       "source": {
         "nom": "Reuters",
         "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
@@ -55,423 +55,365 @@
     },
     {
       "id": "i4",
-      "titre": "Ormuz : un marin indien tué, le trafic en baisse de 80 %",
+      "titre": "Ormuz : un drone naval iranien poseur de mines détruit par Washington",
       "zone": "International",
       "domaine": "Sécurité",
-      "criticite": 3,
+      "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-29",
-      "resume": "Un marin indien a été tué à bord du vraquier Ocean Freedom lors des frappes du 28 décembre dans le détroit. Les flux pétroliers par Ormuz seraient inférieurs de 80 % à leur niveau d'avant le conflit. Le gazole se maintient au-dessus de 4,90 dollars le gallon aux États-Unis.",
-      "analyse": "Les équipages deviennent des cibles, ce qui pèse sur les assurances et le fret. Les importations ouest-africaines de produits raffinés en subissent le coût.",
+      "resume": "L'armée américaine dit avoir détruit lundi un drone naval iranien soupçonné de vouloir miner le détroit d'Ormuz. Washington affirme appliquer un blocus naval des ports iraniens du Golfe et du golfe d'Oman, tandis que Téhéran revendique le contrôle du détroit. Les négociations entre les deux pays restent au point mort.",
+      "analyse": "Le risque de mines change la nature de la menace : il touche tout le trafic, pas seulement quelques navires. Les primes d'assurance et le fret vers l'Afrique de l'Ouest devraient en garder la trace.",
       "source": {
-        "nom": "Energy News Beat",
-        "url": "https://energynewsbeat.co/crude-oil/two-more-ships-struck-near-hormuz-as-brent-holds-near-90-and-diesel-stays-above-4-90/"
+        "nom": "Yahoo News",
+        "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128250.html"
       }
     },
     {
       "id": "i5",
-      "titre": "Ukraine : 1 400 prisonniers échangés les 30 et 31 décembre, trêve à minuit",
+      "titre": "Ukraine : frappes sur Kyiv avant la trêve, 1 400 prisonniers échangés",
       "zone": "International",
       "domaine": "Défense",
       "criticite": 4,
       "tendance": "stable",
-      "date": "2026-12-29",
-      "resume": "Donald Trump annonce l'échange de 1 400 prisonniers, 700 de chaque côté, via le Bélarus les 30 et 31 décembre. Un cessez-le-feu doit commencer à minuit le 31 décembre. Kiev s'attend pourtant à une frappe massive de missiles d'ici là, et trois personnes ont été tuées mardi à Zaporijia.",
-      "analyse": "La trêve de fin d'année est un test. Si elle tient, une baisse des prix des céréales et des engrais deviendrait envisageable au printemps.",
+      "date": "2026-12-30",
+      "resume": "Kyiv a de nouveau été frappée par l'aviation russe à la veille de la trêve du Nouvel An, et au moins cinq personnes ont été tuées à Zaporijia. L'échange de 700 prisonniers de chaque côté se tient les 30 et 31 décembre au Bélarus. La trêve doit commencer jeudi à 0h01, heure de Moscou.",
+      "analyse": "Les gestes humanitaires avancent, le front non. Rien n'indique pour l'instant une sortie de guerre qui détendrait les marchés du blé et des engrais.",
       "source": {
-        "nom": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/world/europe/now-lets-end-russia-ukraine-war-trump-announces-1400-prisoner-swap-during-new-year-ceasefire/articleshow/137146707.cms"
+        "nom": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
       }
     },
     {
       "id": "i6",
-      "titre": "Yémen : au moins 15 morts dans une frappe saoudienne sur Mocha",
+      "titre": "Yémen : les Houthis frappent des sites énergétiques saoudiens",
       "zone": "International",
       "domaine": "Sécurité",
-      "criticite": 3,
+      "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-29",
-      "resume": "Au moins 15 personnes ont été tuées dans une attaque saoudienne sur Mocha, au Yémen, sur fond d'escalade entre Riyad et les Houthis. L'indice boursier saoudien a reculé de 0,2 %, entraîné par Saudi Aramco et la Banque Saudi Fransi.",
-      "analyse": "La reprise du front yéménite menace aussi la mer Rouge. Une double contrainte, Ormuz et Bab el-Mandeb, renchérirait encore le transport vers l'Afrique de l'Ouest.",
+      "resume": "Les Houthis disent avoir attaqué mardi des dépôts d'énergie à Najran et Jazan, ainsi qu'une station de pompage d'Aramco à l'est de Yanbu. Ils ont aussi appelé à l'évacuation immédiate des ports saoudiens de la mer Rouge. Ces attaques suivent la frappe saoudienne meurtrière sur Mocha.",
+      "analyse": "Yanbu est la porte de sortie du brut saoudien qui contourne Ormuz. S'il est menacé, le dernier amortisseur de l'offre du Golfe devient fragile.",
       "source": {
-        "nom": "Reuters",
-        "url": "https://www.reuters.com/world/middle-east/major-gulf-bourses-mixed-regional-tensions-mount-2026-12-29/"
+        "nom": "The New Arab",
+        "url": "https://www.newarab.com/news/un-urges-no-further-cuba-strikes-houthis-say-launched-strikes"
       }
     },
     {
       "id": "a1",
-      "titre": "Soudan : l'ONU alerte sur le Gedaref, Khartoum rappelle son ambassadeur à Addis",
+      "titre": "Soudan : des soldats éthiopiens aux côtés des FSR à Gedaref, selon des témoins",
       "zone": "Afrique",
-      "domaine": "Relations internationales",
+      "domaine": "Défense",
       "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-29",
-      "resume": "Le chef humanitaire de l'ONU, Tom Fletcher, signale de lourdes pertes civiles dans l'État de Gedaref, où 55 000 réfugiés et 150 000 déplacés sont menacés. Le Soudan accuse l'Éthiopie de soutenir les FSR et a rappelé son ambassadeur. Antonio Guterres demande l'arrêt des attaques transfrontalières ; l'Arabie saoudite, l'Égypte et la Turquie ont exprimé leur inquiétude.",
-      "analyse": "Le rappel de l'ambassadeur marque une étape. Une guerre ouverte entre Khartoum et Addis-Abeba bloquerait l'Union africaine, dont le siège est en Éthiopie.",
+      "resume": "Des témoins affirment que des soldats éthiopiens participent aux offensives des Forces de soutien rapide dans les États de Gedaref et du Nil Bleu. Des milliers de civils fuient les combats. Khartoum accuse Addis-Abeba d'agression et sollicite une intervention internationale.",
+      "analyse": "Si l'implication éthiopienne se confirme, la guerre soudanaise devient un conflit interétatique dans la Corne. L'Union africaine, dont le siège est à Addis-Abeba, se retrouve en position délicate.",
       "source": {
-        "nom": "BBC",
-        "url": "https://www.bbc.com/news/articles/cqkggny12j9ro"
+        "nom": "Middle East Eye",
+        "url": "https://www.middleeasteye.net/news/ethiopian-soldiers-attacking-sudans-gedaref-alongside-rsf-witnesses-say"
       }
     },
     {
       "id": "a2",
-      "titre": "Tchad : Boko Haram tue 56 soldats près de la frontière nigérienne",
+      "titre": "Nigeria : Tinubu exclut tout report du scrutin du 16 janvier",
       "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 4,
+      "domaine": "Politique",
+      "criticite": 3,
       "tendance": "stable",
-      "date": "2026-12-27",
-      "resume": "L'armée tchadienne annonce 56 soldats tués et 145 blessés dans une attaque de Boko Haram dans la région du lac Tchad. Elle dit avoir tué plus de 200 combattants, dont quatre chefs. Mahamat Idriss Déby promet de poursuivre les assaillants, qui auraient fui vers le Niger.",
-      "analyse": "Aucun bilan indépendant n'est venu compléter celui de l'armée. Le contentieux avec Niamey empêche toujours une riposte commune.",
+      "date": "2026-12-30",
+      "resume": "En installant de nouveaux commissaires de l'INEC, Bola Tinubu a écarté tout report des élections prévues le 16 janvier et le 6 février 2027. Il a demandé à la commission de résister aux pressions, « même venant de moi ». Atiku Abubakar met en cause le calendrier de ces nominations, à 18 jours du vote.",
+      "analyse": "Le calendrier tient, mais la contestation sur l'arbitre a déjà commencé. Un scrutin disputé au Nigeria pèserait sur toute la CEDEAO.",
       "source": {
-        "nom": "BBC",
-        "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo"
+        "nom": "ThisDay",
+        "url": "https://www.thisdaylive.com/2026/12/30/tinubu-to-inec-you-work-for-nigerians-not-me-not-any-political-party/"
       }
     },
     {
       "id": "a3",
-      "titre": "Nigeria : quatre commissaires de l'INEC installés à 18 jours du scrutin",
+      "titre": "Ebola en RDC : 14 172 cas confirmés et 7 143 décès",
       "zone": "Afrique",
-      "domaine": "Politique",
-      "criticite": 3,
+      "domaine": "Santé",
+      "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-29",
-      "resume": "Bola Tinubu a fait prêter serment à quatre nouveaux commissaires de la commission électorale, 18 jours avant la présidentielle. Paul Ibe, conseiller d'Atiku Abubakar, met en cause ce calendrier et réclame des explications sur leur rôle. Il insiste sur une commission « indépendante et crédible » qui ne serve pas le sortant.",
-      "analyse": "Après l'incident du convoi d'Atiku, l'opposition construit pas à pas un dossier de contestation. Le risque d'une crise post-électorale grandit.",
+      "resume": "Au 27 décembre, l'épidémie due au virus Bundibugyo compte 14 172 cas confirmés et 7 143 décès, selon le CDC américain. Cela représente 504 cas de plus en huit jours, soit environ 63 par jour. Le conflit dans l'est du pays freine toujours la riposte.",
+      "analyse": "La courbe ne fléchit pas. La surveillance aux points d'entrée ivoiriens, en particulier pour les vols en provenance d'Afrique centrale, garde toute sa raison d'être.",
       "source": {
-        "nom": "Galaxy TV",
-        "url": "https://www.galaxytvonline.com/news/politics/atikus-aide-faults-tinubus-last-minute-swearing-in-of-inec-commissioners"
+        "nom": "Contagion Live",
+        "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"
       }
     },
     {
       "id": "a4",
-      "titre": "Nigeria : treize partis désigneront un candidat de consensus le 4 janvier",
+      "titre": "Mali : le JNIM aurait mené 187 frappes de drones depuis 2023",
       "zone": "Afrique",
-      "domaine": "Politique",
-      "criticite": 2,
-      "tendance": "stable",
+      "domaine": "Sécurité",
+      "criticite": 3,
+      "tendance": "hausse",
       "date": "2026-12-29",
-      "resume": "Une coalition de treize partis, dont le Labour Party et le NNPP, annoncera le 4 janvier son candidat commun à la présidentielle. Tinubu, Atiku et Peter Obi multiplient les meetings ; Atiku promet de rétablir la subvention sur les carburants.",
-      "analyse": "Le ralliement de cette coalition peut peser sur un éventuel second tour. La promesse d'Atiku sur la subvention intéresse les pays voisins, exposés à la contrebande de carburant.",
+      "resume": "Le JNIM et le Front de libération de l'Azawad multiplient les attaques de drones contre l'armée malienne et l'Africa Corps russe dans le nord du Mali. Le JNIM aurait conduit 187 frappes de ce type entre 2023 et la mi-novembre 2026. Une attaque a encore été signalée le 17 décembre.",
+      "analyse": "Des drones commerciaux à bas coût suffisent à contester la supériorité aérienne des États. Les armées des pays côtiers doivent intégrer cette menace à leur dispositif dans le nord.",
       "source": {
-        "nom": "Leadership",
-        "url": "https://leadership.ng/2027-tinubu-atiku-obi-intensify-campaigns-as-13-parties-name-consensus-presidential-candidate-january-4/"
+        "nom": "ADF",
+        "url": "https://adf-magazine.com/2026/12/militant-groups-drone-attacks-surge-in-mali/"
       }
     },
     {
       "id": "a5",
-      "titre": "Ghana : le nord sert de base arrière au JNIM, selon des analystes",
+      "titre": "Sahel : l'International Crisis Group plaide pour un dialogue avec le JNIM",
       "zone": "Afrique",
-      "domaine": "Sécurité",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-29",
-      "resume": "Le Ghana n'a pas subi d'attaque directe du JNIM, ce que certains experts décrivent comme un « pacte de non-agression » de fait. Selon eux, ses régions du nord, aux frontières poreuses, offrent au groupe un lieu de repli et de ravitaillement. Ils appellent Accra à renforcer l'implication des communautés et à traiter les conflits locaux par le dialogue.",
-      "analyse": "Le même schéma menace le nord ivoirien. Une base arrière au Ghana rapprocherait le JNIM de la frontière est de la Côte d'Ivoire.",
-      "source": {
-        "nom": "defenceWeb",
-        "url": "https://defenceweb.co.za/land/ghana-faces-brewing-crisis-as-it-avoids-conflict-with-jnim/"
-      }
-    },
-    {
-      "id": "a6",
-      "titre": "RDC : le mouvement de Kabila revendique Katoyi, 2 500 réfugiés au Burundi",
-      "zone": "Afrique",
-      "domaine": "Défense",
-      "criticite": 3,
-      "tendance": "hausse",
-      "date": "2026-12-29",
-      "resume": "Le Front pour la refondation de la nation, dirigé par Joseph Kabila, affirme avoir pris Katoyi-centre, dans le Masisi, après de violents combats contre les FARDC. Au Sud-Kivu, les affrontements de la plaine de la Ruzizi ont poussé plus de 2 500 Congolais vers le Burundi, et l'OCHA compte environ 200 000 déplacés dans la province.",
-      "analyse": "L'entrée en guerre d'un ancien président change la nature du conflit dans l'Est. Elle complique aussi la riposte contre Ebola dans les mêmes zones.",
-      "source": {
-        "nom": "Actualite.cd",
-        "url": "https://actualite.cd/2026/12/29/est-de-la-rdc-les-recents-combats-dans-la-plaine-de-la-ruzizi-ont-pousse-plus-de-2-500"
-      }
-    },
-    {
-      "id": "a7",
-      "titre": "Ebola en RDC : 14 001 cas confirmés et 7 066 décès",
-      "zone": "Afrique",
-      "domaine": "Santé",
-      "criticite": 4,
-      "tendance": "stable",
-      "date": "2026-12-28",
-      "resume": "La RDC compte 14 001 cas confirmés et 7 066 morts liés au virus Bundibugyo, pour 3 945 guérisons. L'insécurité en Ituri et au Nord-Kivu, les attaques contre des centres de santé et la méfiance des populations freinent la riposte. Quatre provinces montrent des signes de stabilisation, et Tedros Adhanom appelle à un soutien financier international.",
-      "analyse": "La stabilisation reste partielle. Les déplacements causés par les combats dans l'Est entretiennent le risque d'exportation de cas.",
-      "source": {
-        "nom": "Africa24",
-        "url": "https://africa24tv.com/rd-congo-epidemie-debola-14-000-cas-confirmes-et-7-000-deces-recenses/"
-      }
-    },
-    {
-      "id": "a8",
-      "titre": "Burkina : 22 personnes déférées pour traite d'orpailleurs envoyés en Guinée",
-      "zone": "Afrique",
-      "domaine": "Sécurité",
+      "domaine": "Politique",
       "criticite": 2,
       "tendance": "stable",
       "date": "2026-12-29",
-      "resume": "Vingt-deux fournisseurs d'or et recruteurs présumés ont été présentés au parquet de Ouagadougou après le rapatriement forcé de travailleurs depuis la Guinée. Des mineurs auraient été attirés par des promesses de salaire et transportés à l'insu de leurs familles. L'audience est fixée au 4 janvier 2027.",
-      "analyse": "Les filières de main-d'œuvre vers l'orpaillage traversent toute la sous-région. La Côte d'Ivoire est concernée par les mêmes réseaux.",
+      "resume": "L'International Crisis Group recommande au Mali, au Burkina Faso et au Niger d'ouvrir un dialogue politique avec le JNIM, faute de résultats militaires. Le groupe s'en prend désormais aux villes et impose des blocus. Il a aussi pris pied au Sénégal, au Bénin et au Togo.",
+      "analyse": "L'idée reste peu probable à court terme, vu les liens du JNIM avec Al-Qaïda. Mais elle progresse dans le débat, et un accord local au Sahel pourrait déplacer la pression vers les pays côtiers.",
       "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/article/2026/12/29/burkina-faso/justice/burkina-faso-rapatriement-de-guinee-22-personnes-orpailleurs-deferes-devant-le-parquet_204221.html"
+        "nom": "ADF",
+        "url": "https://adf-magazine.com/2026/12/think-tank-urges-sahel-states-to-pursue-talks-with-jnim/"
       }
     },
     {
       "id": "c1",
-      "titre": "Cacao : l'OIA rejette les accusations du CCC et saisit le ministre",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 4,
-      "tendance": "hausse",
-      "date": "2026-12-28",
-      "resume": "Réunie à Yamoussoukro, l'interprofession café-cacao rejette les irrégularités relevées par le Conseil du café-cacao dans le rachat des stocks invendus, et demande une audition sous l'égide du ministère de l'Agriculture. Trois organisations professionnelles ont suspendu leur adhésion à l'OIA. Le programme portait sur 100 000 tonnes, pour environ 500 millions de dollars.",
-      "analyse": "Le régulateur et l'interprofession s'affrontent publiquement, alors qu'une plainte pénale est déjà déposée. L'arbitrage du ministre devient inévitable.",
-      "source": {
-        "nom": "Abidjan.net (Reuters)",
-        "url": "https://news.abidjan.net/articles/750616/loia-cafe-cacao-demande-lintervention-du-ministre-de-lagriculture-suite-aux-irregularites-constatees-par-le-ccc-dans-la-gestion-par-loia-des-stocks-residuels"
-      }
-    },
-    {
-      "id": "c2",
-      "titre": "Cacao : arrivages aux ports en baisse de 33 % depuis octobre",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Économie",
-      "criticite": 4,
-      "tendance": "hausse",
-      "date": "2026-12-29",
-      "resume": "Du 1er octobre au 27 décembre, les arrivages de cacao aux ports ivoiriens atteignent 685 394 tonnes, contre 1,029 million un an plus tôt. Le contrat de mars a pourtant reculé de 2,32 % à New York et de 4,02 % à Londres mardi, sous l'effet d'un dollar au plus haut depuis 21 mois. Les stocks certifiés de l'ICE sont au plus haut depuis près de trois ans.",
-      "analyse": "Moins de volumes et des prix mondiaux qui ne remontent pas : les recettes d'exportation vont baisser. L'harmattan et El Niño pèsent aussi sur la campagne intermédiaire.",
-      "source": {
-        "nom": "Barchart",
-        "url": "https://www.barchart.com/story/news/9468037/cocoa-prices-retreat-as-the-dollar-rallies"
-      }
-    },
-    {
-      "id": "c3",
-      "titre": "PDCI-RDA : les avocats font appel de la suspension du parti",
-      "zone": "Côte d'Ivoire",
-      "domaine": "Politique",
-      "criticite": 4,
-      "tendance": "stable",
-      "date": "2026-12-29",
-      "resume": "Les avocats du PDCI, conduits par Me Adje Luc Kacou, contestent l'ordonnance du 24 décembre qui suspend les activités du parti. Elle découle du jugement du 17 décembre qui a annulé le congrès et l'élection de Tidjane Thiam à la présidence. Ils dénoncent une atteinte à l'autorité de la chose jugée ; le juge invoque un risque de trouble à l'ordre public.",
-      "analyse": "Le dossier s'installe dans la durée judiciaire. Le premier parti d'opposition aborde 2027 sans direction reconnue.",
-      "source": {
-        "nom": "KOACI",
-        "url": "https://www.koaci.com/index.php/article/2026/12/29/cote-divoire/politique/cote-divoire-apres-lordonnance-suspendant-les-activites-du-pdci-les-avocats-ripostent-en-contestant-la-decision-et-en-faisant-appel_204198.html"
-      }
-    },
-    {
-      "id": "c4",
-      "titre": "Haïti : premier déploiement des FACI hors d'Afrique",
+      "titre": "Haïti : les premiers des 750 soldats ivoiriens sont partis",
       "zone": "Côte d'Ivoire",
       "domaine": "Défense",
       "criticite": 3,
       "tendance": "hausse",
       "date": "2026-12-29",
-      "resume": "Les premiers éléments d'un contingent de 750 militaires ivoiriens partent ce 29 décembre pour Port-au-Prince, en appui à la police haïtienne contre les gangs. Le drapeau a été remis le 24 décembre au colonel Koupé Silué par le général Lassina Doumbia. La formation a insisté sur le droit international et les droits humains.",
-      "analyse": "La mission engage l'image de l'armée ivoirienne. Elle commence au moment où la région caraïbe est sous haute tension.",
+      "resume": "La Côte d'Ivoire a commencé le 29 décembre le déploiement d'environ 750 militaires en Haïti. Ils rejoignent la Force de répression des gangs aux côtés des contingents déjà sur place. C'est le premier engagement d'une unité ivoirienne hors du continent.",
+      "analyse": "Le gain diplomatique est réel, à l'ONU comme auprès de Washington. Le risque l'est aussi : des pertes ou un incident avec la population haïtienne auraient un écho immédiat à Abidjan.",
       "source": {
-        "nom": "Fraternité Matin",
-        "url": "https://www.fratmat.info/article/2647510/politique/mission-des-faci-en-haiti-un-tournant-historique-pour-la-cote-divoire"
+        "nom": "Le Nouvelliste",
+        "url": "https://lenouvelliste.com/article/275345/la-cote-divoire-entame-le-deploiement-de-plus-de-700-militaires-en-haiti"
       }
     },
     {
-      "id": "c5",
-      "titre": "Gouvernement : 60,3 ans de moyenne d'âge, un remaniement évoqué",
+      "id": "c2",
+      "titre": "PDCI-RDA : riposte judiciaire et fronde interne après l'annulation de Thiam",
       "zone": "Côte d'Ivoire",
       "domaine": "Politique",
-      "criticite": 2,
+      "criticite": 4,
       "tendance": "hausse",
       "date": "2026-12-29",
-      "resume": "Le gouvernement de Robert Beugré Mambé affiche une moyenne d'âge de 60,3 ans, alors que 75,6 % des Ivoiriens ont moins de 35 ans. Selon L'Intelligent d'Abidjan, Alassane Ouattara voudrait ramener cette moyenne entre 50 et 55 ans. Des ajustements pourraient venir du message à la Nation du 31 décembre ou du Conseil des ministres du 6 janvier.",
-      "analyse": "L'information n'est pas officielle. Un rajeunissement de l'équipe enverrait toutefois un signal à la jeunesse, dans un climat social tendu par le cacao.",
+      "resume": "Visée par une décision de justice qui suspend ses activités, la direction de Tidjane Thiam prépare sa riposte devant les tribunaux. Dans le même temps, des voix internes envisagent une direction intérimaire. Le parti se divise entre fidèles et partisans d'un changement.",
+      "analyse": "Le premier parti d'opposition risque d'être neutralisé par le droit plutôt que par les urnes. Une division durable profiterait au pouvoir, mais nourrirait aussi le discours sur l'instrumentalisation de la justice.",
       "source": {
-        "nom": "L'Intelligent d'Abidjan",
-        "url": "https://www.lintelligentdabidjan.info/news/cote-divoire-60-ans-de-moyenne-dage-au-gouvernement-ouattara-vise-50-a-55-ans/"
+        "nom": "Jeune Afrique",
+        "url": "https://www.jeuneafrique.com/1874379/politique/annulation-de-lelection-de-tidjane-thiam-entre-offensives-judiciaires-et-fronde-interne-le-pdci-sous-haute-tension/"
       }
     },
     {
-      "id": "c6",
-      "titre": "BAD : 182 millions d'euros pour l'eau potable et l'agriculture",
+      "id": "c3",
+      "titre": "Cacao : nouvelle baisse à New York et à Londres",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Économie",
+      "criticite": 3,
+      "tendance": "baisse",
+      "date": "2026-12-29",
+      "resume": "Le contrat de mars a reculé de 1,97 % à New York et de 3,57 % à Londres, au plus bas d'une semaine. Le dollar au plus haut depuis 21 mois et la hausse des stocks de l'ICE pèsent. Les indices S&P GSCI et Bloomberg prévoient de réduire de moitié leur exposition au cacao en 2027.",
+      "analyse": "La réduction de poids dans les indices va peser mécaniquement sur les cours en janvier. Le prix bord champ ivoirien est protégé à court terme, pas les marges du CCC sur les ventes à terme.",
+      "source": {
+        "nom": "Barchart",
+        "url": "https://www.tradingview.com/news/barchart:c33c883a4094b:0-dollar-strength-and-ample-ice-inventories-hammer-cocoa-prices/"
+      }
+    },
+    {
+      "id": "c4",
+      "titre": "Olam investit 43,5 millions de dollars à Abidjan et San Pedro",
       "zone": "Côte d'Ivoire",
       "domaine": "Économie",
       "criticite": 2,
       "tendance": "hausse",
       "date": "2026-12-29",
-      "resume": "La Banque africaine de développement a approuvé 182,08 millions d'euros d'appui budgétaire à la Côte d'Ivoire, au titre de la riposte aux effets de la crise au Moyen-Orient. Le programme vise 35 000 branchements sociaux et l'accès à l'eau potable de 500 000 personnes, surtout au nord d'Abidjan, ainsi que le soutien à 185 000 agriculteurs.",
-      "analyse": "L'argent arrive vite, en appui budgétaire. Il atténue le choc énergétique sans compenser la perte de revenu des planteurs.",
+      "resume": "Olam Group prévoit d'investir 43,5 millions de dollars dans le cacao ivoirien. Le projet comprend une usine de transformation neuve à Abidjan et une unité de première transformation avec entrepôts à San Pedro.",
+      "analyse": "C'est un signal favorable pour la politique de transformation locale. Il reste à voir le calendrier et le nombre d'emplois, que la source ne précise pas.",
       "source": {
-        "nom": "Smart Water Magazine",
-        "url": "https://smartwatermagazine.com/news/newsroom/afdb-approves-e182-million-to-strengthen-agriculture-and-drinking-water-services-in-cote-divoire"
+        "nom": "Ad-hoc News",
+        "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/olam-group-stock-usd-43-5-million-cocoa-investment-in-ivory-coast/70709753"
+      }
+    },
+    {
+      "id": "c5",
+      "titre": "Port d'Abidjan : quatre interpellations pour détournement de marchandises",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Sécurité",
+      "criticite": 1,
+      "tendance": "stable",
+      "date": "2026-12-30",
+      "resume": "La police du 4e arrondissement a interpellé le 29 décembre quatre hommes de 29 à 48 ans, soupçonnés d'appartenir à un réseau de détournement de marchandises en zone portuaire. L'affaire part d'une plainte pour le vol de dix sacs de riz le 26 décembre. Les suspects seront présentés au parquet.",
+      "analyse": "Le fait est mineur. Il rappelle toutefois que la sûreté des flux portuaires reste un sujet pour les opérateurs, en pleine période de forte activité.",
+      "source": {
+        "nom": "Abidjan.net",
+        "url": "https://news.abidjan.net/articles/750625/cote-divoire-quatre-individus-interpelles-pour-vol-de-marchandises-en-zone-portuaire"
+      }
+    },
+    {
+      "id": "c6",
+      "titre": "Règlement européen sur la déforestation : qui paie la traçabilité du cacao ?",
+      "zone": "Côte d'Ivoire",
+      "domaine": "Relations internationales",
+      "criticite": 2,
+      "tendance": "hausse",
+      "date": "2026-12-29",
+      "resume": "Une tribune publiée par Al Jazeera rappelle que les importateurs européens doivent, depuis décembre 2026, prouver l'origine de leur cacao, sans obligation de rémunérer les planteurs pour cette preuve. En Côte d'Ivoire, le prix minimum garanti est de 1 200 FCFA le kilo cette saison.",
+      "analyse": "Le coût de conformité retombe sur l'amont. Abidjan a un argument à porter à Bruxelles : la traçabilité doit se payer, par une prime ou un partage des coûts.",
+      "source": {
+        "nom": "Al Jazeera",
+        "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill"
       }
     }
   ],
-  "synthese": "Cuba a rompu ses relations avec Washington et le Conseil de sécurité a siégé en urgence, où Mike Waltz a justifié les frappes par une menace de drones liée à l'Iran. À Ormuz, deux nouveaux navires ont été touchés et un marin indien tué ; le Brent se tient pourtant sous 90 dollars, Téhéran refusant de négocier sans levée des sanctions. L'Ukraine et la Russie échangent 1 400 prisonniers avant une trêve fixée à minuit le 31 décembre. En Afrique, l'ONU alerte sur le Gedaref et Khartoum rappelle son ambassadeur à Addis-Abeba ; au Nigeria, l'installation tardive de commissaires électoraux alimente la défiance. En Côte d'Ivoire, la crise du cacao gagne l'interprofession, qui conteste le régulateur, pendant que les arrivages reculent de 33 %. Le PDCI fait appel de sa suspension. Pour Abidjan, la semaine se résume à une énergie chère, une filière cacao fragilisée et une opposition sans direction.",
+  "synthese": "Trois foyers dominent cette matinée. Dans le Golfe, la menace change d'échelle : Washington dit avoir détruit un drone iranien qui posait des mines à Ormuz, et les Houthis visent désormais Yanbu, l'issue saoudienne qui contourne le détroit. Le Brent reste pourtant sous 90 dollars, porté à la baisse par les stocks américains. À Cuba, le Conseil de sécurité n'a rien décidé et Donald Trump alterne menace et offre de dialogue. En Afrique, le Soudan glisse vers un conflit régional si la présence de soldats éthiopiens à Gedaref se confirme, et Ebola dépasse 14 000 cas en RDC. Pour la Côte d'Ivoire, l'actualité se joue sur trois tableaux : le départ des soldats pour Haïti, la crise du PDCI-RDA qui s'aggrave, et un cacao qui recule à Londres comme à New York, avec la sortie annoncée des fonds indiciels en 2027.",
   "analyse_strategique": [
-    "Caraïbes et diplomatie ivoirienne. La rupture décidée par La Havane et le lien établi par Washington entre Cuba et l'Iran installent une crise longue. Le contingent ivoirien arrive en Haïti dans ce climat. Abidjan gagne à s'en tenir au mandat onusien de la force, à communiquer peu et à éviter toute prise de position sur Cuba au-delà d'un rappel du droit international. Une maladresse ici pèserait sur les relations avec Washington comme avec les partenaires non alignés.",
-    "Gouvernance de la filière cacao. Le régulateur accuse, l'interprofession conteste et trois organisations la quittent, alors qu'une plainte pénale vise déjà les 100 000 tonnes. Avec des arrivages en baisse d'un tiers et un prix bord champ à 1 200 FCFA, la filière perd en volume, en revenu et en crédibilité. L'État ne peut plus laisser le différend aux seuls acteurs : un audit publié et un arbitrage du ministre limiteraient le risque social dans les zones de production.",
-    "Sécurité régionale. Le Ghana sert de base arrière au JNIM selon plusieurs analystes, ce qui rapproche la menace de la frontière est ivoirienne. Au Nigeria, l'opposition accumule les griefs contre l'arbitrage électoral à 18 jours du vote. À l'est du continent, le Soudan et l'Éthiopie sont au bord de la rupture et un ancien président congolais mène désormais une rébellion. La CEDEAO aborde 2027 avec peu de marges pour gérer une crise de plus."
+    "Golfe et énergie. Le marché pétrolier fait preuve d'un calme trompeur. Les mines à Ormuz et les frappes houthies vers Yanbu touchent les deux routes de sortie du brut du Golfe en même temps. Si l'une d'elles se ferme, le baril peut gagner dix dollars en quelques jours. La Côte d'Ivoire, importatrice nette de produits raffinés, verrait sa subvention aux carburants et son déficit courant se tendre dès le premier trimestre 2027.",
+    "Sahel et façade côtière. Le JNIM gagne en capacités techniques avec ses drones et en légitimité politique, puisque Crisis Group plaide pour un dialogue avec lui. Les deux tendances poussent dans le même sens : un groupe plus fort au centre, libre de peser vers le sud. Le nord ivoirien n'est pas visé directement cette semaine, mais l'expérience du Bénin et du Togo montre que la pression arrive par les zones frontalières les moins tenues.",
+    "Politique intérieure et image extérieure. Abidjan gagne du crédit à l'extérieur avec Haïti et en perd à l'intérieur avec le PDCI. Les partenaires occidentaux saluent l'engagement militaire, mais suivent de près la neutralisation judiciaire du premier parti d'opposition. Plus la crise du PDCI durera, plus le gain diplomatique d'Haïti risque d'être lu comme une compensation. Le gouvernement a intérêt à laisser la justice trancher vite et sur le fond."
   ],
   "signaux_faibles": [
     {
-      "titre": "Le front yéménite se rallume",
-      "description": "Frappe saoudienne meurtrière sur Mocha : la mer Rouge pourrait s'ajouter à Ormuz comme zone de risque pour le fret.",
+      "titre": "Yanbu entre dans la cible",
+      "description": "La station de pompage d'Aramco à l'est de Yanbu est visée : la route de contournement d'Ormuz n'est plus hors d'atteinte.",
+      "intensite": 4,
+      "horizon": "Jours",
+      "zone": "International"
+    },
+    {
+      "titre": "Le lien Iran-Cuba dans le discours américain",
+      "description": "Associer Cuba à l'Iran prépare l'opinion à une politique de pression conjointe sur deux théâtres.",
       "intensite": 3,
       "horizon": "Semaines",
       "zone": "International"
     },
     {
-      "titre": "Cuba désignée comme relais de l'Iran",
-      "description": "En liant La Havane à Téhéran devant l'ONU, Washington prépare l'argumentaire de nouvelles opérations.",
-      "intensite": 3,
-      "horizon": "Semaines",
-      "zone": "International"
-    },
-    {
-      "titre": "Le Ghana, base arrière du JNIM",
-      "description": "Absence d'attaques, frontières poreuses et tensions locales : le schéma du repli précède souvent l'extension des opérations.",
-      "intensite": 4,
-      "horizon": "Mois",
-      "zone": "Afrique"
-    },
-    {
-      "titre": "Un ancien chef d'État en rébellion armée",
-      "description": "Le mouvement de Joseph Kabila revendique des prises territoriales dans le Masisi et combat au Sud-Kivu.",
-      "intensite": 3,
-      "horizon": "Mois",
-      "zone": "Afrique"
-    },
-    {
-      "titre": "L'arbitrage électoral nigérian contesté avant le vote",
-      "description": "Nominations tardives à l'INEC et accusations sur le convoi d'Atiku : la contestation se prépare avant le 16 janvier.",
-      "intensite": 4,
-      "horizon": "Semaines",
-      "zone": "Afrique"
-    },
-    {
-      "titre": "L'interprofession cacao se fissure",
-      "description": "Trois organisations suspendent leur adhésion à l'OIA, dont le président est fragilisé seize mois après son élection.",
+      "titre": "Les fonds indiciels réduisent le cacao",
+      "description": "Le S&P GSCI et l'indice Bloomberg vont diviser par deux leur exposition au cacao en 2027 : une pression vendeuse mécanique en janvier.",
       "intensite": 3,
       "horizon": "Semaines",
       "zone": "Côte d'Ivoire"
+    },
+    {
+      "titre": "L'Éthiopie dans la guerre du Soudan",
+      "description": "Les témoignages sur des soldats éthiopiens à Gedaref, s'ils se confirment, font de la guerre soudanaise un conflit entre États.",
+      "intensite": 4,
+      "horizon": "Semaines",
+      "zone": "Afrique"
+    },
+    {
+      "titre": "Le dialogue avec le JNIM entre dans le débat",
+      "description": "La recommandation de Crisis Group peut ouvrir la voie à des accords locaux au Sahel qui repousseraient la pression vers les pays côtiers.",
+      "intensite": 2,
+      "horizon": "Mois",
+      "zone": "Afrique"
     }
   ],
   "risques": [
     {
-      "intitule": "Nouvelles frappes américaines sur Cuba après la rupture diplomatique",
-      "probabilite": 3,
-      "impact": 4,
-      "zone": "International"
-    },
-    {
-      "intitule": "Attaques simultanées à Ormuz et en mer Rouge, Brent au-dessus de 95 dollars",
+      "intitule": "Fermeture partielle d'Ormuz par des mines",
       "probabilite": 3,
       "impact": 5,
       "zone": "International"
     },
     {
-      "intitule": "Échec de la trêve russo-ukrainienne du 31 décembre",
+      "intitule": "Frappe houthie réussie sur les installations de Yanbu",
+      "probabilite": 3,
+      "impact": 4,
+      "zone": "International"
+    },
+    {
+      "intitule": "Nouvelles frappes américaines sur Cuba",
       "probabilite": 3,
       "impact": 3,
       "zone": "International"
     },
     {
-      "intitule": "Contestation violente des résultats de la présidentielle nigériane",
-      "probabilite": 4,
-      "impact": 4,
-      "zone": "Afrique"
-    },
-    {
       "intitule": "Guerre ouverte entre le Soudan et l'Éthiopie",
-      "probabilite": 3,
-      "impact": 4,
-      "zone": "Afrique"
-    },
-    {
-      "intitule": "Attaque du JNIM à partir du nord du Ghana vers les pays côtiers",
       "probabilite": 2,
-      "impact": 5,
+      "impact": 4,
       "zone": "Afrique"
     },
     {
-      "intitule": "Paralysie de l'interprofession cacao et tensions dans les zones de production",
-      "probabilite": 3,
+      "intitule": "Contestation violente du scrutin nigérian",
+      "probabilite": 2,
       "impact": 4,
+      "zone": "Afrique"
+    },
+    {
+      "intitule": "Scission du PDCI-RDA et durcissement de la crise politique",
+      "probabilite": 3,
+      "impact": 3,
       "zone": "Côte d'Ivoire"
     },
     {
-      "intitule": "Blocage prolongé du PDCI jusqu'aux prochaines échéances",
-      "probabilite": 3,
+      "intitule": "Pertes ivoiriennes en Haïti dès les premières semaines",
+      "probabilite": 2,
       "impact": 3,
       "zone": "Côte d'Ivoire"
     }
   ],
   "opportunites": [
     {
-      "intitule": "Reprendre la main sur le dossier des stocks",
-      "description": "Un audit indépendant publié par le ministère de l'Agriculture désamorcerait le conflit entre le CCC et l'OIA avant que la justice ne fixe le calendrier.",
-      "horizon": "Semaines"
-    },
-    {
-      "intitule": "Un rajeunissement gouvernemental en janvier",
-      "description": "Si le remaniement se confirme, il offre l'occasion d'un message clair à la jeunesse et aux zones cacaoyères.",
-      "horizon": "Semaines"
-    },
-    {
-      "intitule": "Coopération sécuritaire avec Accra",
-      "description": "Proposer au Ghana un mécanisme conjoint de renseignement et de surveillance sur la frontière est, en s'appuyant sur l'Initiative d'Accra.",
+      "intitule": "Capitaliser sur l'engagement en Haïti",
+      "description": "Le déploiement donne à Abidjan un levier auprès de Washington et de l'ONU, utile pour les dossiers de sécurité au nord et de financement.",
       "horizon": "Mois"
     },
     {
-      "intitule": "Valoriser la mission en Haïti",
-      "description": "Une communication sobre sur le mandat de l'ONU et la discipline des troupes renforce la voix d'Abidjan sur les opérations de paix.",
+      "intitule": "Attirer d'autres broyeurs après Olam",
+      "description": "L'investissement d'Olam à Abidjan et San Pedro peut servir de vitrine pour convaincre d'autres industriels de transformer sur place.",
+      "horizon": "Mois"
+    },
+    {
+      "intitule": "Négocier le coût de la traçabilité avec Bruxelles",
+      "description": "L'entrée en application du règlement européen sur la déforestation ouvre une fenêtre pour obtenir une prime ou un partage des coûts au profit des planteurs.",
       "horizon": "Semaines"
+    },
+    {
+      "intitule": "Profiter d'un baril sous 90 dollars pour couvrir les achats",
+      "description": "Le recul ponctuel des cours offre une fenêtre pour sécuriser une partie des importations de produits pétroliers du premier trimestre.",
+      "horizon": "Jours"
     }
   ],
   "recommandations": [
-    "Recommander au ministre de l'Agriculture d'annoncer avant la mi-janvier un audit indépendant et publié des stocks résiduels de cacao.",
-    "Préparer une note sur la frontière est avec le Ghana, centrée sur le risque d'infiltration du JNIM et les besoins de coopération avec Accra.",
-    "Garder une communication minimale et strictement onusienne sur le déploiement en Haïti tant que la crise cubaine n'est pas retombée.",
-    "Actualiser le plan consulaire pour les ressortissants ivoiriens au Nigeria avant le 16 janvier, en intégrant un scénario de contestation des résultats.",
-    "Simuler l'impact budgétaire d'un Brent entre 90 et 100 dollars combiné à des recettes cacao en baisse d'un tiers."
+    "Demander au ministère des Mines, du Pétrole et de l'Énergie un scénario chiffré de subvention aux carburants avec un Brent à 100 dollars sur le premier trimestre 2027.",
+    "Suivre au jour le jour la décision d'appel dans l'affaire du PDCI-RDA et préparer une ligne de communication à l'attention des partenaires occidentaux.",
+    "Inviter le CCC à revoir son rythme de ventes à terme avant la réduction du cacao dans les indices de matières premières en janvier.",
+    "Mettre en place un point hebdomadaire avec l'état-major sur le contingent en Haïti, avec un dispositif de communication prêt en cas d'incident.",
+    "Faire le point avec les forces de défense sur la menace des drones dans les zones frontalières du nord."
   ],
   "angles_morts": [
-    "Plusieurs pages n'ont été lues que sous forme de résumé automatique, sans le texte intégral. Les chiffres cités en sont tirés et restent à vérifier sur les articles complets.",
-    "La baisse de 80 % du trafic à Ormuz et les revendications du mouvement de Joseph Kabila ne sont pas confirmées par une source indépendante. Le bilan de Mocha vient d'un résumé de Reuters.",
-    "Le projet de remaniement et l'objectif de 50 à 55 ans de moyenne d'âge reposent sur un seul média, sans confirmation officielle.",
-    "Le niveau exact du cacao à New York n'a pas été publié dans l'article lu ; seule la variation de séance est donnée."
+    "La présence de soldats éthiopiens à Gedaref repose sur des témoignages relayés par Middle East Eye. Addis-Abeba ne l'a pas reconnue et aucune source indépendante ne l'a confirmée à ce stade.",
+    "Les attaques revendiquées par les Houthis contre Najran, Jazan et Yanbu n'ont pas été confirmées par Riyad ni par Aramco au moment de la rédaction.",
+    "Le chiffre de 187 frappes de drones du JNIM provient d'un décompte cité par ADF, revue éditée par le commandement américain pour l'Afrique. Il doit être recoupé.",
+    "Les informations sur le PDCI-RDA restent incomplètes : la date d'audience en appel et la position exacte des cadres favorables à un intérim ne sont pas connues."
   ],
   "indicateurs": [
     {
       "libelle": "Brent",
-      "valeur": "89,92",
-      "unite": "$/baril à 13h20 GMT, en baisse de 0,3 %",
+      "valeur": "89,37",
+      "unite": "$/baril en clôture, -0,87 %",
       "variation": "baisse",
       "source": "Reuters, 29 déc."
     },
     {
       "libelle": "Cacao, ICE New York, contrat de mars",
-      "valeur": "-2,32",
-      "unite": "% sur la séance (-131 $/t), plus bas d'une semaine",
+      "valeur": "-1,97",
+      "unite": "% sur la séance (-111 $/t), plus bas d'une semaine",
       "variation": "baisse",
       "source": "Barchart, 29 déc."
     },
     {
-      "libelle": "Arrivages de cacao aux ports ivoiriens",
-      "valeur": "685 394",
-      "unite": "tonnes du 1er oct. au 27 déc., soit -33 % sur un an",
-      "variation": "baisse",
-      "source": "Barchart, 29 déc."
+      "libelle": "Cacao, prix minimum bord champ en Côte d'Ivoire",
+      "valeur": "1 200",
+      "unite": "FCFA/kg, campagne 2026-2027",
+      "variation": "stable",
+      "source": "Al Jazeera, 29 déc."
     },
     {
       "libelle": "Ebola en RDC, cas confirmés",
-      "valeur": "14 001",
-      "unite": "cas, dont 7 066 décès",
-      "variation": "stable",
-      "source": "Africa24, 28 déc."
+      "valeur": "14 172",
+      "unite": "cas, dont 7 143 décès, au 27 déc.",
+      "variation": "hausse",
+      "source": "CDC via Contagion Live, 29 déc."
     }
   ],
   "historique": [
@@ -784,42 +726,53 @@
       "date": "2026-12-29",
       "creneau": "18h00",
       "indice": 68
+    },
+    {
+      "date": "2026-12-30",
+      "creneau": "6h00",
+      "indice": 66
     }
   ],
   "sources_balayees": [
-    "Reuters",
-    "PBS NewsHour",
-    "Anadolu",
-    "NPR",
-    "ONU Info",
-    "Just Security",
-    "CNBC",
-    "Energy News Beat",
-    "Bloomberg",
-    "The Wall Street Journal",
-    "Al Jazeera",
+    "AFP",
     "AP",
-    "Times of India",
-    "The Jerusalem Post",
     "BBC",
-    "The Africa Report",
+    "PBS NewsHour",
+    "The New York Times",
+    "The Washington Post",
+    "Reuters",
+    "NDTV Profit",
+    "Arab News",
+    "Baird Maritime",
+    "OilPrice",
+    "ABC News",
+    "The Hill",
+    "The Guardian",
+    "The National",
+    "Yahoo News",
+    "The New Arab",
+    "The Times of Israel",
+    "Middle East Eye",
+    "ThisDay",
+    "Vanguard",
+    "The Sun Nigeria",
+    "Contagion Live",
+    "ReliefWeb",
+    "OMS Afrique",
+    "Xinhua",
+    "ADF",
     "defenceWeb",
-    "Leadership",
-    "Galaxy TV",
-    "Punch",
-    "Actualite.cd",
-    "SOS Médias Burundi",
-    "Africa24",
-    "KOACI",
-    "AIP",
-    "Fraternité Matin",
-    "Abidjan.net",
-    "Financial Afrik",
-    "L'Intelligent d'Abidjan",
-    "24heureinfo",
+    "Le Nouvelliste",
     "TV5Monde",
+    "France 24",
+    "Jeune Afrique",
+    "Presse Côte d'Ivoire",
+    "Abidjan.net",
+    "L'Intelligent d'Abidjan",
+    "Linfodrome",
     "Barchart",
-    "Nasdaq",
-    "Le Monde"
+    "Business Recorder",
+    "Ad-hoc News",
+    "Al Jazeera"
   ]
 }
